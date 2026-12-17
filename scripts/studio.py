@@ -52,8 +52,12 @@ def run(script, args):
     cmd = [PY, os.path.join(HERE, script)] + args
     r = subprocess.run(cmd, capture_output=True, text=True)
     sys.stdout.write(r.stdout)
+    # v1.1.1: the child's stderr is passed on ALWAYS. Before, it was shown only when the child failed, and every
+    # WARNING of a run that exited 0 was dropped (measured on a bridged dimer through `studio.py chemdraw`: four
+    # warnings printed by chemdraw_render.py, among them ChemDraw reading another stereoisomer, never reached the
+    # caller).
+    sys.stderr.write(r.stderr)
     if r.returncode != 0:
-        sys.stderr.write(r.stderr)
         sys.exit(f"[studio] {script} failed (exit {r.returncode})")
     return r
 

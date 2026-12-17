@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.1 (2026-12-17)
+- **`studio.py` now passes on its children's warnings.** `run()` relayed a child's stderr only when the child failed, so every WARNING from a run that exited 0 was dropped. For one bridged indoline dimer, `studio.py chemdraw` showed none of the four warnings that `chemdraw_render.py` printed. One of them said ChemDraw's own reader saw another stereoisomer, while RDKit and Indigo read the pinned one.
+- **`overlap_report` text/bond now catches a bond grazing a label near the bond's end.** For a bond that does not belong to the label, the check used to sample only t = 0.12–0.88, against the label box shrunk by 0.8 pt. A ring CH2 bond grazing the H of an "NH" at t = 0.13 read "0 text/bond". The bond is now sampled along its whole length, leaving out only 1 pt round each of its own end atoms, against the box as ChemDraw saved it. New selftest 36e fails on v1.1.0.
+- Measured: `chemdraw_render` 216/216 offline and 221/221 with ChemDraw 22. Re-scored with the new check, 30 of 1,027 ChemDraw-written CDXML files gained text/bond hits and none lost any. Rendered spot checks were real overlaps. A reaction cascade with such a hit now exits 2.
+
 ## v1.1.0 (2026-12-17)
 - **Example gallery.** All 8 open examples are drawn through the macOS ChemDraw 22 route (`examples/render_gallery.py`) into `assets/gallery/` (PNG on white, plus editable `.cdxml`) and `assets/gallery_overview.png`. Every run exits 0, the identity check reads `same`, the ruler reports no flags, and the smallest measured margin is 30.0 pt.
 - **Placement made visible.** `curly_arrows.place(..., trace=[])` and `mechanism_step.py --explain-json PATH` record the scene and every scored candidate arc. Both are opt-in and record only: the Diels–Alder PNG is byte-identical with and without them. `examples/explain_arrow_placement.py` draws a four-panel explainer (`assets/explain/`). The README gains a pipeline diagram and a section on how one arrow is chosen.

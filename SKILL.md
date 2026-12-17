@@ -1,6 +1,6 @@
 ---
 name: chemdraw-mechanism-skill
-version: 1.1.0
+version: 1.1.1
 description: >-
   Local-first organic & bioorganic structure, reaction-scheme, and curved-arrow mechanism
   drawing toolkit for AI agents. Drives RDKit ACS-1996, optional EPAM Indigo, optional PyMOL 3D,

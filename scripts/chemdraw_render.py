@@ -1162,13 +1162,30 @@ def overlap_report(path):
         return (b[0] - 0.55, b[1] - 0.55, b[2] + 0.55, b[3] + 0.55)
     tt = sum(1 for i in range(len(texts)) for j in range(i + 1, len(texts))
              if hit(give_back(texts[i][0]), give_back(texts[j][0])))
+    # v1.1.1: a bond that is NOT the label's own is looked at along its WHOLE length (only the 1 pt round each
+    # of its own end atoms is left out) and against the label's box as ChemDraw measured it, not shrunk. Before,
+    # the bond's end eighths were skipped and the box taken 0.8 pt in -- both meant for a bond that ends AT its
+    # own label, which is skipped above anyway -- and a ring CH2 bond grazing the H of an "NH" 0.13 of the way
+    # along (centre line 0.11 pt into the box, ~0.4 pt of ink on the glyph) read "0 text/bond". The box is the
+    # glyph outline to within 0.06 pt (see give_back below), so a centre line inside it is ink on ink.
+    def seg_in_box_full(p, q, b, skip=1.0, n=96):
+        L = math.hypot(q[0] - p[0], q[1] - p[1]) or 1.0
+        for i in range(n + 1):
+            t = i / n
+            if t * L < skip or (1.0 - t) * L < skip:
+                continue
+            x, y = p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t
+            if b[0] < x < b[2] and b[1] < y < b[3]:
+                return True
+        return False
     tb = 0
     for bb, owner in texts:
+        full = (bb[0] - 0.8, bb[1] - 0.8, bb[2] + 0.8, bb[3] + 0.8)     # the box as ChemDraw saved it
         for st in structs:
             for a, b in st["bonds"]:
                 if owner is not None and owner in (a, b):
                     continue
-                if seg_in_box(st["pos"][a], st["pos"][b], bb):
+                if seg_in_box_full(st["pos"][a], st["pos"][b], full):
                     tb += 1
     ar = 0
     for p_, q_ in arrows:
@@ -7370,6 +7387,21 @@ def selftest():
         arrowhit = overlap_report(page("40 72 80 82", ("20 50", "160 50")))         # arrow through the structure
         if clean36[1] != 0 or capbond[1] < 1 or " 0 text/bond" in capbond[0] or arrowhit[1] < 1:
             fails.append(f"36: overlap counts clean {clean36[1]}, caption-on-bond {capbond}, arrow-through {arrowhit[1]}")
+        # 36e (v1.1.1): a bond of ANOTHER atom that runs into a label near its own end, and within the 0.8 pt
+        #   that v1.1.0 shaved off the box, counts; the control: the same bond 1 pt to the right of the box
+        #   counts nothing. v1.1.0 counted 0 for both.
+        n += 1
+        def page_e(x):
+            pth = os.path.join(d, f"ove{x}.cdxml")
+            open(pth, "w").write('<CDXML><page><fragment><n id="1" p="40 50"/><n id="2" p="54.4 50"/>'
+                                 '<n id="3" p="68.8 50"><t p="66 54" BoundingBox="66 45 80 56"><s>NH</s></t></n>'
+                                 f'<n id="4" p="{x} 53"/><n id="5" p="{x} 67.4"/>'
+                                 '<b B="1" E="2"/><b B="2" E="3"/><b B="4" E="5"/></fragment></page></CDXML>')
+            return pth
+        graze, clear_e = overlap_report(page_e(79.5)), overlap_report(page_e(81))
+        if " 1 text/bond" not in (graze[0] or "") or " 0 text/bond" not in (clear_e[0] or ""):
+            fails.append(f"36e: a bond grazing a label near its end: {graze[0]} (want 1 text/bond); 1 pt clear: "
+                         f"{clear_e[0]} (want 0)")
         # 36n (v47): what overlap_report passes and a reader sees as touching. A bromide and a silyl ether label
         #   1.6 pt apart: overlap_report counts 0, near_report 1 [control: 3 pt apart, 0]; a '+' on ANOTHER
         #   atom's label counts, on its own atom's label it does not [control]; a frame line through a caption
