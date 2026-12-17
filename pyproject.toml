@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chemdraw-mechanism-skill"
+version = "1.0.0"
+description = "Clean-room local-first ChemDraw & RDKit structure, scheme, and curved-arrow mechanism agent skill"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.12"
+dependencies = [
+    "rdkit>=2023.9",
+    "pillow>=10.0",
+    "numpy>=1.24",
+    "networkx>=3.0",
+    "matplotlib>=3.7",
+    "pymupdf>=1.24",
+]

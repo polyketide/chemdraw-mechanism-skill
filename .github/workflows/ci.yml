@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  offline-gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install metric-compatible Arial fonts (Liberation)
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-liberation
+      - name: Install calibrated core + Indigo dependencies
+        run: pip install rdkit==2026.3.3 pillow numpy networkx matplotlib pymupdf epam.indigo==1.43.0
+      - name: Run Clean-Room IP & Privacy Gate
+        run: python3 scripts/cleanroom_gate.py
+      - name: Run Offline Self-Test Suite
+        env:
+          CSS_NO_CHEMDRAW: "1"
+        run: |
+          PY="$(which python3)"
+          CHEM_PY="$PY" CHEM_INDIGO_PY="$PY" bash scripts/selftest.sh
+      - name: Run Reproducible Demo
+        env:
+          CSS_NO_CHEMDRAW: "1"
+        run: |
+          CHEM_PY="$(which python3)" bash examples/run_demo.sh

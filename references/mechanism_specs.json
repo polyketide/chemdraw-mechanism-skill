@@ -1,0 +1,174 @@
+{
+ "fischer": {
+  "title": "Fischer esterification (benzoic acid + MeOH, H2SO4 cat.) — PADPED",
+  "panel_w": 290,
+  "panel_h": 230,
+  "max_width": 1900,
+  "steps": [
+   {
+    "smiles": "O=C(O)c1ccccc1"
+   },
+   {
+    "arrow": "A",
+    "reagents": "H+ (Protonation)",
+    "conditions": "carbonyl O"
+   },
+   {
+    "smiles": "OC(=[O+])c1ccccc1"
+   },
+   {
+    "arrow": "B",
+    "reagents": "MeOH (Addition)",
+    "conditions": "Nu -> C"
+   },
+   {
+    "smiles": "OC(O)([O+]C)c1ccccc1"
+   },
+   {
+    "arrow": "C",
+    "reagents": "proton transfer",
+    "conditions": "-> OH2+"
+   },
+   {
+    "smiles": "COC(O)([O+])c1ccccc1"
+   },
+   {
+    "arrow": "D",
+    "reagents": "-H2O (Elimination)",
+    "conditions": ""
+   },
+   {
+    "smiles": "COC(=[O+])c1ccccc1"
+   },
+   {
+    "arrow": "E",
+    "reagents": "-H+ (Deprotonation)",
+    "conditions": ""
+   },
+   {
+    "smiles": "COC(=O)c1ccccc1"
+   }
+  ],
+  "legend": [
+   {
+    "letter": "PADPED",
+    "text": "Protonation-Addition-Deprotonation/Protonation-Elimination-Deprotonation; every step reversible (equilibrium)."
+   }
+  ]
+ },
+ "sn1": {
+  "title": "SN1 hydrolysis of tert-butyl bromide (carbocation; rate-determining ionization)",
+  "panel_w": 280,
+  "panel_h": 220,
+  "max_width": 1600,
+  "steps": [
+   {
+    "smiles": "CC(C)(C)Br"
+   },
+   {
+    "arrow": "A",
+    "reagents": "-Br- (ionization)",
+    "conditions": "RDS, slow"
+   },
+   {
+    "smiles": "C[C+](C)C"
+   },
+   {
+    "arrow": "B",
+    "reagents": "+H2O",
+    "conditions": "Nu (fast)"
+   },
+   {
+    "smiles": "CC(C)(C)[O+]"
+   },
+   {
+    "arrow": "C",
+    "reagents": "-H+",
+    "conditions": ""
+   },
+   {
+    "smiles": "CC(C)(C)O"
+   }
+  ],
+  "legend": [
+   {
+    "letter": "SN1",
+    "text": "Unimolecular: planar carbocation intermediate -> racemization at a stereocenter; rate = k[RX] (independent of Nu)."
+   }
+  ]
+ },
+ "e1": {
+  "title": "E1 elimination of tert-butyl bromide -> isobutylene (shared carbocation with SN1)",
+  "panel_w": 280,
+  "panel_h": 220,
+  "max_width": 1500,
+  "steps": [
+   {
+    "smiles": "CC(C)(C)Br"
+   },
+   {
+    "arrow": "A",
+    "reagents": "-Br- (ionization)",
+    "conditions": "RDS"
+   },
+   {
+    "smiles": "C[C+](C)C"
+   },
+   {
+    "arrow": "B",
+    "reagents": "-H+ (base, beta-H)",
+    "conditions": ""
+   },
+   {
+    "smiles": "CC(=C)C"
+   }
+  ],
+  "legend": [
+   {
+    "letter": "E1",
+    "text": "Same carbocation as SN1; loss of a beta-H gives the alkene (Zaitsev, more-substituted favored). E1/SN1 compete."
+   }
+  ]
+ },
+ "aldol": {
+  "title": "Base-catalysed aldol addition of acetaldehyde -> 3-hydroxybutanal",
+  "panel_w": 280,
+  "panel_h": 220,
+  "max_width": 1600,
+  "steps": [
+   {
+    "smiles": "CC=O"
+   },
+   {
+    "arrow": "A",
+    "reagents": "base (-H+)",
+    "conditions": "enolate"
+   },
+   {
+    "smiles": "C=C[O-]"
+   },
+   {
+    "arrow": "B",
+    "reagents": "+ CH3CHO",
+    "conditions": "C-C bond"
+   },
+   {
+    "smiles": "CC([O-])CC=O"
+   },
+   {
+    "arrow": "C",
+    "reagents": "+H2O (-OH-)",
+    "conditions": ""
+   },
+   {
+    "smiles": "CC(O)CC=O"
+   }
+  ],
+  "legend": [
+   {
+    "letter": "aldol",
+    "text": "Enolate (nucleophilic alpha-C) adds to a second carbonyl -> beta-hydroxy carbonyl; heat/-H2O gives the alpha,beta-unsaturated (condensation)."
+   }
+  ]
+ }
+}

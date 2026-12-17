@@ -1,0 +1,206 @@
+{
+  "about": "Canonical biosynthetic model mechanism steps for mechanism_step.py. Simplified model substrates (S-methyl thioesters for CoA/ACP, trimethylsulfonium for SAM, 4-pyridinium aldimine for PLP) representing public-domain enzymatic reaction archetypes.",
+  "run": "python scripts/mechanism_step.py --smiles '<smiles>' --arrow '<arrow>' [--arrow ...] --out step.png",
+  "steps": [
+    {
+      "id": "dmapp_ionisation",
+      "transformation": "Ionisation of an allylic diphosphate (DMAPP) to an allylic cation",
+      "enzyme_class": "prenyl transferases, terpene synthases",
+      "smiles": "CC(C)=CCOP(=O)([O-])OP(=O)([O-])[O-]",
+      "canonical_smiles": "CC(C)=CCOP(=O)([O-])OP(=O)([O-])[O-]",
+      "arrows": [
+        "from=bond:4-5,to=atom:5"
+      ],
+      "status_2026_12_12": "drawn and looked at: readable",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 0.0,
+        "ruler_flags": 0
+      },
+      "archetype_class": "EC 2.5.1.- / 4.2.3.- (allylic diphosphate ionization)"
+    },
+    {
+      "id": "prenyl_c_c",
+      "transformation": "Allylic cation alkylates the alkene of IPP (chain elongation, head-to-tail)",
+      "enzyme_class": "prenyl transferase",
+      "smiles": "CC(C)=C[CH2+].C=C(C)CCO",
+      "canonical_smiles": "C=C(C)CCO.[CH2+]C=C(C)C",
+      "arrows": [
+        "from=bond:5-6,to=between:5-4"
+      ],
+      "status_2026_12_12": "drawn and looked at: readable",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 0.0,
+        "ruler_flags": 0
+      },
+      "archetype_class": "EC 2.5.1.- (head-to-tail prenyl chain elongation)"
+    },
+    {
+      "id": "methyl_shift",
+      "transformation": "1,2-methyl shift to a carbocation (Wagner-Meerwein)",
+      "enzyme_class": "terpene cyclases, sterol pathways",
+      "smiles": "C[C+](C)C(C)(C)C",
+      "canonical_smiles": "C[C+](C)C(C)(C)C",
+      "arrows": [
+        "from=bond:3-4,to=between:4-1"
+      ],
+      "status_2026_12_12": "drawn and looked at: readable",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 0.0,
+        "ruler_flags": 0
+      },
+      "archetype_class": "EC 4.2.3.- / 5.4.99.- (1,2-methyl Wagner-Meerwein shift)"
+    },
+    {
+      "id": "hydride_shift_between",
+      "transformation": "1,2-hydride shift to a carbocation",
+      "enzyme_class": "terpene cyclases",
+      "smiles": "[H]C(C)(C)[CH+]C",
+      "canonical_smiles": "C[CH+]C(C)C",
+      "arrows": [
+        "from=bond:0-1,to=between:0-4"
+      ],
+      "status_2026_12_12": "drawn and looked at: readable",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 0.0,
+        "ruler_flags": 0
+      },
+      "archetype_class": "EC 4.2.3.- (1,2-hydride shift)"
+    },
+    {
+      "id": "mannich",
+      "transformation": "Mannich reaction: enol carbon adds to an iminium carbon",
+      "enzyme_class": "alkaloid pathways (tropane, pyrrolidine)",
+      "smiles": "C[N+]1=CCCC1.C=C(C)O",
+      "canonical_smiles": "C=C(C)O.C[N+]1=CCCC1",
+      "arrows": [
+        "from=atom:9,to=bond:7-9",
+        "from=bond:6-7,to=between:6-2",
+        "from=bond:1-2,to=atom:1"
+      ],
+      "status_2026_12_12": "drawn and looked at: readable",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 0.0,
+        "ruler_flags": 0
+      },
+      "archetype_class": "Canonical intramolecular/intermolecular Mannich-type alkaloid C-C bond formation"
+    },
+    {
+      "id": "decarboxylative_claisen",
+      "transformation": "Decarboxylative Claisen condensation of a malonyl thioester (model: S-methyl thioesters for CoA/ACP)",
+      "enzyme_class": "KS domain of FAS/PKS",
+      "smiles": "[O-]C(=O)CC(=O)SC.CC(=O)SC",
+      "canonical_smiles": "CSC(=O)CC(=O)[O-].CSC(C)=O",
+      "arrows": [
+        "from=atom:0,to=bond:0-1",
+        "from=bond:1-3,to=between:3-9",
+        "from=bond:9-10,to=atom:10"
+      ],
+      "status_2026_12_12": "drawn and looked at: readable",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 0.28,
+        "ruler_flags": 0
+      },
+      "archetype_class": "EC 2.3.1.- (KS domain decarboxylative Claisen condensation)"
+    },
+    {
+      "id": "thioester_claisen",
+      "transformation": "Claisen condensation: thioester enolate adds to a thioester carbonyl",
+      "enzyme_class": "thiolase, KS",
+      "smiles": "C=C([O-])SC.CC(=O)SC",
+      "canonical_smiles": "C=C([O-])SC.CSC(C)=O",
+      "arrows": [
+        "from=atom:2,to=bond:1-2",
+        "from=bond:0-1,to=between:0-6",
+        "from=bond:6-7,to=atom:7"
+      ],
+      "status_2026_12_12": "drawn and looked at: readable",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 0.57,
+        "ruler_flags": 0
+      },
+      "archetype_class": "EC 2.3.1.9 (thiolase / Claisen condensation)"
+    },
+    {
+      "id": "sam_model_methylation",
+      "transformation": "SN2 methyl transfer from a sulfonium (model of SAM: trimethylsulfonium) to a phenolate",
+      "enzyme_class": "O-methyltransferase",
+      "smiles": "C[S+](C)C.[O-]c1ccccc1",
+      "canonical_smiles": "C[S+](C)C.[O-]c1ccccc1",
+      "arrows": [
+        "from=atom:4,to=atom:0",
+        "from=bond:0-1,to=atom:1"
+      ],
+      "status_2026_12_12": "drawn and looked at: readable",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 0.0,
+        "ruler_flags": 0
+      },
+      "archetype_class": "EC 2.1.1.- (SAM-dependent SN2 O-methylation)"
+    },
+    {
+      "id": "plp_decarboxylation",
+      "transformation": "PLP-aldimine decarboxylation to the quinonoid (model: 4-pyridinium aldimine, E-imine)",
+      "enzyme_class": "PLP-dependent decarboxylase",
+      "smiles": "[O-]C(=O)C(C)/N=C/C1=CC=[NH+]C=C1",
+      "canonical_smiles": "CC(/N=C/c1cc[nH+]cc1)C(=O)[O-]",
+      "arrows": [
+        "from=atom:0,to=bond:0-1",
+        "from=bond:1-3,to=bond:3-5",
+        "from=bond:5-6,to=bond:6-7",
+        "from=bond:7-8,to=bond:8-9",
+        "from=bond:9-10,to=atom:10"
+      ],
+      "status_2026_12_12": "drawn and looked at: readable",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 0.0,
+        "ruler_flags": 0
+      },
+      "archetype_class": "EC 4.1.1.- (PLP-dependent amino acid decarboxylation)"
+    },
+    {
+      "id": "neryl_cyclisation",
+      "transformation": "Cation-alkene cyclisation inside a C10 chain (neryl cation to the alpha-terpinyl/menthyl cation)",
+      "enzyme_class": "monoterpene synthase",
+      "smiles": "CC(C)=CCC/C(C)=C\\[CH2+]",
+      "canonical_smiles": "[CH2+]/C=C(/C)CCC=C(C)C",
+      "arrows": [
+        "from=bond:1-3,to=between:3-9"
+      ],
+      "status_2026_12_12": "REPORTED NOT DRAWABLE from a SMILES layout (exit 2): the chain/ring has to be drawn folded",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 1.01,
+        "ruler_flags": 0
+      },
+      "archetype_class": "EC 4.2.3.- (monoterpene cation-alkene 6-endo cyclization)"
+    },
+    {
+      "id": "pictet_spengler",
+      "transformation": "Pictet-Spengler (Mannich-like) closure of a dopamine-derived iminium onto the catechol ring",
+      "enzyme_class": "norcoclaurine synthase-type",
+      "smiles": "C=[NH+]CCc1ccc(O)c(O)c1",
+      "canonical_smiles": "C=[NH+]CCc1ccc(O)c(O)c1",
+      "arrows": [
+        "from=atom:10,to=bond:9-10",
+        "from=bond:9-11,to=between:11-0",
+        "from=bond:0-1,to=atom:1"
+      ],
+      "status_2026_12_12": "REPORTED NOT DRAWABLE from a SMILES layout (exit 2): the chain/ring has to be drawn folded",
+      "readback": {
+        "identity": "same",
+        "layout_miss_bl": 1.76,
+        "ruler_flags": 1
+      },
+      "archetype_class": "EC 4.2.1.78 (norcoclaurine synthase / Pictet-Spengler cyclization)"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "about": "Canonical folded-chain and bimolecular orientation test specs for mechanism_step.py (monoterpene cyclization, Pictet-Spengler, Diels-Alder, 6-endo epoxide opening, radical and hydride steps).",
+  "run": "python3 scripts/mechanism_step.py --smiles '<smiles>' --arrow '<arrow>' [--arrow ...] --out step.png",
+  "steps": [
+    {
+      "id": "neryl_cyclisation",
+      "transformation": "Neryl cation -> alpha-terpinyl cation: the C=C of the isopropylidene end closes a six-membered ring onto the allylic CH2+ (monoterpene cyclases).",
+      "smiles": "CC(C)=CCC/C(C)=C\\[CH2+]",
+      "arrows": [
+        "from=bond:1-3,to=between:3-9"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "[CH2+]/C=C(/C)CCC=C(C)C",
+          "inchikey": "ALJUYVPOTLLKHJ-YHYXMXQVSA-N"
+        }
+      ]
+    },
+    {
+      "id": "pictet_spengler",
+      "transformation": "Intramolecular Pictet-Spengler of a dopamine-derived iminium (model): the catechol ring closes the tetrahydroisoquinoline ring.",
+      "smiles": "C=[NH+]CCc1ccc(O)c(O)c1",
+      "arrows": [
+        "from=atom:10,to=bond:9-10",
+        "from=bond:9-11,to=between:11-0",
+        "from=bond:0-1,to=atom:1"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "C=[NH+]CCc1ccc(O)c(O)c1",
+          "inchikey": "FJZQDDKVDMOSRI-UHFFFAOYSA-O"
+        }
+      ]
+    },
+    {
+      "id": "dielsalder",
+      "transformation": "Diels-Alder of cyclopentadiene and acrylonitrile.",
+      "smiles": "C1=CC=CC1.C=CC#N",
+      "arrows": [
+        "from=bond:5-6,to=between:6-0",
+        "from=bond:0-1,to=bond:1-2",
+        "from=bond:2-3,to=between:3-5"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "C1=CCC=C1",
+          "inchikey": "ZSWFCLXCOIISFI-UHFFFAOYSA-N"
+        },
+        {
+          "canonical_smiles": "C=CC#N",
+          "inchikey": "NLHHRLWOUZZQLW-UHFFFAOYSA-N"
+        }
+      ]
+    },
+    {
+      "id": "epoxide_6endo",
+      "transformation": "6-endo opening of an epoxide by an alkoxide five atoms away (tetrahydropyran ring; polyether drawings).",
+      "smiles": "[O-]CCC[C@@H]1O[C@H]1C",
+      "arrows": [
+        "from=atom:0,to=between:0-6",
+        "from=bond:6-5,to=atom:5"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "C[C@@H]1O[C@H]1CCC[O-]",
+          "inchikey": "SIYYVZPVKOFXKD-WDSKDSINSA-N"
+        }
+      ]
+    },
+    {
+      "id": "epoxide_6endo_acid",
+      "transformation": "The same 6-endo opening with the epoxide protonated and the nucleophile an alcohol.",
+      "smiles": "OCCC[C@@H]1[OH+][C@H]1C",
+      "arrows": [
+        "from=atom:0,to=between:0-6",
+        "from=bond:6-5,to=atom:5"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "C[C@@H]1[OH+][C@H]1CCCO",
+          "inchikey": "HXLRYYFYBFWVBV-WDSKDSINSA-O"
+        }
+      ]
+    },
+    {
+      "id": "claisen_33",
+      "transformation": "Claisen [3,3] of allyl vinyl ether (six-membered pericyclic ring).",
+      "smiles": "C=CCOC=C",
+      "arrows": [
+        "from=bond:0-1,to=bond:1-2",
+        "from=bond:2-3,to=bond:3-4",
+        "from=bond:4-5,to=between:5-0"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "C=CCOC=C",
+          "inchikey": "ZXABMDQSAABDMG-UHFFFAOYSA-N"
+        }
+      ]
+    },
+    {
+      "id": "cope_33",
+      "transformation": "Cope [3,3] of hexa-1,5-diene.",
+      "smiles": "C=CCCC=C",
+      "arrows": [
+        "from=bond:4-5,to=between:5-0",
+        "from=bond:0-1,to=bond:1-2",
+        "from=bond:2-3,to=bond:3-4"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "C=CCCC=C",
+          "inchikey": "PYGSKMBEVAICCR-UHFFFAOYSA-N"
+        }
+      ]
+    },
+    {
+      "id": "aldol_intra",
+      "transformation": "Intramolecular aldol: the enolate of heptane-2,6-dione closes a six-membered ring.",
+      "smiles": "[O-]C(=C)CCCC(C)=O",
+      "arrows": [
+        "from=atom:0,to=bond:0-1",
+        "from=bond:1-2,to=between:2-6",
+        "from=bond:6-8,to=atom:8"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "C=C([O-])CCCC(C)=O",
+          "inchikey": "AYCQZGANKPRPIR-UHFFFAOYSA-M"
+        }
+      ]
+    },
+    {
+      "id": "robinson_michael",
+      "transformation": "Robinson annulation, step 1: Michael addition of the enolate of 2-methylcyclohexane-1,3-dione to methyl vinyl ketone (two species, one forming bond).",
+      "smiles": "CC1=C([O-])CCCC1=O.C=CC(C)=O",
+      "arrows": [
+        "from=atom:3,to=bond:2-3",
+        "from=bond:1-2,to=between:1-9",
+        "from=bond:9-10,to=bond:10-11",
+        "from=bond:11-13,to=atom:13"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "CC1=C([O-])CCCC1=O",
+          "inchikey": "NHMJKYVPXYBHSL-UHFFFAOYSA-M"
+        },
+        {
+          "canonical_smiles": "C=CC(C)=O",
+          "inchikey": "FUSUHKVFWTUUBE-UHFFFAOYSA-N"
+        }
+      ]
+    },
+    {
+      "id": "robinson_aldol",
+      "transformation": "Robinson annulation, step 2: intramolecular aldol of the Michael adduct's methyl-ketone enolate onto a ring carbonyl (fused six-membered ring).",
+      "smiles": "CC1(CCC([O-])=C)C(=O)CCCC1=O",
+      "arrows": [
+        "from=atom:5,to=bond:4-5",
+        "from=bond:4-6,to=between:6-7",
+        "from=bond:7-8,to=atom:8"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "C=C([O-])CCC1(C)C(=O)CCCC1=O",
+          "inchikey": "FBYGODCKZUMFRQ-UHFFFAOYSA-M"
+        }
+      ]
+    },
+    {
+      "id": "da_butadiene",
+      "transformation": "Diels-Alder of buta-1,3-diene and methyl acrylate: the open-chain diene has to be drawn s-cis.",
+      "smiles": "C=CC=C.C=CC(=O)OC",
+      "arrows": [
+        "from=bond:4-5,to=between:5-0",
+        "from=bond:0-1,to=bond:1-2",
+        "from=bond:2-3,to=between:3-4"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "C=CC=C",
+          "inchikey": "KAKZBPTYRLMSJV-UHFFFAOYSA-N"
+        },
+        {
+          "canonical_smiles": "C=CC(=O)OC",
+          "inchikey": "BAPJBEWLBFYGME-UHFFFAOYSA-N"
+        }
+      ]
+    },
+    {
+      "id": "chorismate_claisen",
+      "transformation": "Chorismate -> prephenate Claisen (chorismate mutase): a [3,3] across the cyclohexadiene ring (bridged pericyclic ring).",
+      "smiles": "C=C(O[C@@H]1C=C(C=C[C@H]1O)C(=O)O)C(=O)O",
+      "arrows": [
+        "from=bond:0-1,to=between:0-5",
+        "from=bond:2-3,to=bond:1-2",
+        "from=bond:4-5,to=bond:3-4"
+      ],
+      "species": [
+        {
+          "canonical_smiles": "C=C(O[C@@H]1C=C(C(=O)O)C=C[C@H]1O)C(=O)O",
+          "inchikey": "WTFXTQVDAKGDEY-HTQZYQBOSA-N"
+        }
+      ]
+    }
+  ]
+}
