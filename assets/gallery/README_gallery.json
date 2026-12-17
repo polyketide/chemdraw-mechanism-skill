@@ -1,0 +1,107 @@
+[
+ {
+  "id": "orgsyn_benzoin_step1",
+  "exit": 0,
+  "png": "assets/gallery/orgsyn_benzoin_step1.png",
+  "cdxml": "assets/gallery/orgsyn_benzoin_step1.cdxml",
+  "min_margin_pt": 30.2,
+  "ruler_flags": "none",
+  "identity": "same",
+  "arrows": [
+   "180 deg arc, 58.5 pt long (2.6 bond lengths end to end), from a drawn lone pair; could not avoid: {'bond_near': 1.2, 'angle': 12.0, 'along_bond': 5.7, 'lone_pair': 3.7}",
+   "180 deg arc, 14.8 pt long (0.66 bond lengths end to end)"
+  ]
+ },
+ {
+  "id": "orgsyn_grignard_ester_step1",
+  "exit": 0,
+  "png": "assets/gallery/orgsyn_grignard_ester_step1.png",
+  "cdxml": "assets/gallery/orgsyn_grignard_ester_step1.cdxml",
+  "min_margin_pt": 30.2,
+  "ruler_flags": "none",
+  "identity": "same",
+  "arrows": [
+   "60 deg arc, 31.3 pt long (2.08 bond lengths end to end); could not avoid: {'bond_near': 1.2, 'angle': 4.5}",
+   "180 deg arc, 13.4 pt long (0.59 bond lengths end to end)"
+  ]
+ },
+ {
+  "id": "orgsyn_fischer_ester_activation",
+  "exit": 0,
+  "png": "assets/gallery/orgsyn_fischer_ester_activation.png",
+  "cdxml": "assets/gallery/orgsyn_fischer_ester_activation.cdxml",
+  "min_margin_pt": 30.2,
+  "ruler_flags": "none",
+  "identity": "same",
+  "arrows": [
+   "60 deg arc, 28.8 pt long (1.92 bond lengths end to end), from a drawn lone pair; could not avoid: {'bond_near': 1.2, 'angle': 4.5, 'lone_pair': 0.3}",
+   "245 deg arc, 13.6 pt long (0.37 bond lengths end to end); could not avoid: {'angle': 3.0, 'wrong_end': 0.8}"
+  ]
+ },
+ {
+  "id": "mcsa_0001_glutamate_racemase_model",
+  "exit": 0,
+  "png": "assets/gallery/mcsa_0001_glutamate_racemase_model.png",
+  "cdxml": "assets/gallery/mcsa_0001_glutamate_racemase_model.cdxml",
+  "min_margin_pt": 30.1,
+  "ruler_flags": "none",
+  "identity": "same",
+  "arrows": [
+   "120 deg arc, 35.9 pt long (2.07 bond lengths end to end), from a drawn lone pair; could not avoid: {'lone_pair': 2.5}",
+   "210 deg arc, 12.2 pt long (0.45 bond lengths end to end); could not avoid: {'angle': 1.5, 'short': 1.9, 'along_bond': 2.2}"
+  ]
+ },
+ {
+  "id": "mcsa_0002_serine_protease_model",
+  "exit": 0,
+  "png": "assets/gallery/mcsa_0002_serine_protease_model.png",
+  "cdxml": "assets/gallery/mcsa_0002_serine_protease_model.cdxml",
+  "min_margin_pt": 30.0,
+  "ruler_flags": "none",
+  "identity": "same",
+  "arrows": [
+   "120 deg arc, 36.9 pt long (2.13 bond lengths end to end), from a drawn lone pair; could not avoid: {'bond_near': 1.2, 'along_bond': 0.6, 'lone_pair': 1.5}",
+   "210 deg arc, 15.8 pt long (0.58 bond lengths end to end)"
+  ]
+ },
+ {
+  "id": "mcsa_0003_chorismate_claisen",
+  "exit": 0,
+  "png": "assets/gallery/mcsa_0003_chorismate_claisen.png",
+  "cdxml": "assets/gallery/mcsa_0003_chorismate_claisen.cdxml",
+  "min_margin_pt": 30.1,
+  "ruler_flags": "none",
+  "identity": "same",
+  "arrows": [
+   "180 deg arc, 22.6 pt long (1.0 bond lengths end to end)",
+   "180 deg arc, 17.0 pt long (0.75 bond lengths end to end)",
+   "180 deg arc, 18.0 pt long (0.8 bond lengths end to end)"
+  ]
+ },
+ {
+  "id": "canonical_dmapp_ionization",
+  "exit": 0,
+  "png": "assets/gallery/canonical_dmapp_ionization.png",
+  "cdxml": "assets/gallery/canonical_dmapp_ionization.cdxml",
+  "min_margin_pt": 30.1,
+  "ruler_flags": "none",
+  "identity": "same",
+  "arrows": [
+   "180 deg arc, 14.7 pt long (0.65 bond lengths end to end)"
+  ]
+ },
+ {
+  "id": "canonical_diels_alder",
+  "exit": 0,
+  "png": "assets/gallery/canonical_diels_alder.png",
+  "cdxml": "assets/gallery/canonical_diels_alder.cdxml",
+  "min_margin_pt": 30.1,
+  "ruler_flags": "none",
+  "identity": "same",
+  "arrows": [
+   "120 deg arc, 24.6 pt long (1.41 bond lengths end to end)",
+   "180 deg arc, 15.5 pt long (0.69 bond lengths end to end)",
+   "150 deg arc, 36.0 pt long (1.85 bond lengths end to end)"
+  ]
+ }
+]

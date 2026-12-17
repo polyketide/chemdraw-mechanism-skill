@@ -1997,7 +1997,7 @@ def abbrev_how(nd):
 
 
 def build(smiles, arrows, out, fmt="PNG", colour="black", lone_pairs=True, keep=None, verbose=True, timeout=600, abbrev=None,
-          style="author", fold=True, prochiral_h=None, final_render=True, head_size=None, no_clean=False):
+          style="author", fold=True, prochiral_h=None, final_render=True, head_size=None, no_clean=False, explain=None):
     """-> report dict. Writes `out`, and the ChemDraw document as `<out stem>.cdxml` (or `keep`).
     head_size (v47, opt-in, for drawing candidates): another head for this style's curved arrows -- a HeadSize
     (800) or "HeadSize/ArrowheadCenterSize/ArrowheadWidth", written for 0.60 pt lines (`curly_arrows.set_head`).
@@ -2312,10 +2312,26 @@ def build(smiles, arrows, out, fmt="PNG", colour="black", lone_pairs=True, keep=
             c = dot_fixed.get(key) or CA.radical_site(sc, key)
             held.append({"kind": "Reserved", "box": (c[0] - 2.2, c[1] - 2.2, c[0] + 2.2, c[1] + 2.2), "owner": key})
         sc.symbols += held
+        trace = [] if explain else None
         try:
-            placed = CA.place(sc, specs, lone_pairs=lone_pairs)
+            placed = CA.place(sc, specs, lone_pairs=lone_pairs, trace=trace)
         except ValueError as e:
             sys.exit(f"ERROR: {e}")
+        if explain:
+            # v1.1: opt-in record of what place() saw and weighed (examples/explain_arrow_placement.py draws it)
+            smiles_index = {}
+            for g in range(sum(len(c["ids"]) for c in comps)):
+                k, key = _owner(comps, g)
+                nid = str(int(key) + offs[k])
+                if nid in sc.atoms:
+                    smiles_index[nid] = g
+            with open(explain, "w", encoding="utf-8") as fh:
+                json.dump({"smiles": smiles, "bond_length_pt": sc.bl, "smiles_index_of_node": smiles_index,
+                           "atoms": {k: {"p": list(a["p"]), "box": list(a["box"]) if a["box"] else None,
+                                         "el": a["el"], "charge": a["charge"]} for k, a in sc.atoms.items()},
+                           "bonds": [{"a": b["a"], "b": b["b"], "order": b["order"]} for b in sc.bonds],
+                           "symbols": [{"kind": sy["kind"], "box": list(sy["box"])} for sy in sc.symbols],
+                           "arrows": trace}, fh, indent=1)
         sc.symbols = [sy for sy in sc.symbols if sy["kind"] != "Reserved"]
         ink = []
         for c in placed:
@@ -3298,6 +3314,9 @@ def main():
                          "at two atoms face to face (the v45 layout; such steps are then reported, exit 2)")
     ap.add_argument("--prochiral-h", action="append", default=[], metavar="H=R|S",
                     help="explicit H atom index drawn as the pro-R or pro-S hydrogen of its carbon, e.g. 8=R (v46)")
+    ap.add_argument("--explain-json", metavar="PATH",
+                    help="v1.1: write the scene and every scored arrow candidate to PATH (drawn by "
+                         "examples/explain_arrow_placement.py); changes nothing in the figure")
     ap.add_argument("--no-clean", action="store_true",
                     help="skip ChemDraw Clean Up on pass 1 (for panels where Clean Up causes label overlaps)")
     a = ap.parse_args()
@@ -3331,7 +3350,7 @@ def main():
         ap.error("no arrow given; for a structure without arrows use `studio.py chemdraw --smiles`")
     r = build(smiles, arrows, a.out, fmt=a.format, colour=a.colour, lone_pairs=not a.no_lone_pairs, keep=a.keep_cdxml,
               abbrev=a.abbrev, style=a.style, fold=not a.no_fold, prochiral_h=prochiral, head_size=a.head_size,
-              no_clean=no_clean)
+              no_clean=no_clean, explain=a.explain_json)
     sys.exit(2 if (r["ruler"]["flagged"] or any(r["ruler"]["page_flags"].values()) or r["ruler"]["unread"]
                    or r["identity"] not in ("same",) or r["layout_miss_bl"] > 0.8
                    or r["intent"]["points_at_another_atom"] or r["intent"]["crosses_its_own_bond"]

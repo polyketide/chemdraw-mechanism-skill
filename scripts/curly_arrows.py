@@ -1355,10 +1355,15 @@ def _score(sc, c, others):
 
 
 # ----------------------------------------------------------------------------- placement
-def place(sc, specs, lone_pairs=True):
+def place(sc, specs, lone_pairs=True, trace=None):
     """-> one placed arrow per spec, in order. spec: {"from": anchor, "to": anchor, "kind": "2e"|"1e",
     optional "angle": deg, "side": +1|-1, "lone_pair": bool}. Raises ValueError for an arrow that
-    cannot be drawn (the two ends on the same spot, nothing visible between the two labels)."""
+    cannot be drawn (the two ends on the same spot, nothing visible between the two labels).
+
+    `trace` (v1.1, opt-in, default None): a list that receives, per arrow, every ARC candidate that was
+    scored, with its total and the parts of its score against the final choice of the other arrows, and
+    which one was drawn. It only records; the choice is the same with or without it
+    (`examples/explain_arrow_placement.py` draws it)."""
     opts = {"lone_pairs": lone_pairs}
     cands, ctx = [], []
     for n, s in enumerate(specs):
@@ -1403,7 +1408,26 @@ def place(sc, specs, lone_pairs=True):
         others = [o for m, o in enumerate(chosen) if m != n]
         c["score"], c["parts"] = _score(sc, c, others)
         c["hard"] = hard_defects(sc, c, others)
+    if trace is not None:
+        for n, cs in enumerate(cands):
+            others = [o for m, o in enumerate(chosen) if m != n]
+            rows = []
+            for c in cs:
+                total, parts = _score(sc, c, others)
+                rows.append(_trace_row(c, total, parts, c is chosen[n]))
+            if not any(r["chosen"] for r in rows):       # an S-curve from _s_pass replaced every arc
+                rows.append(_trace_row(chosen[n], chosen[n]["score"], chosen[n]["parts"], True))
+            trace.append({"spec": {k: v for k, v in specs[n].items() if k in ("from", "to", "kind")}, "candidates": rows})
     return chosen
+
+
+def _trace_row(c, total, parts, chosen):
+    ch = _sub(c["head"], c["tail"])
+    side = 1 if _cross(ch, c["bulge"]) >= 0 else -1
+    return {"angle": c.get("angle"), "side": side, "shape": c.get("shape", "arc"), "score": round(total, 3),
+            "parts": {k: round(v, 3) for k, v in parts.items()}, "chosen": chosen,
+            "lone_pair": bool(c.get("lp")), "tail": list(c["tail"]), "head": list(c["head"]),
+            "arc": [list(p) for p in thin(c["arc"], 1.5)], "head_poly": [list(p) for p in c["head_poly"]]}
 
 
 def hard_defects(sc, c, others):

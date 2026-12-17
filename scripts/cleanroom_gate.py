@@ -32,7 +32,7 @@ FORBIDDEN_PATTERNS = {
     ),
 }
 
-SCAN_EXTS = {".py", ".sh", ".md", ".json", ".jsonl", ".yaml", ".yml", ".toml", ".txt", ".csv"}
+SCAN_EXTS = {".py", ".sh", ".md", ".json", ".jsonl", ".yaml", ".yml", ".toml", ".txt", ".csv", ".cdxml"}
 
 def main() -> int:
     violations = []

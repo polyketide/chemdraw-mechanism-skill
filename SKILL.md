@@ -1,6 +1,6 @@
 ---
 name: chemdraw-mechanism-skill
-version: 1.0.0
+version: 1.1.0
 description: >-
   Local-first organic & bioorganic structure, reaction-scheme, and curved-arrow mechanism
   drawing toolkit for AI agents. Drives RDKit ACS-1996, optional EPAM Indigo, optional PyMOL 3D,
@@ -20,6 +20,7 @@ Local-first chemical structure, reaction-scheme, and curved-arrow mechanism rend
   - 2-electron (double-barb) and 1-electron (fishhook) curved arrows in editable `.cdxml` or offline PNG overlay mode;
   - Two built-in geometric house presets: `--style author` (default plain charges + lone-pair dots) and `--style circled` (circled `(+)`/`(-)` charges with calibrated arc schedule);
   - Zero-occlusion geometric auditing against bonds, atoms, labels, lone pairs, radicals, brackets, and formal charges.
+- **Placement Explainer (`mechanism_step.py --explain-json`, `examples/explain_arrow_placement.py`)**: records every candidate arc `curly_arrows.place()` scored and why the drawn one won; opt-in, changes nothing in the figure. Gallery of all open examples: `examples/render_gallery.py` → `assets/gallery/`.
 - **Four-Side Margin Gate (`png_margin.py`)**: Automatically measures and pads exported PNGs to >= 28.8 pt on every edge to prevent label clipping.
 
 ## Quick Commands

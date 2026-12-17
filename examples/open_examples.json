@@ -19,11 +19,11 @@
       "category": "organic_synthesis_oa",
       "source_license": "Open Access (Organic Syntheses)",
       "source_doi": "10.15227/orgsyn.006.0032",
-      "title": "Grignard addition: phenyl anion addition to ethyl acetate carbonyl",
-      "smiles": "CCOC(C)=O.[c-]1ccccc1",
+      "title": "Grignard addition: phenylmagnesium bromide C-Mg bond adds to the ethyl acetate carbonyl",
+      "smiles": "CCOC(C)=O.Br[Mg]c1ccccc1",
       "arrows": [
-        "from=atom:6,to=atom:2",
-        "from=bond:2-4,to=atom:4"
+        "from=bond:7-8,to=atom:3",
+        "from=bond:3-5,to=atom:5"
       ]
     },
     {
@@ -32,7 +32,7 @@
       "source_license": "Public domain reaction archetype",
       "source_doi": "10.1002/cber.189502803176",
       "title": "Fischer esterification: methanol addition to protonated benzoic acid",
-      "smiles": "O=C(O)c1ccccc1.CO",
+      "smiles": "[OH+]=C(O)c1ccccc1.CO",
       "arrows": [
         "from=atom:10,to=atom:1",
         "from=bond:0-1,to=atom:0"
@@ -70,12 +70,12 @@
       "source_license": "CC BY 4.0 (EMBL-EBI M-CSA)",
       "mcsa_id": 421,
       "ec": "5.4.99.5",
-      "title": "Chorismate mutase [3,3]-sigmatropic rearrangement (vinyl allyl ether model)",
-      "smiles": "C=COC=CC",
+      "title": "Chorismate mutase [3,3]-sigmatropic rearrangement (allyl vinyl ether model)",
+      "smiles": "C=COCC=C",
       "arrows": [
-        "from=bond:0-1,to=between:0-4",
-        "from=bond:3-4,to=bond:2-3",
-        "from=bond:1-2,to=atom:2"
+        "from=bond:4-5,to=between:5-0",
+        "from=bond:0-1,to=bond:1-2",
+        "from=bond:2-3,to=bond:3-4"
       ]
     },
     {
