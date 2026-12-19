@@ -32,9 +32,9 @@ class Doc:
         d = {"id": s._id(), "B": a, "E": b}
         if order: d["Order"] = order
         d.update(kw); s.bonds.append(d)
-    def text(s, x, y, t):
+    def text(s, x, y, t, tags=None):
         x = min(max(x, MINC), W - MINC - 4 * len(t)); y = min(max(y, MINC), H - MINC)
-        s.texts.append((s._id(), x, y, t))
+        s.texts.append((s._id(), x, y, t, tags or {}))
     def arc(s, cx, cy, r):
         s.graphics.append({"id": s._id(), "GraphicType": "Arc", "ArcType": "Plain",
                            "BoundingBox": "%.2f %.2f %.2f %.2f" % (cx + r, cy, cx, cy - r)})
@@ -52,8 +52,14 @@ class Doc:
                 o.append("<n %s/>" % _a(d))
         o += ["<b %s/>" % _a(b) for b in s.bonds]
         o.append("</fragment>")
-        for i, x, y, t in s.texts:
-            o.append('<t id="%d" p="%.2f %.2f"><s font="3" size="10">%s</s></t>' % (i, x, y, escape(t)))
+        for item in s.texts:
+            i, x, y, t = item[0], item[1], item[2], item[3]
+            tags = item[4] if len(item) > 4 else {}
+            if tags:
+                ot = "".join('<objecttag Name="%s" Value="%s"/>' % (escape(k), escape(str(v))) for k, v in tags.items())
+                o.append('<t id="%d" p="%.2f %.2f"><s font="3" size="10">%s</s>%s</t>' % (i, x, y, escape(t), ot))
+            else:
+                o.append('<t id="%d" p="%.2f %.2f"><s font="3" size="10">%s</s></t>' % (i, x, y, escape(t)))
         o += ["<graphic %s/>" % _a(g) for g in s.graphics]
         o.append("</page></CDXML>\n"); return "\n".join(o)
 
@@ -79,7 +85,7 @@ def _g1():
     d.bond(o1, cg); d.bond(cg, o2, "2")
     d.bond(hg, ne, "hydrogen"); d.bond(hd, o1, "hydrogen")
     d.text(60, 200, "Ser195"); d.text(150, 200, "His57"); d.text(236, 200, "Asp102")
-    d.text(140, 130, "2.8 \u00c5"); d.arc(170, 230, 120)
+    d.text(140, 130, "2.8 \u00c5", tags={"source": "xray", "distance_source": "pdb:1ACB|xray"}); d.arc(170, 230, 120)
     spec = {"name": "serine_protease_triad", "residues": ["Ser195", "His57", "Asp102"],
             "interactions": [{"type": "hbond", "a": "Ser195.OG", "b": "His57.NE2", "distance": "2.8 \u00c5"},
                              {"type": "hbond", "a": "His57.ND1", "b": "Asp102.OD1"}],

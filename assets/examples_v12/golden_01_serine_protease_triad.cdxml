@@ -32,6 +32,6 @@
 <t id="1025" p="60.00 200.00"><s font="3" size="10">Ser195</s></t>
 <t id="1026" p="150.00 200.00"><s font="3" size="10">His57</s></t>
 <t id="1027" p="236.00 200.00"><s font="3" size="10">Asp102</s></t>
-<t id="1028" p="140.00 130.00"><s font="3" size="10">2.8 Å</s></t>
+<t id="1028" p="140.00 130.00"><s font="3" size="10">2.8 Å</s><objecttag Name="source" Value="xray"/><objecttag Name="distance_source" Value="pdb:1ACB|xray"/></t>
 <graphic id="1029" GraphicType="Arc" ArcType="Plain" BoundingBox="290.00 230.00 170.00 110.00"/>
 </page></CDXML>
