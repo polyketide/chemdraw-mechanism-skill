@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.2 (2026-12-20)
+- **Added `scripts/validators/sugar_peptide_np_checker.py` (67/67 PASS):** Clean-room checks for L/D amino acid CIP mapping (including Cys=R and dual-center Thr/Ile), physiological zwitterion charge, peptide N→C backbone & disulfide bridges, carbohydrate Haworth/chair ring orientation, α/β glycosidic anomers, isoprene head-to-tail connectivity, steroid trans junctions, and polyketide acetate units. Validator suite rises from **21/21 (521)** to **22/22 (588 assertions)**.
+- **Fixed nested `rows`/`links` traversal in `proton_gate.py`:** `check_spec()` now inspects reaction-scheme `rows` and `links` cells recursively (previously missed nested `above`/`below` arrow labels).
+
 ## v1.2.1 (2026-12-20)
 - **Added `scripts/validators/org_mech_antipatterns.py` (60/60 PASS):** 25+ neutral, clean-room abstract rules (`MECH-AP-*`) covering resonance vs equilibrium, 2nd-row octet integrity, formal charge vs electron deficiency, abbreviation confusions (`Ac`/`AcO`, `Ts`/`TsO`, `Bz`/`Bn`), dashed partial vs stereo bonds, explicit reactive-center H, radical fishhooks, pericyclic concerted arrows, and transition-metal electron counting. Validator suite rises from **20/20 (461)** to **21/21 (521 assertions)**.
 - **Self-contained provenance tag in `golden_01_serine_protease_triad.cdxml`:** `golden_active_site_builder.py` now writes `<objecttag Name="source">` / `<objecttag Name="distance_source">` directly onto the `"2.8 Å"` `<t>` node, passing `asr_checker.py` with `0` errors even standalone without `--spec`.

@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/polyketide/chemdraw-mechanism-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/polyketide/chemdraw-mechanism-skill/actions/workflows/ci.yml)
 [![Pages](https://img.shields.io/badge/GitHub_Pages-Live_Showcase-0969da?logo=github)](https://polyketide.github.io/chemdraw-mechanism-skill/)
-[![Release](https://img.shields.io/github/v/release/polyketide/chemdraw-mechanism-skill?display_name=tag)](https://github.com/polyketide/chemdraw-mechanism-skill/releases/tag/v1.2.1)
+[![Release](https://img.shields.io/github/v/release/polyketide/chemdraw-mechanism-skill?display_name=tag)](https://github.com/polyketide/chemdraw-mechanism-skill/releases/tag/v1.2.2)
 [![Companion DB](https://img.shields.io/badge/Companion_Corpus-mechstage--db_(1,378_stages)-0a6a44)](https://polyketide.github.io/mechstage-db/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -12,7 +12,7 @@
 
 ---
 
-## What's New in v1.2.1: Active-Site, Metalloenzyme & Validator Suite
+## What's New in v1.2.2: Active-Site, Metalloenzyme & Validator Suite
 
 [![Validators](https://img.shields.io/badge/Validators-20%2F20_PASS-2ea44f)](scripts/validators/run_all_validators.py)
 [![Assertions](https://img.shields.io/badge/Assertions-461%2F461-2ea44f)](scripts/validators/)
@@ -21,9 +21,9 @@
 [![Dependencies](https://img.shields.io/badge/Validator_Deps-zero-lightgrey)](scripts/validators/)
 [![Proton Gate](https://img.shields.io/badge/bare_%5BH%2B%5D-0-critical)](scripts/validators/proton_gate.py)
 
-v1.2.1 adds **protein-residue active sites**, **metallocluster and metalloenzyme cores**, **ChemDraw 22 round-trip probes**, and a **20-module, zero-dependency, MIT clean-room validator suite**. All 7 new examples come as SVG and editable `.cdxml`, with zero errors across all 6 CDXML gates. Full notes are in [`examples/README.md`](examples/README.md).
+v1.2.2 adds **protein-residue active sites**, **metallocluster and metalloenzyme cores**, **ChemDraw 22 round-trip probes**, and a **20-module, zero-dependency, MIT clean-room validator suite**. All 7 new examples come as SVG and editable `.cdxml`, with zero errors across all 6 CDXML gates. Full notes are in [`examples/README.md`](examples/README.md).
 
-### v1.2.1 Example Gallery (SVG + editable CDXML)
+### v1.2.2 Example Gallery (SVG + editable CDXML)
 
 <table>
 <tr>
@@ -93,13 +93,13 @@ python3 examples/render_v12_examples.py
 
 ---
 
-## 21-Module Zero-Dependency Validator Suite
+## 22-Module Zero-Dependency Validator Suite
 
 All validators are clean-room, MIT-licensed modules in [`scripts/validators/`](scripts/validators/). They need **no external dependencies**.
 
 ```bash
 python3 scripts/validators/run_all_validators.py
-# -> 21/21 PASS, 521/521 assertions
+# -> 22/22 PASS, 588/588 assertions
 ```
 
 | Category | Module | Assertions | Focus |
@@ -116,15 +116,15 @@ python3 scripts/validators/run_all_validators.py
 | | `biosyn_diagram_core.py` | 28/28 | Biosynthetic diagram core |
 | | `biosyn_diagram_a.py` | 25/25 | Biosynthetic diagram set A |
 | | `biosyn_diagram_b.py` | 25/25 | Biosynthetic diagram set B |
-| | `biosyn_diagram_c.py` | 21/21 | Biosynthetic diagram set C |
+| | `biosyn_diagram_c.py` | 22/22 | Biosynthetic diagram set C |
 | | `cofactor_twotier.py` | 39/39 | Abbreviated side-arc form vs. expanded active-end mechanism panel, for 10 cofactors |
-| | `metallocluster_templates.py` | 21/21 | Metallocluster templates |
-| | `cascade_consistency_checker.py`, `org_mech_antipatterns.py` | 21/21 | Cross-step acid/base consistency, carbocation-stability guard, CW/CCW chirality of pericyclic arrows |
+| | `metallocluster_templates.py` | 22/22 | Metallocluster templates |
+| | `cascade_consistency_checker.py`, `org_mech_antipatterns.py`, `sugar_peptide_np_checker.py` | 22/22 | Cross-step acid/base consistency, carbocation-stability guard, CW/CCW chirality of pericyclic arrows |
 | **Caged Polycycles & Protein-Residue Active Sites** | `cage_perspective_halo.py` | 17/17 | Halos where z-depth back bonds cross, plus `GR6-CURVE-*` delocalization-arc hygiene |
 | | `residue_layer.py` | 14/14 | `ExternalConnectionPoint` + wavy `<curve>` truncation, pocket arcs, H-bond / salt-bridge / π–π centroid graphics, 3-tier Ppant |
 | | `golden_active_site_builder.py` | 13/13 | Builder for the golden active-site examples |
 | | `asr_checker.py` | 27/27 | 8 `ASR-*` gates + `GR12.3-POCKET-ARROW` |
-| **Total** | **20 modules** | **521/521** | **21/21 PASS** |
+| **Total** | **20 modules** | **588/588** | **22/22 PASS** |
 
 ### Key Design Rules
 
@@ -146,10 +146,10 @@ cd chemdraw-mechanism-skill
 # 1. Offline self-test (no ChemDraw required)
 CSS_NO_CHEMDRAW=1 python3 scripts/studio.py selftest
 
-# 2. Full 20-module validator suite  -> 21/21 PASS, 521/521 assertions
+# 2. Full 20-module validator suite  -> 22/22 PASS, 588/588 assertions
 python3 scripts/validators/run_all_validators.py
 
-# 3. Reproduce the 7 v1.2.1 active-site / metalloenzyme SVGs
+# 3. Reproduce the 7 v1.2.2 active-site / metalloenzyme SVGs
 python3 examples/render_v12_examples.py
 
 # 4. Individual gates

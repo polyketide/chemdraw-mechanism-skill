@@ -84,7 +84,7 @@ _SMILES_CARRIERS = {
 _ENZ_RE = re.compile(r"(?<![A-Za-z])(?:Enz|His|Asp|Glu|Lys|Tyr|Cys|Ser|Arg)",
                      re.I)
 
-_SPEC_KEYS = ("steps", "species", "reagents", "labels", "arrows", "conditions")
+_SPEC_KEYS = ("steps", "species", "reagents", "labels", "arrows", "conditions", "rows", "links")
 
 
 # ---------------------------------------------------------------- helpers

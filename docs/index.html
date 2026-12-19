@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>chemdraw-mechanism-skill v1.2.1 — Clean-Room ChemDraw Mechanism Toolkit</title>
-<meta name="description" content="chemdraw-mechanism-skill v1.2.1: MIT-licensed, clean-room ChemDraw CDXML mechanism generation with 21 validators, 461 self-tests, active-site and metalloenzyme examples.">
+<title>chemdraw-mechanism-skill v1.2.2 — Clean-Room ChemDraw Mechanism Toolkit</title>
+<meta name="description" content="chemdraw-mechanism-skill v1.2.2: MIT-licensed, clean-room ChemDraw CDXML mechanism generation with 22 validators, 461 self-tests, active-site and metalloenzyme examples.">
 <style>
   :root{
     --bg:#ffffff;--bg-alt:#f8fafc;--ink:#0f172a;--ink-2:#334155;--muted:#64748b;
@@ -134,7 +134,7 @@
 
 <nav class="top" aria-label="Primary">
   <div class="wrap">
-    <a class="brand" href="#top">chemdraw-mechanism-skill <span>v1.2.1</span></a>
+    <a class="brand" href="#top">chemdraw-mechanism-skill <span>v1.2.2</span></a>
     <ul>
       <li><a href="#active-site">Active Site</a></li>
       <li><a href="#gallery">Gallery</a></li>
@@ -150,14 +150,14 @@
 <header class="hero" id="top">
   <div class="wrap">
     <div class="eyebrow">Open-source · MIT · Clean-room</div>
-    <h1>chemdraw-mechanism-skill<span class="ver">v1.2.1</span></h1>
+    <h1>chemdraw-mechanism-skill<span class="ver">v1.2.2</span></h1>
     <p class="value">
       Generate publication-grade, ChemDraw&nbsp;22–native <code>.cdxml</code> reaction mechanisms — curved arrows,
       protein-residue active sites, cofactors and metalloclusters — gated by a dependency-free suite of
       clean-room validators grounded in IUPAC&nbsp;2008 graphical-representation standards.
     </p>
     <div class="pills" role="list">
-      <span class="pill ok" role="listitem"><b>21/21</b> Validators</span>
+      <span class="pill ok" role="listitem"><b>22/22</b> Validators</span>
       <span class="pill ok" role="listitem"><b>461</b> Self-Tests</span>
       <span class="pill" role="listitem"><b>7</b> Active-Site/Metallo SVGs</span>
       <span class="pill" role="listitem"><b>8</b> Open ChemDraw Examples</span>
@@ -189,7 +189,7 @@
 <!-- 3. ACTIVE-SITE & METALLO -->
 <section id="active-site" data-section>
   <div class="wrap">
-    <div class="eyebrow">New in v1.2.1</div>
+    <div class="eyebrow">New in v1.2.2</div>
     <h2>Active-Site &amp; Metalloenzyme Gallery</h2>
     <p class="lede">
       Seven SVG renders, each backed by a native <code>.cdxml</code> source under
@@ -399,7 +399,7 @@
 <section id="validators" class="alt">
   <div class="wrap">
     <div class="eyebrow">scripts/validators/ · zero external deps</div>
-    <h2>21 Clean-Room Validator Suite Architecture</h2>
+    <h2>22 Clean-Room Validator Suite Architecture</h2>
     <p class="lede">Twenty independently written MIT validators, organised into four layers. Every assertion is a self-test runnable with the Python standard library alone.</p>
 
     <div class="matrix">
@@ -433,10 +433,10 @@
           <li><div class="row"><code>biosyn_diagram_core.py</code><span class="score">28/28</span></div></li>
           <li><div class="row"><code>biosyn_diagram_a.py</code><span class="score">25/25</span></div></li>
           <li><div class="row"><code>biosyn_diagram_b.py</code><span class="score">25/25</span></div></li>
-          <li><div class="row"><code>biosyn_diagram_c.py</code><span class="score">21/21</span></div></li>
+          <li><div class="row"><code>biosyn_diagram_c.py</code><span class="score">22/22</span></div></li>
           <li><div class="row"><code>cofactor_twotier.py</code><span class="score">39/39</span></div><span class="note">Side-arc abbreviated vs. panel active-end expanded, 10 cofactors.</span></li>
-          <li><div class="row"><code>metallocluster_templates.py</code><span class="score">21/21</span></div></li>
-          <li><div class="row"><code>cascade_consistency_checker.py</code><span class="score">21/21</span></div><span class="note">Cross-step acid/base, carbocation guard, pericyclic CW/CCW chirality.</span></li>
+          <li><div class="row"><code>metallocluster_templates.py</code><span class="score">22/22</span></div></li>
+          <li><div class="row"><code>cascade_consistency_checker.py</code><span class="score">22/22</span></div><span class="note">Cross-step acid/base, carbocation guard, pericyclic CW/CCW chirality.</span></li>
         </ul>
       </div>
 
@@ -453,7 +453,7 @@
     </div>
 
     <div class="total">
-      <strong>21/21 PASS · 521/521 assertions</strong>
+      <strong>22/22 PASS · 588/588 assertions</strong>
       <code>python3 scripts/validators/run_all_validators.py</code>
       <span>Enforced in CI via <code>.github/workflows/ci.yml</code></span>
     </div>
@@ -493,11 +493,11 @@
 <span class="p">$ </span>git clone https://github.com/polyketide/chemdraw-mechanism-skill.git
 <span class="p">$ </span>cd chemdraw-mechanism-skill
 
-<span class="c"># 2. Run all 21 clean-room validators</span>
+<span class="c"># 2. Run all 22 clean-room validators</span>
 <span class="p">$ </span>python3 scripts/validators/run_all_validators.py
-<span class="o">21/21 PASS, 521/521 assertions</span>
+<span class="o">22/22 PASS, 588/588 assertions</span>
 
-<span class="c"># 3. Open a v1.2.1 example in ChemDraw 22</span>
+<span class="c"># 3. Open a v1.2.2 example in ChemDraw 22</span>
 <span class="p">$ </span>open assets/examples_v12/golden_01_serine_protease_triad.cdxml</pre>
     </div>
 
@@ -516,7 +516,7 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h4>chemdraw-mechanism-skill v1.2.1</h4>
+        <h4>chemdraw-mechanism-skill v1.2.2</h4>
         <p>Released under the <a href="https://github.com/polyketide/chemdraw-mechanism-skill/blob/main/LICENSE">MIT License</a>.</p>
         <p><a href="https://github.com/polyketide/chemdraw-mechanism-skill">Repository</a> · <a href="https://polyketide.github.io/chemdraw-mechanism-skill/">Pages</a></p>
       </div>
