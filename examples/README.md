@@ -1,8 +1,8 @@
-# Examples — Walkthrough Guide (v1.2.0)
+# Examples — Walkthrough Guide (v1.3.0)
 
-This directory contains runnable examples for **chemdraw-mechanism-skill**. It covers the open gallery, the v1.2.0 active-site and metalloenzyme examples, the clean-room validator suite, and the ChemDraw 22 round-trip probes.
+This directory contains runnable examples for **chemdraw-mechanism-skill**. It covers the open gallery, the v1.3.0 RCSB-PDB-verified active-site and metalloenzyme examples, the clean-room validator suite, and the ChemDraw 22 round-trip probes.
 
-- **Repository:** <https://github.com/polyketide/chemdraw-mechanism-skill> (MIT, v1.2.0)
+- **Repository:** <https://github.com/polyketide/chemdraw-mechanism-skill> (MIT, v1.3.0)
 - **CI:** `.github/workflows/ci.yml`
 - **Docs / Pages:** <https://polyketide.github.io/chemdraw-mechanism-skill/>
 - **Companion open corpus:** [mechstage-db](https://github.com/polyketide/mechstage-db)
@@ -16,7 +16,7 @@ All commands below run from the **repository root** with plain `python3`. The va
 ## Contents
 
 1. [Quick Start](#0-quick-start)
-2. [Reproducing the 7 v1.2.0 Active-Site & Metalloenzyme Examples](#1-reproducing-the-7-v120-active-site--metalloenzyme-examples)
+2. [Reproducing the 7 v1.3.0 Active-Site & Metalloenzyme Examples](#1-reproducing-the-7-v130-active-site--metalloenzyme-examples)
 3. [Step-by-Step CLI Examples](#2-step-by-step-cli-examples)
 4. [ChemDraw 22 Live Round-Trip Probes](#3-chemdraw-22-live-round-trip-probes)
 5. [Existing Open Gallery (v1.1.1)](#4-existing-open-gallery-v111)
@@ -33,39 +33,39 @@ cd chemdraw-mechanism-skill
 # 1) Run the full clean-room validator suite
 python3 scripts/validators/run_all_validators.py
 
-# 2) Regenerate the 7 v1.2.0 SVG+CDXML examples
-python3 examples/render_v12_examples.py
+# 2) Regenerate the 7 v1.3.0 authentic SVG+CDXML examples
+python3 examples/build_authentic_v13_examples.py
 ```
 
 Expected results:
 
-- **Step 1:** `20/20 PASS`, `461/461 assertions`.
-- **Step 2:** 7 SVG+CDXML examples written to `assets/examples_v12/`, with zero errors across all 6 CDXML gates.
+- **Step 1:** `22/22 PASS`, `590/590 assertions`.
+- **Step 2:** 7 SVG+CDXML examples written to `assets/examples_v12/`, with zero errors across all 6 CDXML gates and margins >= 38.6 pt.
 
 ---
 
-## 1. Reproducing the 7 v1.2.0 Active-Site & Metalloenzyme Examples
+## 1. Reproducing the 7 v1.3.0 Active-Site & Metalloenzyme Examples
 
 ```bash
-python3 examples/render_v12_examples.py
+python3 examples/build_authentic_v13_examples.py
 ```
 
 **What happens:**
 
 - Each example is built and written to `assets/examples_v12/` as `.svg` + `.cdxml`.
 - Golden 01 also ships a `.spec.json` and an `.asr_sidecar.json`.
-- Every CDXML passes all 6 CDXML gates with **zero errors**.
+- Every CDXML passes all 6 CDXML gates with **zero errors** (including `ASR-DATIVE-DIR`).
 - The script reports one line per example and finishes with a zero-error summary.
 
 | # | File (`assets/examples_v12/`) | Demonstrates | Key rules / gates satisfied |
 |---|---|---|---|
-| 1 | `golden_01_serine_protease_triad.svg` (+ `.cdxml`, `.spec.json`, `.asr_sidecar.json`) | Ser195–His57–Asp102 catalytic triad. Includes a pocket arc and X-ray provenance (`PDB:1ACB`, `2.8 Å`). | `ExternalConnectionPoint` wavy-curve truncations with zero bond `Display="Wavy"` collision. Passes all 8 `ASR-*` gates plus `GR12.3-POCKET-ARROW`. |
-| 2 | `golden_02_plp_lys_schiff_base.svg` | PLP–Lys258 internal aldimine (Schiff base). | Active end is expanded. The Asp222 salt bridge is drawn as `GR7-001`, with **no covalent bond**. |
-| 3 | `golden_03_cys_acyl_enzyme.svg` | Cys151–His176 covalent thioester acyl-enzyme intermediate. | Oxyanion hole shown as backbone N–H H-bonds (`ASR-COV`, `ASR-HB`). |
-| 4 | `golden_04_acp_ppant_tether.svg` | ACP–Ser36 phosphopantetheine tether. | Uses `wavy_arm` mode. Avoids the ChemDraw nickname trap where `ACP` expands to Ala-Cys-Pro. |
-| 5 | `rsam_4fe4s.svg` | `[4Fe-4S]` radical SAM cubane. | `CrossingBonds` plus a portable `designed_crossing` white halo. Three anionic `Cys-S⁻` ligands (`Order="1"`). Unique-Fe bidentate SAM chelation: `Order="dative"` neutral N and `Order="1"` carboxylato O⁻. |
-| 6 | `p450_cpd_i.svg` | P450 Compound I (`Fe(IV)=O`). | Porphyrin core, axial Cys thiolate, and an oxidation-state tag. |
-| 7 | `facial_triad.svg` | 2-His-1-carboxylate non-heme Fe(IV)=O facial triad. | Two His-N ligands as `Order="dative"`, one anionic carboxylate, and labelled `2-OG` / `O2` sites. |
+| 1 | `golden_01_serine_protease_triad.svg` (+ `.cdxml`, `.spec.json`, `.asr_sidecar.json`) | Ser195–His57–Asp102 catalytic triad with oxyanion hole (Gly193/Ser195 NH) & dashed nucleophilic approach arrow (`PDB:1ACB` chain E, 2.0 Å: `2.95 Å` / `2.87 Å`). | `ExternalConnectionPoint` wavy-curve truncations with zero bond `Display="Wavy"` collision. Passes all 9 `ASR-*` gates plus `GR12.3-POCKET-ARROW`. |
+| 2 | `golden_02_plp_lys_schiff_base.svg` | Full PLP–Lys258 internal aldimine (C2-Me, C3-O⁻, C4' iminium, C5'-phosphate), Asp222 salt bridge (`2.62 Å`), intramolecular H-bond (`2.68 Å`), Tyr225 phenol (`2.76 Å`) (`PDB:1AJS` chain B, 1.60 Å). | Active end expanded; Asp222 salt bridge drawn non-covalently (`GR7-001`), zero ring double-bond errors. |
+| 3 | `golden_03_cys_acyl_enzyme.svg` | Papain Cys25–His159–Asn175 covalent thioester acyl-enzyme, Gln19/Cys25 oxyanion hole, Asn175 amide (`2.55 Å`), and non-bonded dashed resting-state `S···Nδ1` (`3.80 Å*`, `PDB:1PPN` chain A, 1.60 Å). | Explicit resting-state caveat (`ASR-COV`, `ASR-HB`). |
+| 4 | `golden_04_acp_ppant_tether.svg` | Full ACP–Ser36 phosphopantetheine malonyl thioester arm with RDKit-verified `(2R)`-pantoate dashed hash stereocenter and solid ACP domain link. | Avoids the ChemDraw nickname trap where `ACP` expands to Ala-Cys-Pro. |
+| 5 | `rsam_4fe4s.svg` | Tilted 3D `[4Fe–4S]` Radical SAM cubane with 3× Cys thiolate (`2.25–2.31 Å`) and complete L-Met/β-D-Ado (`C4'(S)`; nominal `PDB:1R30` chain A, 3.40 Å). | `CrossingBonds` + white halo; strictly inward bidentate `SAM.N→Fe2` (`2.35 Å`) and `SAM.O⁻→Fe2` (`2.51 Å`) `Order="dative"` arrows (`ASR-DATIVE-DIR`). |
+| 6 | `p450_cpd_i.svg` | P450 Compound I (`[Por•⁺]Fe(IV)=O`): closed 20C+4N protoporphyrin IX tilted 32°, exact 4 Me / 2 vinyl / 2 propionate, axial Cys357 thiolate (`2.23 Å`; Fe–O₂ scaffold `PDB:1DZ8`, 1.90 Å). | Valence-asserted 11 double bonds; 4 uniform inward `N→Fe` arrows; axial white break halos. |
+| 7 | `facial_triad.svg` | Non-heme `Fe(II)` 2-His-1-carboxylate facial triad (`TauD`) resting `Fe(II)·2-OG` complex with unoccupied `open O₂ site` (`PDB:1OS7` chain D, 2.50 Å: `2.29/2.43/2.37/1.97/2.46 Å`). | Uniform inward coordination arrows; zero `Fe(IV)=O` + intact `2-OG` contradiction. |
 
 ---
 

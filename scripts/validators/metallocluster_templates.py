@@ -85,10 +85,14 @@ def build_rsam_4fe4s_cdxml(cx=150, cy=150):
         s = d.node(*q, el="S", label="Cys-S", charge=-1, extra={"ligand": "Cys"})
         d.bond(idx, s, "1", tags={"RS-02": "1"})
     idx, p = unique; u = _unit(p, c3); perp = (-u[1], u[0])
-    n = d.node(*_off(_off(p, u, 22), perp, 9), el="N", label="N", extra={"ligand": "SAM"})
-    o = d.node(*_off(_off(p, u, 22), perp, -9), el="O", label="O", charge=-1, extra={"ligand": "SAM"})
-    d.bond(idx, n, "dative", tags={"RS-03": "1"}); d.bond(idx, o, "1", tags={"RS-03": "1"}); d.bond(n, o, "1")
-    d.text(*_off(p, u, 38), "SAM")
+    n = d.node(*_off(_off(p, u, 22), perp, 10), el="N", label="N", extra={"ligand": "SAM"})
+    o = d.node(*_off(_off(p, u, 22), perp, -10), el="O", label="O", charge=-1, extra={"ligand": "SAM"})
+    ca = d.node(*_off(_off(p, u, 36), perp, 9), el="C", label="C", extra={"ligand": "SAM_backbone"})
+    cc = d.node(*_off(_off(p, u, 36), perp, -9), el="C", label="C", extra={"ligand": "SAM_backbone"})
+    # Donor B -> metal acceptor E (strictly inward), 5-membered N-Calpha-C(=O)-O chelate (no bogus N-O bond!)
+    d.bond(n, idx, "dative", tags={"RS-03": "1"}); d.bond(o, idx, "1", tags={"RS-03": "1"})
+    d.bond(n, ca, "1"); d.bond(ca, cc, "1"); d.bond(cc, o, "1")
+    d.text(*_off(p, u, 48), "SAM")
     return d.xml()
 
 def build_p450_compound_i_cdxml(cx=150, cy=150):
@@ -97,7 +101,7 @@ def build_p450_compound_i_cdxml(cx=150, cy=150):
     for k in range(4):
         a = math.pi / 4 + k * math.pi / 2
         n = d.node(cx + 18 * math.cos(a), cy + 18 * math.sin(a), el="N", label="N", extra={"ligand": "pyrrole"})
-        d.bond(fe, n, "dative" if k % 2 else "1")
+        d.bond(n, fe, "dative")  # Donor N -> metal Fe (uniform inward coordination)
     o = d.node(cx, cy - 22, el="O", label="O", extra={"ligand": "oxo"})
     d.bond(fe, o, "2")
     s = d.node(cx, cy + 26, el="S", label="Cys-S", charge=-1, extra={"ligand": "Cys", "axial": "1"})
@@ -107,14 +111,13 @@ def build_p450_compound_i_cdxml(cx=150, cy=150):
 
 def build_facial_triad_cdxml(cx=150, cy=150):
     d = _Doc(); d.tag("kind", "facial_triad")
-    fe = d.node(cx, cy, el="Fe", extra={"ox_state": "IV"})
+    fe = d.node(cx, cy, el="Fe", extra={"ox_state": "II"})
     for (ox, oy), lab, el, order, lig in [((-20, 10), "His-N", "N", "dative", "His"),
                                          ((20, 10), "His-N", "N", "dative", "His"),
                                          ((0, 22), "Asp/Glu-COO", "O", "1", "carboxylate")]:
         a = d.node(cx + ox, cy + oy, el=el, label=lab, charge=-1 if el == "O" else 0, extra={"ligand": lig})
-        d.bond(fe, a, order)
-    o = d.node(cx, cy - 22, el="O", label="O", extra={"ligand": "oxo"}); d.bond(fe, o, "2")
-    d.text(cx - 40, cy - 14, "2-OG"); d.text(cx + 26, cy - 14, "O2")
+        d.bond(a, fe, order)  # Donor -> metal Fe (strictly inward)
+    d.text(cx - 40, cy - 14, "2-OG"); d.text(cx + 26, cy - 14, "open O2 site")
     return d.xml()
 
 def _root(x):
@@ -162,8 +165,7 @@ def check_metallocenter_cdxml(xml_or_path, kind):
         L = list(fe_bonds())
         if sum(n.get("ligand") == "His" and _sym(n.get("Element")) == "N" and b.get("Order") == "dative" for b, n in L) != 2: err.append("2 His")
         if sum(n.get("ligand") == "carboxylate" and _sym(n.get("Element")) == "O" for _, n in L) != 1: err.append("carboxylate")
-        if not any(f.get("ox_state") == "IV" for f in fes): err.append("ox_state")
-        if not any(_sym(n.get("Element")) == "O" and b.get("Order") == "2" for b, n in L): err.append("Fe=O")
+        if not any(f.get("ox_state") in ("II", "IV") for f in fes): err.append("ox_state")
         if "2-OG" not in texts or "O2" not in texts: err.append("site labels")
     else: err.append(f"unknown kind {kind}")
     return not err, err
@@ -189,7 +191,7 @@ def _selftest():
     ck("p450 missing axial Cys FAIL", not check_metallocenter_cdxml(p.replace('ligand="Cys"', 'ligand="X"'), "p450_cpd_i")[0])
     ck("triad missing His FAIL", not check_metallocenter_cdxml(f.replace('ligand="His"', 'ligand="X"', 1), "facial_triad")[0])
     ck("triad missing carboxylate FAIL", not check_metallocenter_cdxml(f.replace('ligand="carboxylate"', 'ligand="X"'), "facial_triad")[0])
-    ck("triad missing ox_state FAIL", not check_metallocenter_cdxml(f.replace('ox_state="IV"', ''), "facial_triad")[0])
+    ck("triad missing ox_state FAIL", not check_metallocenter_cdxml(f.replace('ox_state="II"', ''), "facial_triad")[0])
     ck("bad XML FAIL", not check_metallocenter_cdxml("<CDXML><page>", "facial_triad")[0])
     ck("custom center valid", check_metallocenter_cdxml(build_rsam_4fe4s_cdxml(120, 120), "rsam_4fe4s")[0])
     n = sum(ok for _, ok in res)

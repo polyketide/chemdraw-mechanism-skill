@@ -213,6 +213,15 @@ def check_cdxml(cdxml_or_path, spec=None, before_cdxml=None, structure_map=None,
         if any(s and _segd(p, *s) < 2.0 and _segd(q, *s) < 2.0 for s in covs):
             add("ASR-HB-01", "WARN", "hbond overlays covalent bond")
 
+    # 9 DATIVE-DIR (donor B -> metal acceptor E; catches reversed metal -> ligand arrows!)
+    _METALS = {12, 20, 25, 26, 27, 28, 29, 30, 42, 44, 46, 47, 78}
+    _DONORS = {6, 7, 8, 15, 16}
+    for b in bonds:
+        if str(b.get("order", "")).lower() == "dative":
+            na, ne = nodes.get(b["a"]), nodes.get(b["e"])
+            if na and ne and na["elem"] in _METALS and ne["elem"] in _DONORS:
+                add("ASR-DATIVE-DIR", "ERROR", "reversed dative bond %s->%s (metal must be acceptor E, donor must be B)" % (b["a"], b["e"]))
+
     # 8 DIST
     top_src_raw = spec.get("source")
     top_src = (top_src_raw.get("kind", "") if isinstance(top_src_raw, dict) else str(top_src_raw or "")).lower()
@@ -303,6 +312,11 @@ def _selftest():
     arc = '<curve CurvePoints="0 50 50 50"%s><objecttag Name="role" Value="pocket_arc"/></curve>'
     chk("POCKET pass", not has(check_cdxml(_doc(BASE + arc % "")), "GR12.3-POCKET-ARROW"))
     chk("POCKET fail arrow", has(check_cdxml(_doc(BASE + arc % ' ArrowheadHead="Full"')), "GR12.3-POCKET-ARROW", "ERROR"))
+    # DATIVE-DIR (donor B -> metal E passes; reversed metal B -> donor E fails)
+    dat_ok = _doc('<fragment><n id="1" p="20 0" Element="7"/><n id="2" p="0 0" Element="26"/><b id="10" B="1" E="2" Order="dative"/></fragment>')
+    dat_bad = _doc('<fragment><n id="1" p="20 0" Element="7"/><n id="2" p="0 0" Element="26"/><b id="10" B="2" E="1" Order="dative"/></fragment>')
+    chk("DATIVE-DIR pass donor->metal", not has(check_cdxml(dat_ok), "ASR-DATIVE-DIR"))
+    chk("DATIVE-DIR fail metal->donor", has(check_cdxml(dat_bad), "ASR-DATIVE-DIR", "ERROR"))
     n, p = len(res), sum(res)
     print("ASR_CHECKER SELFTEST: %d/%d PASS" % (p, n))
     return 0 if p == n else 1

@@ -1,34 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300.0 286.0" width="540" height="515" font-family="Helvetica, Arial, sans-serif">
-<rect x="0.6" y="0.6" width="298.8" height="284.8" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
-<path d="M 10 0.6 H 290.0 Q 299.4 0.6 299.4 10 V 42.0 H 0.6 V 10 Q 0.6 0.6 10 0.6 Z" fill="#f8fafc"/>
-<line x1="0.6" y1="42.0" x2="299.4" y2="42.0" stroke="#e2e8f0" stroke-width="1"/>
-<text x="14" y="18.5" font-size="11.2" font-weight="700" fill="#0f172a">Cys151–His176 Acyl-Enzyme Thioester</text>
-<text x="14" y="33.0" font-size="8.7" fill="#64748b">covalent intermediate · oxyanion hole NH H-bonds</text>
-<line x1="70.20" y1="162.00" x2="84.20" y2="162.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="84.20" y1="162.00" x2="98.20" y2="162.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="100.10" y1="162.00" x2="100.10" y2="148.00" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="96.30" y1="162.00" x2="96.30" y2="148.00" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="98.20" y1="162.00" x2="112.20" y2="170.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="80.20" y1="112.00" x2="88.20" y2="122.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="88.20" y1="122.00" x2="98.20" y2="148.00" stroke="#0284c7" stroke-width="1.25" stroke-dasharray="3 2.5"/>
-<line x1="120.20" y1="112.00" x2="112.20" y2="122.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="112.20" y1="122.00" x2="98.20" y2="148.00" stroke="#0284c7" stroke-width="1.25" stroke-dasharray="3 2.5"/>
-<rect x="78.95" y="156.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="84.20" y="165.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#b45309">S</text>
-<rect x="92.95" y="142.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="98.20" y="151.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#dc2626">O</text>
-<rect x="74.95" y="106.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="80.20" y="115.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#1d4ed8">N</text>
-<rect x="82.95" y="116.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="88.20" y="125.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#0f172a">H</text>
-<rect x="114.95" y="106.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="120.20" y="115.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#1d4ed8">N</text>
-<rect x="106.95" y="116.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="112.20" y="125.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#0f172a">H</text>
-<rect x="174.95" y="166.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="180.20" y="175.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#1d4ed8">N</text>
-<text x="50.20" y="192.00" font-size="9.6" font-weight="700" fill="#1e293b">Cys151</text>
-<text x="170.20" y="197.00" font-size="9.6" font-weight="700" fill="#1e293b">His176</text>
-<text x="60.20" y="82.00" font-size="9.6" font-weight="500" fill="#1e293b">oxyanion hole (backbone NH)</text>
-<text x="130.20" y="252.00" font-size="9.6" font-weight="500" fill="#1e293b">thioester acyl-enzyme</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 515.9 361.2" width="877" height="614" font-family="Helvetica, Arial, sans-serif">
+<rect x="0.6" y="0.6" width="514.7" height="360.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<path d="M 10 0.6 H 505.9 Q 515.3 0.6 515.3 10 V 46.0 H 0.6 V 10 Q 0.6 0.6 10 0.6 Z" fill="#f8fafc"/>
+<line x1="0.6" y1="46.0" x2="515.3" y2="46.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="15" y="19.5" font-size="12" font-weight="700" fill="#0f172a">Papain Cys25–His159–Asn175 Acyl-Enzyme Intermediate</text>
+<text x="15" y="36" font-size="9" fill="#64748b">Schematic thioester + oxyanion hole · resting-state PDB:1PPN distances noted*</text>
+<rect x="435.5" y="11" width="66.4" height="20" rx="10" fill="#eef2ff" stroke="#c7d2fe" stroke-width="0.9"/>
+<text x="468.7" y="24" text-anchor="middle" font-size="8.6" font-weight="700" fill="#3730a3">PDB:1PPN*</text>
+<path d="M 411.3 264.7 L 407.7 266.1 M 407.7 266.1 L 406.6 266.5 M 403.0 267.6 L 398.7 268.7 M 398.7 268.7 L 398.1 268.9 M 394.4 269.7 L 393.4 270.0 M 393.4 270.0 L 389.6 270.8 M 385.8 271.5 L 381.1 272.3 M 381.1 272.3 L 380.9 272.3 M 377.1 272.9 L 374.3 273.3 M 374.3 273.3 L 372.2 273.6 M 368.4 274.1 L 367.0 274.3 M 367.0 274.3 L 363.5 274.7 M 359.7 275.2 L 359.3 275.2 M 359.3 275.2 L 354.7 275.7 M 350.9 276.1 L 345.9 276.5 M 342.2 276.8 L 337.2 277.2 M 333.4 277.4 L 328.4 277.7 M 324.6 278.0 L 319.6 278.2 M 315.8 278.4 L 310.8 278.6 M 307.0 278.7 L 306.6 278.7 M 306.6 278.7 L 302.0 278.9 M 298.2 279.0 L 297.1 279.0 M 297.1 279.0 L 293.2 279.1 M 289.4 279.1 L 287.5 279.1 M 287.5 279.1 L 284.4 279.2 M 280.6 279.2 L 277.9 279.2 M 277.9 279.2 L 275.6 279.2 M 271.8 279.2 L 268.2 279.1 M 268.2 279.1 L 266.8 279.1 M 263.0 279.1 L 258.6 279.0 M 258.6 279.0 L 258.0 279.0 M 254.2 278.9 L 249.2 278.7 M 245.4 278.6 L 240.4 278.4 M 236.6 278.2 L 231.6 278.0 M 227.8 277.8 L 222.9 277.5 M 219.1 277.2 L 214.1 276.8 M 210.3 276.5 L 205.3 276.1 M 201.5 275.7 L 196.6 275.2 M 192.8 274.8 L 188.7 274.3 M 188.7 274.3 L 187.8 274.2 M 184.0 273.7 L 181.4 273.3 M 181.4 273.3 L 179.1 273.0 M 175.3 272.4 L 174.6 272.3 M 174.6 272.3 L 170.4 271.6 M 166.7 270.9 L 162.3 270.0 M 162.3 270.0 L 161.8 269.9 M 158.1 269.0 L 157.0 268.7 M 157.0 268.7 L 153.2 267.7 M 149.6 266.6 L 148.0 266.1 M 148.0 266.1 L 144.9 264.9" fill="none" stroke="#cbd5e1" stroke-width="1.45" stroke-linecap="butt"/>
+<path d="M 303.63 184.20 L 306.23 184.20 M 309.23 184.20 L 311.83 184.20 M 314.83 184.20 L 317.43 184.20 M 320.43 184.20 L 323.03 184.20 M 326.03 184.20 L 328.63 184.20 M 331.63 184.20 L 334.23 184.20 M 337.23 184.20 L 339.83 184.20" fill="none" stroke="#0284c7" stroke-width="1.35" stroke-linecap="butt"/>
+<path d="M 193.64 195.20 L 196.24 195.20 M 200.44 195.20 L 203.04 195.20 M 207.24 195.20 L 209.84 195.20 M 214.04 195.20 L 216.64 195.20 M 220.84 195.20 L 223.44 195.20 M 227.64 195.20 L 230.24 195.20 M 234.44 195.20 L 237.04 195.20 M 241.24 195.20 L 243.84 195.20 M 248.04 195.20 L 250.64 195.20" fill="none" stroke="#475569" stroke-width="1.35" stroke-linecap="butt"/>
+<path d="M 163.94 127.83 L 165.91 129.53 M 168.18 131.50 L 170.14 133.20 M 172.41 135.16 L 174.37 136.87 M 176.64 138.83 L 178.60 140.53" fill="none" stroke="#0284c7" stroke-width="1.35" stroke-linecap="butt"/>
+<path d="M 206.34 127.83 L 204.37 129.53 M 202.11 131.50 L 200.14 133.20 M 197.87 135.16 L 195.91 136.87 M 193.64 138.83 L 191.68 140.53" fill="none" stroke="#0284c7" stroke-width="1.35" stroke-linecap="butt"/>
+<line x1="260.68" y1="196.32" x2="273.61" y2="178.52" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="257.60" y1="194.08" x2="270.53" y2="176.28" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="272.07" y1="177.40" x2="292.99" y2="184.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="292.99" y1="184.20" x2="292.99" y2="206.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="292.99" y1="206.20" x2="272.07" y2="213.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="289.15" y1="204.08" x2="273.94" y2="209.03" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="272.07" y1="213.00" x2="259.14" y2="195.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="272.07" y1="213.00" x2="264.07" y2="233.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="346.08" y1="185.86" x2="366.08" y2="196.86" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="347.91" y1="182.54" x2="367.91" y2="193.54" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="366.99" y1="195.20" x2="366.99" y2="218.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="366.99" y1="195.20" x2="386.99" y2="184.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="185.14" y1="195.20" x2="166.14" y2="209.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="166.14" y1="209.20" x2="146.14" y2="201.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="185.14" y1="195.20" x2="185.14" y2="170.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="187.04" y1="170.20" x2="187.04" y2="146.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="183.24" y1="170.20" x2="183.24" y2="146.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="185.14" y1="170.20" x2="162.14" y2="159.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="155.14" y1="120.20" x2="130.14" y2="114.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="128.64" y1="113.03" x2="114.64" y2="131.03" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="131.64" y1="115.37" x2="117.64" y2="133.37" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="130.14" y1="114.20" x2="111.14" y2="99.20" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<path d="M 270.14 238.01 L 269.42 237.29 L 268.95 235.94 L 268.60 234.30 L 268.18 232.82 L 267.56 231.86 L 266.64 231.64 L 265.44 232.11 L 264.07 233.00 L 262.71 233.89 L 261.51 234.36 L 260.59 234.14 L 259.96 233.18 L 259.55 231.69 L 259.19 230.06 L 258.72 228.71 L 258.00 227.98" fill="none" stroke="#64748b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 385.48 176.47 L 385.58 177.49 L 385.09 178.83 L 384.33 180.32 L 383.70 181.73 L 383.58 182.87 L 384.15 183.63 L 385.37 184.02 L 386.99 184.20 L 388.61 184.38 L 389.84 184.77 L 390.41 185.53 L 390.29 186.67 L 389.66 188.08 L 388.90 189.57 L 388.41 190.91 L 388.51 191.93" fill="none" stroke="#64748b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 141.13 207.27 L 141.85 206.55 L 143.20 206.08 L 144.83 205.73 L 146.32 205.31 L 147.28 204.69 L 147.50 203.76 L 147.03 202.57 L 146.14 201.20 L 145.25 199.83 L 144.78 198.64 L 145.00 197.71 L 145.96 197.09 L 147.45 196.67 L 149.08 196.32 L 150.43 195.85 L 151.15 195.13" fill="none" stroke="#64748b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 104.61 103.60 L 105.51 103.11 L 106.93 103.05 L 108.60 103.17 L 110.15 103.19 L 111.24 102.87 L 111.72 102.05 L 111.61 100.76 L 111.14 99.20 L 110.67 97.64 L 110.56 96.35 L 111.04 95.53 L 112.13 95.21 L 113.68 95.23 L 115.35 95.35 L 116.77 95.29 L 117.67 94.80" fill="none" stroke="#64748b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="253.47" y="188.60" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="259.14" y="198.60" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">N</text>
+<rect x="283.85" y="177.60" width="18.29" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="292.99" y="187.60" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">NH</text>
+<rect x="341.32" y="177.60" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="346.99" y="187.60" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="355.50" y="211.60" width="22.99" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="366.99" y="221.60" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">NH₂</text>
+<rect x="179.47" y="188.60" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="185.14" y="198.60" text-anchor="middle" font-size="9.8" font-weight="700" fill="#b45309">S</text>
+<rect x="179.47" y="139.60" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="185.14" y="149.60" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="156.47" y="152.60" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="162.14" y="162.60" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f172a">R</text>
+<rect x="143.64" y="113.60" width="22.99" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="155.14" y="123.60" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">H₂N</text>
+<rect x="110.47" y="125.60" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="116.14" y="135.60" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="206.00" y="113.60" width="18.29" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="215.14" y="123.60" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">HN</text>
+<rect x="301.4" y="166.7" width="37.2" height="12.2" rx="3" fill="#f0f9ff" stroke="#bae6fd" stroke-width="0.6"/>
+<text x="320.0" y="175.9" text-anchor="middle" font-size="7.7" font-weight="700" fill="#0369a1">2.55 Å</text>
+<rect x="177.7" y="202.7" width="88.9" height="12.2" rx="3" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="222.1" y="211.9" text-anchor="middle" font-size="7.7" font-weight="700" fill="#475569">3.80 Å (resting)*</text>
+<text x="293.9" y="247.0" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f172a">His159</text>
+<text x="375.0" y="239.2" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f172a">Asn175</text>
+<text x="160.1" y="238.2" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f172a">Cys25</text>
+<text x="152.1" y="143.2" text-anchor="middle" font-size="8.6" font-weight="700" fill="#334155">Gln19</text>
+<text x="237.1" y="112.2" text-anchor="middle" font-size="7.8" font-weight="600" fill="#475569">Cys25 (bb)</text>
+<text x="185.1" y="90.2" text-anchor="middle" font-size="8.2" font-weight="700" fill="#0369a1">Oxyanion hole</text>
+<line x1="14" y1="313.2" x2="501.9" y2="313.2" stroke="#f1f5f9" stroke-width="1"/>
+<text x="15" y="326.7" font-size="7.8" fill="#64748b">*Resting-state crystal distances (PDB:1PPN chain A, 1.60 Å): His159.Nε2–Asn175.Oδ1 = 2.55 Å;</text>
+<text x="15" y="338.7" font-size="7.8" fill="#64748b">Cys25.Sγ···His159.Nδ1 = 3.80 Å (non-bonded, no S–H in acyl-enzyme). Thioester intermediate</text>
+<text x="15" y="350.7" font-size="7.8" fill="#64748b">schematic.</text>
 </svg>

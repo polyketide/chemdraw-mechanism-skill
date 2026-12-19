@@ -10,12 +10,13 @@
    "type": "hbond",
    "a": "Ser195.OG",
    "b": "His57.NE2",
-   "distance": "2.8 \u00c5"
+   "distance": "2.95 \u00c5"
   },
   {
    "type": "hbond",
    "a": "His57.ND1",
-   "b": "Asp102.OD1"
+   "b": "Asp102.OD2",
+   "distance": "2.87 \u00c5"
   }
  ],
  "proton_relay": [
@@ -28,6 +29,8 @@
  },
  "source": {
   "pdb": "1ACB",
+  "chain": "E",
+  "resolution_A": 2.0,
   "kind": "xray"
  }
 }

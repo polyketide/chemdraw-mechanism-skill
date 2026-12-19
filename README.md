@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/polyketide/chemdraw-mechanism-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/polyketide/chemdraw-mechanism-skill/actions/workflows/ci.yml)
 [![Pages](https://img.shields.io/badge/GitHub_Pages-Live_Showcase-0969da?logo=github)](https://polyketide.github.io/chemdraw-mechanism-skill/)
-[![Release](https://img.shields.io/github/v/release/polyketide/chemdraw-mechanism-skill?display_name=tag)](https://github.com/polyketide/chemdraw-mechanism-skill/releases/tag/v1.2.2)
+[![Release](https://img.shields.io/github/v/release/polyketide/chemdraw-mechanism-skill?display_name=tag)](https://github.com/polyketide/chemdraw-mechanism-skill/releases/tag/v1.3.0)
 [![Companion DB](https://img.shields.io/badge/Companion_Corpus-mechstage--db_(1,378_stages)-0a6a44)](https://polyketide.github.io/mechstage-db/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -12,67 +12,67 @@
 
 ---
 
-## What's New in v1.2.2: Active-Site, Metalloenzyme & Validator Suite
+## What's New in v1.3.0: Authentic PDB-Verified Active-Site & Metalloenzyme Gallery
 
-[![Validators](https://img.shields.io/badge/Validators-20%2F20_PASS-2ea44f)](scripts/validators/run_all_validators.py)
-[![Assertions](https://img.shields.io/badge/Assertions-461%2F461-2ea44f)](scripts/validators/)
+[![Validators](https://img.shields.io/badge/Validators-22%2F22_PASS-2ea44f)](scripts/validators/run_all_validators.py)
+[![Assertions](https://img.shields.io/badge/Assertions-590%2F590-2ea44f)](scripts/validators/)
 [![Examples](https://img.shields.io/badge/Active--Site_Examples-7_SVG%2BCDXML-8250df)](assets/examples_v12/)
 [![CDXML Gates](https://img.shields.io/badge/CDXML_Gates-0_errors_across_6-2ea44f)](examples/README.md)
 [![Dependencies](https://img.shields.io/badge/Validator_Deps-zero-lightgrey)](scripts/validators/)
 [![Proton Gate](https://img.shields.io/badge/bare_%5BH%2B%5D-0-critical)](scripts/validators/proton_gate.py)
 
-v1.2.2 adds **protein-residue active sites**, **metallocluster and metalloenzyme cores**, **ChemDraw 22 round-trip probes**, and a **20-module, zero-dependency, MIT clean-room validator suite**. All 7 new examples come as SVG and editable `.cdxml`, with zero errors across all 6 CDXML gates. Full notes are in [`examples/README.md`](examples/README.md).
+v1.3.0 replaces all 7 schematic v1.2.x placeholders with **chemically complete, RCSB-PDB-verified SVG + editable ACS-1996 CDXML figures** (`1ACB`, `1AJS`, `1PPN`, `1R30`, `1DZ8`, `1OS7`), adds the **`ASR-DATIVE-DIR`** hard gate (`donor B → metal E`), fixes legacy reversed dative arrows in `metallocluster_templates.py`, and expands the **22-module, zero-dependency, MIT clean-room validator suite** to **590/590 assertions**. Full notes are in [`examples/README.md`](examples/README.md).
 
-### v1.2.2 Example Gallery (SVG + editable CDXML)
+### v1.3.0 Example Gallery (SVG + editable CDXML)
 
 <table>
 <tr>
 <td align="center" valign="top" width="50%">
-<img src="assets/examples_v12/golden_01_serine_protease_triad.svg" width="380" alt="Ser195–His57–Asp102 serine protease catalytic triad with pocket arc"><br>
+<img src="assets/examples_v12/golden_01_serine_protease_triad.svg" width="380" alt="Ser195–His57–Asp102 serine protease catalytic triad with oxyanion hole"><br>
 <b>01 · Serine protease catalytic triad</b><br>
-Ser195–His57–Asp102 triad, pocket arc, <code>ExternalConnectionPoint</code> wavy-curve truncations (no collision with bond <code>Display="Wavy"</code>). X-ray provenance: <code>PDB:1ACB</code>, <code>2.8 Å</code>.<br>
+Complete His57 imidazole, Asp102 carboxylate, oxyanion hole (Gly193/Ser195 NH), dashed nucleophilic approach arrow, and <code>ExternalConnectionPoint</code> wavy truncations. Real crystal distances: <code>PDB:1ACB</code> chain E (2.0 Å): <code>2.95 Å</code> / <code>2.87 Å</code>.<br>
 <sub><a href="assets/examples_v12/golden_01_serine_protease_triad.cdxml">.cdxml</a> · <a href="assets/examples_v12/golden_01_serine_protease_triad.spec.json">.spec.json</a> · <a href="assets/examples_v12/golden_01_serine_protease_triad.asr_sidecar.json">.asr_sidecar.json</a></sub>
 </td>
 <td align="center" valign="top" width="50%">
-<img src="assets/examples_v12/golden_02_plp_lys_schiff_base.svg" width="380" alt="PLP–Lys258 internal aldimine Schiff base with Asp222 salt bridge"><br>
-<b>02 · PLP–Lys internal aldimine</b><br>
-PLP–Lys258 Schiff base with the active end expanded. The Asp222 salt bridge is drawn as a non-covalent interaction (<code>GR7-001</code>), not as a bond.<br>
+<img src="assets/examples_v12/golden_02_plp_lys_schiff_base.svg" width="380" alt="PLP–Lys258 internal aldimine Schiff base with Tyr225 and Asp222 salt bridge"><br>
+<b>02 · PLP–Lys258 internal aldimine</b><br>
+Full PLP cofactor (C2-Me, C3-O⁻, C4' iminium, C5'-phosphate), Asp222 salt bridge (<code>2.62 Å</code>), intramolecular H-bond (<code>2.68 Å</code>), and complete Tyr225 phenol (<code>2.76 Å</code>). Source: <code>PDB:1AJS</code> chain B (1.60 Å, LLP258).<br>
 <sub><a href="assets/examples_v12/golden_02_plp_lys_schiff_base.cdxml">.cdxml</a></sub>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<img src="assets/examples_v12/golden_03_cys_acyl_enzyme.svg" width="380" alt="Cys151–His176 thioester acyl-enzyme with oxyanion hole"><br>
-<b>03 · Cysteine acyl-enzyme intermediate</b><br>
-Cys151–His176 covalent thioester, with oxyanion-hole backbone N–H hydrogen bonds.<br>
+<img src="assets/examples_v12/golden_03_cys_acyl_enzyme.svg" width="380" alt="Papain Cys25–His159–Asn175 thioester acyl-enzyme with oxyanion hole"><br>
+<b>03 · Papain acyl-enzyme intermediate</b><br>
+Cys25 covalent thioester, Gln19/Cys25 oxyanion hole, Asn175 amide (<code>2.55 Å</code>), and non-bonded dashed resting-state <code>S···Nδ1</code> contact (<code>3.80 Å*</code>). Source: <code>PDB:1PPN</code> chain A (1.60 Å).<br>
 <sub><a href="assets/examples_v12/golden_03_cys_acyl_enzyme.cdxml">.cdxml</a></sub>
 </td>
 <td align="center" valign="top" width="50%">
-<img src="assets/examples_v12/golden_04_acp_ppant_tether.svg" width="380" alt="ACP–Ser36 phosphopantetheine tether in wavy_arm mode"><br>
-<b>04 · ACP phosphopantetheine tether</b><br>
-ACP–Ser36 Ppant arm drawn in <code>wavy_arm</code> mode. This avoids the ChemDraw trap that expands the nickname <code>ACP</code> into Ala-Cys-Pro.<br>
+<img src="assets/examples_v12/golden_04_acp_ppant_tether.svg" width="380" alt="ACP–Ser36 phosphopantetheine malonyl thioester arm"><br>
+<b>04 · ACP–Ser36 Ppant malonyl thioester</b><br>
+Complete covalent prosthetic arm with RDKit-verified <code>(2R)</code>-pantoate dashed hash stereocenter and solid ACP domain link (avoids the ChemDraw <code>ACP</code> → Ala-Cys-Pro trap).<br>
 <sub><a href="assets/examples_v12/golden_04_acp_ppant_tether.cdxml">.cdxml</a></sub>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<img src="assets/examples_v12/rsam_4fe4s.svg" width="380" alt="Radical SAM [4Fe-4S] cubane with SAM chelation"><br>
-<b>05 · Radical SAM <code>[4Fe-4S]</code> cluster</b><br>
-Cubane with <code>CrossingBonds</code> and a portable <code>designed_crossing</code> white halo. Three anionic Cys-S⁻ ligands (<code>Order="1"</code>). The unique Fe is chelated bidentate by SAM: neutral N as <code>Order="dative"</code> and carboxylato O⁻ as <code>Order="1"</code>.<br>
+<img src="assets/examples_v12/rsam_4fe4s.svg" width="380" alt="Radical SAM [4Fe-4S] tilted cubane with complete SAM chelation"><br>
+<b>05 · Radical SAM <code>[4Fe–4S]</code> cubane</b><br>
+Tilted 3D cubane with white crossing halos, 3× Cys thiolate (<code>2.25–2.31 Å</code>), inward bidentate <code>SAM.N→Fe2</code> (<code>2.35 Å</code>) &amp; <code>SAM.O⁻→Fe2</code> (<code>2.51 Å</code>) arrows, and full L-Met/β-D-Ado (<code>C4'(S)</code>; nominal <code>PDB:1R30</code> 3.40 Å).<br>
 <sub><a href="assets/examples_v12/rsam_4fe4s.cdxml">.cdxml</a></sub>
 </td>
 <td align="center" valign="top" width="50%">
-<img src="assets/examples_v12/p450_cpd_i.svg" width="380" alt="Cytochrome P450 Compound I Fe(IV)=O porphyrin"><br>
-<b>06 · P450 Compound I</b><br>
-<code>Fe(IV)=O</code> porphyrin core, axial cysteine thiolate, and an oxidation-state tag.<br>
+<img src="assets/examples_v12/p450_cpd_i.svg" width="380" alt="Cytochrome P450 Compound I Fe(IV)=O protoporphyrin IX with axial Cys357"><br>
+<b>06 · P450 Compound I (<code>[Por•⁺]Fe(IV)=O</code>)</b><br>
+Closed 20C+4N protoporphyrin IX tilted 32° (valence-asserted 11 double bonds, exact 4 Me / 2 vinyl / 2 propionate), 4 uniform <code>N→Fe</code> arrows, and axial Cys357 thiolate (<code>2.23 Å</code>; Fe–O₂ scaffold <code>PDB:1DZ8</code>, 1.90 Å).<br>
 <sub><a href="assets/examples_v12/p450_cpd_i.cdxml">.cdxml</a></sub>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<img src="assets/examples_v12/facial_triad.svg" width="380" alt="2-His-1-carboxylate non-heme Fe(IV)=O facial triad"><br>
-<b>07 · 2-His-1-Carboxylate facial triad</b><br>
-Mononuclear non-heme <code>Fe(IV)=O</code>: 2× <code>Order="dative"</code> His-N, 1 anionic carboxylate, and the <code>2-OG</code> / <code>O2</code> sites.<br>
+<img src="assets/examples_v12/facial_triad.svg" width="380" alt="TauD non-heme Fe(II) 2-His-1-carboxylate facial triad with 2-OG and open O2 site"><br>
+<b>07 · Non-heme Fe(II) facial triad (TauD)</b><br>
+Resting <code>Fe(II)·2-OG</code> complex with unoccupied <code>open O₂ site</code>, complete His99/His255 imidazoles, Asp101, and bidentate AKG504. Source: <code>PDB:1OS7</code> chain D (2.50 Å: <code>2.29/2.43/2.37/1.97/2.46 Å</code>).<br>
 <sub><a href="assets/examples_v12/facial_triad.cdxml">.cdxml</a></sub>
 </td>
 <td align="center" valign="top" width="50%">
@@ -85,10 +85,10 @@ Mononuclear non-heme <code>Fe(IV)=O</code>: 2× <code>Order="dative"</code> His-
 </tr>
 </table>
 
-Reproduce all 7 SVGs offline:
+Reproduce all 7 SVGs &amp; CDXMLs offline:
 
 ```bash
-python3 examples/render_v12_examples.py
+python3 examples/build_authentic_v13_examples.py
 ```
 
 ---

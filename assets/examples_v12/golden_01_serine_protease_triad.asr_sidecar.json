@@ -1,10 +1,12 @@
 {
  "style": "ACS-1996",
  "file": "golden_01_serine_protease_triad.cdxml",
- "margins_min_pt": 28.8,
+ "margins_min_pt": 42.5,
  "source": {
   "pdb": "1ACB",
+  "chain": "E",
+  "resolution_A": 2.0,
   "kind": "xray"
  },
- "generator": "golden_active_site_builder"
+ "generator": "build_authentic_v13_examples"
 }

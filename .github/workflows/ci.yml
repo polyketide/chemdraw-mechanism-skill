@@ -21,8 +21,8 @@ jobs:
         run: python3 scripts/cleanroom_gate.py
       - name: Run 22-Module Clean-Room Validator Suite
         run: python3 scripts/validators/run_all_validators.py
-      - name: Verify v1.2.0 Active-Site & Metalloenzyme Examples
-        run: python3 examples/render_v12_examples.py
+      - name: Verify v1.3.0 Authentic Active-Site & Metalloenzyme Examples
+        run: python3 examples/build_authentic_v13_examples.py
       - name: Run Offline Self-Test Suite
         env:
           CSS_NO_CHEMDRAW: "1"

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>chemdraw-mechanism-skill v1.2.2 — Clean-Room ChemDraw Mechanism Toolkit</title>
-<meta name="description" content="chemdraw-mechanism-skill v1.2.2: MIT-licensed, clean-room ChemDraw CDXML mechanism generation with 22 validators, 461 self-tests, active-site and metalloenzyme examples.">
+<title>chemdraw-mechanism-skill v1.3.0 — Clean-Room ChemDraw Mechanism Toolkit</title>
+<meta name="description" content="chemdraw-mechanism-skill v1.3.0: MIT-licensed, clean-room ChemDraw CDXML mechanism generation with 22 validators, 590 assertions, and RCSB-PDB-verified active-site and metalloenzyme examples.">
 <style>
   :root{
     --bg:#ffffff;--bg-alt:#f8fafc;--ink:#0f172a;--ink-2:#334155;--muted:#64748b;
@@ -134,7 +134,7 @@
 
 <nav class="top" aria-label="Primary">
   <div class="wrap">
-    <a class="brand" href="#top">chemdraw-mechanism-skill <span>v1.2.2</span></a>
+    <a class="brand" href="#top">chemdraw-mechanism-skill <span>v1.3.0</span></a>
     <ul>
       <li><a href="#active-site">Active Site</a></li>
       <li><a href="#gallery">Gallery</a></li>
@@ -150,7 +150,7 @@
 <header class="hero" id="top">
   <div class="wrap">
     <div class="eyebrow">Open-source · MIT · Clean-room</div>
-    <h1>chemdraw-mechanism-skill<span class="ver">v1.2.2</span></h1>
+    <h1>chemdraw-mechanism-skill<span class="ver">v1.3.0</span></h1>
     <p class="value">
       Generate publication-grade, ChemDraw&nbsp;22–native <code>.cdxml</code> reaction mechanisms — curved arrows,
       protein-residue active sites, cofactors and metalloclusters — gated by a dependency-free suite of
@@ -158,8 +158,8 @@
     </p>
     <div class="pills" role="list">
       <span class="pill ok" role="listitem"><b>22/22</b> Validators</span>
-      <span class="pill ok" role="listitem"><b>461</b> Self-Tests</span>
-      <span class="pill" role="listitem"><b>7</b> Active-Site/Metallo SVGs</span>
+      <span class="pill ok" role="listitem"><b>590</b> Assertions</span>
+      <span class="pill" role="listitem"><b>7</b> PDB-Verified SVGs</span>
       <span class="pill" role="listitem"><b>8</b> Open ChemDraw Examples</span>
       <span class="pill ok" role="listitem"><b>0</b> Clean-Room Violations</span>
     </div>
@@ -189,20 +189,20 @@
 <!-- 3. ACTIVE-SITE & METALLO -->
 <section id="active-site" data-section>
   <div class="wrap">
-    <div class="eyebrow">New in v1.2.2</div>
+    <div class="eyebrow">New in v1.3.0</div>
     <h2>Active-Site &amp; Metalloenzyme Gallery</h2>
     <p class="lede">
-      Seven SVG renders, each backed by a native <code>.cdxml</code> source under
-      <code>assets/examples_v12/</code>. All seven pass every one of the 6 CDXML gates with zero errors.
+      Seven chemically complete SVG renders, each backed by an editable ACS-1996 <code>.cdxml</code> source under
+      <code>assets/examples_v12/</code> and verified against live public RCSB PDB structures (<code>1ACB</code>, <code>1AJS</code>, <code>1PPN</code>, <code>1R30</code>, <code>1DZ8</code>, <code>1OS7</code>). All seven pass all 6 CDXML gates with zero errors and margins ≥&nbsp;38.6&nbsp;pt.
     </p>
 
     <div class="grid">
       <article class="card" data-cat="active-site">
-        <div class="fig"><img loading="lazy" src="assets/examples_v12/golden_01_serine_protease_triad.svg" alt="Ser195–His57–Asp102 serine protease catalytic triad with pocket arc and wavy truncations"></div>
+        <div class="fig"><img loading="lazy" src="assets/examples_v12/golden_01_serine_protease_triad.svg" alt="Ser195–His57–Asp102 serine protease catalytic triad with oxyanion hole and wavy truncations"></div>
         <div class="body">
           <h3>Serine Protease Catalytic Triad</h3>
-          <p>Ser195–His57–Asp102 relay with pocket arc and <code>ExternalConnectionPoint</code> wavy-curve truncations — zero bond <code>Display="Wavy"</code> collision.</p>
-          <div class="tags"><span class="tag">PDB:1ACB</span><span class="tag">2.8 Å</span><span class="tag ok">6/6 gates</span></div>
+          <p>Complete His57 imidazole, Asp102 carboxylate, oxyanion hole (Gly193/Ser195 NH), dashed nucleophilic approach arrow, and <code>ExternalConnectionPoint</code> wavy truncations. Real crystal distances from <code>PDB:1ACB</code> chain E (2.0&nbsp;Å).</p>
+          <div class="tags"><span class="tag">PDB:1ACB</span><span class="tag">2.95 / 2.87 Å</span><span class="tag ok">6/6 gates</span></div>
           <div class="file">golden_01_serine_protease_triad</div>
           <div class="links">
             <a href="assets/examples_v12/golden_01_serine_protease_triad.cdxml" download>.cdxml ↓</a>
@@ -214,11 +214,11 @@
       </article>
 
       <article class="card" data-cat="active-site">
-        <div class="fig"><img loading="lazy" src="assets/examples_v12/golden_02_plp_lys_schiff_base.svg" alt="PLP–Lys258 internal aldimine Schiff base with Asp222 salt bridge"></div>
+        <div class="fig"><img loading="lazy" src="assets/examples_v12/golden_02_plp_lys_schiff_base.svg" alt="PLP–Lys258 internal aldimine Schiff base with Tyr225 and Asp222 salt bridge"></div>
         <div class="body">
-          <h3>PLP–Lys Internal Aldimine</h3>
-          <p>PLP–Lys258 Schiff base, cofactor active end expanded; Asp222 drawn as a salt bridge (<code>GR7-001</code>) — never a covalent bond.</p>
-          <div class="tags"><span class="tag">GR7-001</span><span class="tag">cofactor</span><span class="tag ok">6/6 gates</span></div>
+          <h3>PLP–Lys258 Internal Aldimine</h3>
+          <p>Full PLP cofactor (C2-Me, C3-O⁻, C4' iminium, C5'-phosphate), Asp222 salt bridge (<code>2.62 Å</code>, <code>GR7-001</code>), intramolecular H-bond (<code>2.68 Å</code>), and complete Tyr225 phenol (<code>2.76 Å</code>).</p>
+          <div class="tags"><span class="tag">PDB:1AJS</span><span class="tag">1.60 Å</span><span class="tag ok">6/6 gates</span></div>
           <div class="file">golden_02_plp_lys_schiff_base</div>
           <div class="links">
             <a href="assets/examples_v12/golden_02_plp_lys_schiff_base.cdxml" download>.cdxml ↓</a>
@@ -228,11 +228,11 @@
       </article>
 
       <article class="card" data-cat="active-site">
-        <div class="fig"><img loading="lazy" src="assets/examples_v12/golden_03_cys_acyl_enzyme.svg" alt="Cys151–His176 thioester acyl-enzyme intermediate with oxyanion hole"></div>
+        <div class="fig"><img loading="lazy" src="assets/examples_v12/golden_03_cys_acyl_enzyme.svg" alt="Papain Cys25–His159–Asn175 thioester acyl-enzyme intermediate with oxyanion hole"></div>
         <div class="body">
-          <h3>Cys Acyl-Enzyme Intermediate</h3>
-          <p>Cys151–His176 covalent thioester acyl-enzyme plus oxyanion-hole backbone N–H hydrogen bonds.</p>
-          <div class="tags"><span class="tag">ASR-COV</span><span class="tag">ASR-HB</span><span class="tag ok">6/6 gates</span></div>
+          <h3>Papain Acyl-Enzyme Intermediate</h3>
+          <p>Cys25 covalent thioester, Gln19/Cys25 oxyanion hole, Asn175 amide (<code>2.55 Å</code>), and non-bonded dashed resting-state <code>S···Nδ1</code> contact (<code>3.80 Å*</code>).</p>
+          <div class="tags"><span class="tag">PDB:1PPN*</span><span class="tag">ASR-COV</span><span class="tag ok">6/6 gates</span></div>
           <div class="file">golden_03_cys_acyl_enzyme</div>
           <div class="links">
             <a href="assets/examples_v12/golden_03_cys_acyl_enzyme.cdxml" download>.cdxml ↓</a>
@@ -242,11 +242,11 @@
       </article>
 
       <article class="card" data-cat="active-site">
-        <div class="fig"><img loading="lazy" src="assets/examples_v12/golden_04_acp_ppant_tether.svg" alt="ACP–Ser36 phosphopantetheine tether drawn in wavy-arm mode"></div>
+        <div class="fig"><img loading="lazy" src="assets/examples_v12/golden_04_acp_ppant_tether.svg" alt="ACP–Ser36 phosphopantetheine malonyl thioester arm"></div>
         <div class="body">
-          <h3>ACP Phosphopantetheine Tether</h3>
-          <p>ACP–Ser36 Ppant arm in <code>wavy_arm</code> mode — sidesteps the ChemDraw <code>ACP</code> → Ala-Cys-Pro nickname-expansion trap.</p>
-          <div class="tags"><span class="tag">wavy_arm</span><span class="tag">3-tier Ppant</span><span class="tag ok">6/6 gates</span></div>
+          <h3>ACP–Ser36 Ppant Malonyl Thioester</h3>
+          <p>Complete prosthetic arm with RDKit-verified <code>(2R)</code>-pantoate dashed hash stereocenter and solid ACP domain link — sidesteps the ChemDraw <code>ACP</code> → Ala-Cys-Pro trap.</p>
+          <div class="tags"><span class="tag">(2R)-pantoate</span><span class="tag">PKS / FAS</span><span class="tag ok">6/6 gates</span></div>
           <div class="file">golden_04_acp_ppant_tether</div>
           <div class="links">
             <a href="assets/examples_v12/golden_04_acp_ppant_tether.cdxml" download>.cdxml ↓</a>
@@ -256,11 +256,11 @@
       </article>
 
       <article class="card" data-cat="metallo">
-        <div class="fig"><img loading="lazy" src="assets/examples_v12/rsam_4fe4s.svg" alt="Radical SAM [4Fe-4S] cubane with SAM bidentate chelation"></div>
+        <div class="fig"><img loading="lazy" src="assets/examples_v12/rsam_4fe4s.svg" alt="Radical SAM [4Fe-4S] tilted cubane with complete SAM bidentate chelation"></div>
         <div class="body">
-          <h3>Radical SAM [4Fe-4S] Cubane</h3>
-          <p><code>CrossingBonds</code> + portable <code>designed_crossing</code> white halo; 3 anionic Cys-S⁻ (<code>Order="1"</code>); unique Fe bidentate SAM chelation (<code>Order="dative"</code> neutral N + <code>Order="1"</code> carboxylato O⁻).</p>
-          <div class="tags"><span class="tag">[4Fe-4S]</span><span class="tag">dative</span><span class="tag ok">6/6 gates</span></div>
+          <h3>Radical SAM [4Fe–4S] Cubane</h3>
+          <p>Tilted 3D cubane with white crossing halos, 3× Cys thiolate (<code>2.25–2.31 Å</code>), inward bidentate <code>SAM.N→Fe2</code> (<code>2.35 Å</code>) &amp; <code>SAM.O⁻→Fe2</code> (<code>2.51 Å</code>) arrows, and full L-Met/β-D-Ado (<code>C4'(S)</code>; nominal 3.40&nbsp;Å).</p>
+          <div class="tags"><span class="tag">PDB:1R30</span><span class="tag">dative</span><span class="tag ok">6/6 gates</span></div>
           <div class="file">rsam_4fe4s</div>
           <div class="links">
             <a href="assets/examples_v12/rsam_4fe4s.cdxml" download>.cdxml ↓</a>
@@ -270,11 +270,11 @@
       </article>
 
       <article class="card" data-cat="metallo">
-        <div class="fig"><img loading="lazy" src="assets/examples_v12/p450_cpd_i.svg" alt="Cytochrome P450 Compound I Fe(IV)=O porphyrin with axial cysteine thiolate"></div>
+        <div class="fig"><img loading="lazy" src="assets/examples_v12/p450_cpd_i.svg" alt="Cytochrome P450 Compound I Fe(IV)=O protoporphyrin IX with axial Cys357"></div>
         <div class="body">
-          <h3>P450 Compound I</h3>
-          <p><code>Fe(IV)=O</code> porphyrin core with axial Cys thiolate and an explicit oxidation-state tag.</p>
-          <div class="tags"><span class="tag">heme</span><span class="tag">Fe(IV)=O</span><span class="tag ok">6/6 gates</span></div>
+          <h3>P450 Compound I ([Por•⁺]Fe(IV)=O)</h3>
+          <p>Closed 20C+4N protoporphyrin IX tilted 32° (valence-asserted 11 double bonds; exact 4 Me, 2 vinyl, 2 propionate), 4 uniform inward <code>N→Fe</code> arrows, axial oxo &amp; Cys357 thiolate (<code>2.23 Å</code>; Fe–O₂ scaffold).</p>
+          <div class="tags"><span class="tag">PDB:1DZ8*</span><span class="tag">Fe(IV)=O</span><span class="tag ok">6/6 gates</span></div>
           <div class="file">p450_cpd_i</div>
           <div class="links">
             <a href="assets/examples_v12/p450_cpd_i.cdxml" download>.cdxml ↓</a>
@@ -284,11 +284,11 @@
       </article>
 
       <article class="card" data-cat="metallo">
-        <div class="fig"><img loading="lazy" src="assets/examples_v12/facial_triad.svg" alt="2-His-1-carboxylate non-heme iron facial triad with Fe(IV)=O"></div>
+        <div class="fig"><img loading="lazy" src="assets/examples_v12/facial_triad.svg" alt="TauD non-heme Fe(II) 2-His-1-carboxylate facial triad with 2-OG and open O2 site"></div>
         <div class="body">
-          <h3>2-His-1-Carboxylate Facial Triad</h3>
-          <p>Mononuclear non-heme <code>Fe(IV)=O</code>: 2× <code>Order="dative"</code> His-N, 1 anionic carboxylate, plus <code>2-OG</code> / <code>O2</code> sites.</p>
-          <div class="tags"><span class="tag">non-heme Fe</span><span class="tag">2-OG</span><span class="tag ok">6/6 gates</span></div>
+          <h3>Non-Heme Fe(II) Facial Triad (TauD)</h3>
+          <p>True resting crystal state <code>Fe(II)·2-OG</code> with unoccupied <code>open O₂ site</code>, complete His99/His255 imidazoles, Asp101, and bidentate AKG504 (<code>2.29/2.43/2.37/1.97/2.46 Å</code>).</p>
+          <div class="tags"><span class="tag">PDB:1OS7</span><span class="tag">2-OG</span><span class="tag ok">6/6 gates</span></div>
           <div class="file">facial_triad</div>
           <div class="links">
             <a href="assets/examples_v12/facial_triad.cdxml" download>.cdxml ↓</a>
@@ -447,13 +447,13 @@
           <li><div class="row"><code>cage_perspective_halo.py</code><span class="score">17/17</span></div><span class="note">z-depth back-bond halos + <code>GR6-CURVE-*</code> arc hygiene.</span></li>
           <li><div class="row"><code>residue_layer.py</code><span class="score">14/14</span></div><span class="note">Wavy <code>&lt;curve&gt;</code> truncation, pocket arcs, H-bond/salt-bridge/π–π, 3-tier Ppant.</span></li>
           <li><div class="row"><code>golden_active_site_builder.py</code><span class="score">13/13</span></div></li>
-          <li><div class="row"><code>asr_checker.py</code><span class="score">27/27</span></div><span class="note">TRUNC · ID · LABEL · PROT · RELAY · COV · HB · DIST + <code>GR12.3-POCKET-ARROW</code>.</span></li>
+          <li><div class="row"><code>asr_checker.py</code><span class="score">29/29</span></div><span class="note">TRUNC · ID · LABEL · PROT · RELAY · COV · HB · DIST · DATIVE-DIR + <code>GR12.3-POCKET-ARROW</code>.</span></li>
         </ul>
       </div>
     </div>
 
     <div class="total">
-      <strong>22/22 PASS · 588/588 assertions</strong>
+      <strong>22/22 PASS · 590/590 assertions</strong>
       <code>python3 scripts/validators/run_all_validators.py</code>
       <span>Enforced in CI via <code>.github/workflows/ci.yml</code></span>
     </div>
@@ -476,7 +476,7 @@
       <div class="pr"><div class="k">04 · BONDING</div><h3><code>dative</code> vs main-group rules</h3>
         <p>Neutral donors to metals use <code>Order="dative"</code>; anionic ligands (Cys-S⁻, carboxylato O⁻) use <code>Order="1"</code>. Main-group valence rules are never applied to metal–ligand bonds.</p></div>
       <div class="pr"><div class="k">05 · PROVENANCE</div><h3>Read-only sidecar provenance</h3>
-        <p>Structural evidence (e.g. RCSB PDB entry <code>1ACB</code>, 2.8&nbsp;Å) lives in a read-only <code>.asr_sidecar.json</code> beside the <code>.cdxml</code> — the drawing is never mutated to carry metadata.</p></div>
+        <p>Structural evidence (e.g. RCSB PDB entry <code>1ACB</code> chain E, 2.95/2.87&nbsp;Å) lives in a read-only <code>.asr_sidecar.json</code> beside the <code>.cdxml</code> — the drawing is never mutated to carry metadata.</p></div>
     </div>
   </div>
 </section>
@@ -495,9 +495,9 @@
 
 <span class="c"># 2. Run all 22 clean-room validators</span>
 <span class="p">$ </span>python3 scripts/validators/run_all_validators.py
-<span class="o">22/22 PASS, 588/588 assertions</span>
+<span class="o">22/22 PASS, 590/590 assertions</span>
 
-<span class="c"># 3. Open a v1.2.2 example in ChemDraw 22</span>
+<span class="c"># 3. Open a v1.3.0 example in ChemDraw 22</span>
 <span class="p">$ </span>open assets/examples_v12/golden_01_serine_protease_triad.cdxml</pre>
     </div>
 
@@ -516,7 +516,7 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h4>chemdraw-mechanism-skill v1.2.2</h4>
+        <h4>chemdraw-mechanism-skill v1.3.0</h4>
         <p>Released under the <a href="https://github.com/polyketide/chemdraw-mechanism-skill/blob/main/LICENSE">MIT License</a>.</p>
         <p><a href="https://github.com/polyketide/chemdraw-mechanism-skill">Repository</a> · <a href="https://polyketide.github.io/chemdraw-mechanism-skill/">Pages</a></p>
       </div>
@@ -527,7 +527,7 @@
       </div>
       <div>
         <h4>Clean-room statement</h4>
-        <p>All code, rules and examples are independently engineered. Cited sources are limited to open standards and data: IUPAC 2008 Recommendations, EMBL-EBI M-CSA (CC&nbsp;BY&nbsp;4.0), Organic Syntheses (open access), and RCSB PDB public entry 1ACB.</p>
+        <p>All code, rules and examples are independently engineered. Cited sources are limited to open standards and data: IUPAC 2008 Recommendations, EMBL-EBI M-CSA (CC&nbsp;BY&nbsp;4.0), Organic Syntheses (open access), and RCSB PDB public entries 1ACB, 1AJS, 1PPN, 1R30, 1DZ8, and 1OS7.</p>
       </div>
     </div>
     <div class="fine">ChemDraw is a trademark of its respective owner; this project is independent and unaffiliated.</div>

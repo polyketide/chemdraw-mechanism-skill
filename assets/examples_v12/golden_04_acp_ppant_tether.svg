@@ -1,34 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300.0 191.0" width="540" height="344" font-family="Helvetica, Arial, sans-serif">
-<rect x="0.6" y="0.6" width="298.8" height="189.8" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
-<path d="M 10 0.6 H 290.0 Q 299.4 0.6 299.4 10 V 42.0 H 0.6 V 10 Q 0.6 0.6 10 0.6 Z" fill="#f8fafc"/>
-<line x1="0.6" y1="42.0" x2="299.4" y2="42.0" stroke="#e2e8f0" stroke-width="1"/>
-<text x="14" y="18.5" font-size="11.2" font-weight="700" fill="#0f172a">ACP–Ser36 Phosphopantetheine Tether</text>
-<text x="14" y="33.0" font-size="8.7" fill="#64748b">wavy_arm mode · avoids ACP nickname expansion trap</text>
-<line x1="52.60" y1="117.00" x2="66.60" y2="117.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="66.60" y1="117.00" x2="80.60" y2="109.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="80.60" y1="109.00" x2="93.60" y2="117.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="93.60" y1="117.00" x2="106.60" y2="109.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="106.60" y1="109.00" x2="119.60" y2="117.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="119.60" y1="117.00" x2="132.60" y2="109.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="132.60" y1="109.00" x2="145.60" y2="117.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="145.60" y1="117.00" x2="158.60" y2="109.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="158.60" y1="109.00" x2="171.60" y2="117.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="169.70" y1="117.00" x2="169.70" y2="131.00" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="173.50" y1="117.00" x2="173.50" y2="131.00" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="171.60" y1="117.00" x2="184.60" y2="109.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="184.60" y1="109.00" x2="197.60" y2="117.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="197.60" y1="117.00" x2="197.60" y2="131.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<rect x="47.35" y="111.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="52.60" y="120.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#dc2626">O</text>
-<rect x="61.35" y="111.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="66.60" y="120.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#7c3aed">P</text>
-<rect x="153.35" y="103.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="158.60" y="112.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#b45309">S</text>
-<rect x="166.35" y="125.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="171.60" y="134.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#dc2626">O</text>
-<rect x="190.30" y="125.40" width="14.60" height="11.2" rx="2" fill="#ffffff"/>
-<text x="197.60" y="134.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#dc2626">O-</text>
-<text x="32.60" y="147.00" font-size="9.6" font-weight="700" fill="#1e293b">Ser36 (ACP carrier)</text>
-<text x="122.60" y="82.00" font-size="9.6" font-weight="500" fill="#1e293b">ppant arm</text>
-<text x="192.60" y="157.00" font-size="9.6" font-weight="500" fill="#1e293b">malonyl-S–ACP</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538.1 252.0" width="915" height="428" font-family="Helvetica, Arial, sans-serif">
+<rect x="0.6" y="0.6" width="536.9" height="250.8" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<path d="M 10 0.6 H 528.1 Q 537.5 0.6 537.5 10 V 46.0 H 0.6 V 10 Q 0.6 0.6 10 0.6 Z" fill="#f8fafc"/>
+<line x1="0.6" y1="46.0" x2="537.5" y2="46.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="15" y="19.5" font-size="12" font-weight="700" fill="#0f172a">ACP–Ser36 Phosphopantetheine (Ppant) Malonyl Thioester</text>
+<text x="15" y="36" font-size="9" fill="#64748b">Complete covalent prosthetic arm · avoids nickname expansion traps</text>
+<rect x="457.7" y="11" width="66.4" height="20" rx="10" fill="#eef2ff" stroke="#c7d2fe" stroke-width="0.9"/>
+<text x="490.9" y="24" text-anchor="middle" font-size="8.6" font-weight="700" fill="#3730a3">PKS / FAS</text>
+<path d="M 114.6 160.0 V 165.0 H 164.0 V 160.0" fill="none" stroke="#7c3aed" stroke-width="1.0"/>
+<text x="139.3" y="176.0" text-anchor="middle" font-size="8.0" font-weight="600" fill="#7c3aed">phosphate</text>
+<path d="M 171.6 160.0 V 165.0 H 251.4 V 160.0" fill="none" stroke="#0f766e" stroke-width="1.0"/>
+<text x="211.5" y="176.0" text-anchor="middle" font-size="8.0" font-weight="600" fill="#0f766e">pantoate (R)</text>
+<path d="M 262.8 160.0 V 165.0 H 327.4 V 160.0" fill="none" stroke="#1d4ed8" stroke-width="1.0"/>
+<text x="295.1" y="176.0" text-anchor="middle" font-size="8.0" font-weight="600" fill="#1d4ed8">β-alanine</text>
+<path d="M 338.9 160.0 V 165.0 H 403.4 V 160.0" fill="none" stroke="#b45309" stroke-width="1.0"/>
+<text x="371.1" y="176.0" text-anchor="middle" font-size="8.0" font-weight="600" fill="#b45309">cysteamine</text>
+<path d="M 414.8 160.0 V 165.0 H 479.4 V 160.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+<text x="447.1" y="176.0" text-anchor="middle" font-size="8.0" font-weight="600" fill="#dc2626">malonyl thioester</text>
+<rect x="58.6" y="113.0" width="48.0" height="26.0" rx="13.0" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="82.6" y="130.0" text-anchor="middle" font-size="11" font-weight="700" fill="#312e81">ACP</text>
+<line x1="106.65" y1="126.00" x2="114.65" y2="126.00" stroke="#0f172a" stroke-width="1.45" stroke-linecap="round"/>
+<line x1="114.65" y1="126.00" x2="133.65" y2="115.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="133.65" y1="115.00" x2="152.65" y2="126.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="152.65" y1="126.00" x2="171.65" y2="115.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="171.65" y1="115.00" x2="190.65" y2="126.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="190.65" y1="126.00" x2="209.65" y2="115.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="209.65" y1="115.00" x2="228.65" y2="126.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="228.65" y1="126.00" x2="247.65" y2="115.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="247.65" y1="115.00" x2="266.65" y2="126.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="266.65" y1="126.00" x2="285.65" y2="115.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="285.65" y1="115.00" x2="304.65" y2="126.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="304.65" y1="126.00" x2="323.65" y2="115.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="323.65" y1="115.00" x2="342.65" y2="126.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="342.65" y1="126.00" x2="361.65" y2="115.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="361.65" y1="115.00" x2="380.65" y2="126.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="380.65" y1="126.00" x2="399.65" y2="115.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="399.65" y1="115.00" x2="418.65" y2="126.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="418.65" y1="126.00" x2="437.65" y2="115.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="437.65" y1="115.00" x2="456.65" y2="126.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="456.65" y1="126.00" x2="475.65" y2="115.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="154.55" y1="126.00" x2="154.55" y2="104.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="150.75" y1="126.00" x2="150.75" y2="104.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="152.65" y1="126.00" x2="152.65" y2="148.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="209.65" y1="115.00" x2="200.65" y2="95.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="209.65" y1="115.00" x2="218.65" y2="95.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="228.22" y1="128.50" x2="229.08" y2="128.50" stroke="#0f172a" stroke-width="1.05" stroke-linecap="round"/>
+<line x1="227.78" y1="131.00" x2="229.52" y2="131.00" stroke="#0f172a" stroke-width="1.05" stroke-linecap="round"/>
+<line x1="227.35" y1="133.50" x2="229.95" y2="133.50" stroke="#0f172a" stroke-width="1.05" stroke-linecap="round"/>
+<line x1="226.92" y1="136.00" x2="230.38" y2="136.00" stroke="#0f172a" stroke-width="1.05" stroke-linecap="round"/>
+<line x1="226.48" y1="138.50" x2="230.82" y2="138.50" stroke="#0f172a" stroke-width="1.05" stroke-linecap="round"/>
+<line x1="226.05" y1="141.00" x2="231.25" y2="141.00" stroke="#0f172a" stroke-width="1.05" stroke-linecap="round"/>
+<line x1="249.55" y1="115.00" x2="249.55" y2="93.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="245.75" y1="115.00" x2="245.75" y2="93.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="325.55" y1="115.00" x2="325.55" y2="93.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="321.75" y1="115.00" x2="321.75" y2="93.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="416.75" y1="126.00" x2="416.75" y2="148.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="420.55" y1="126.00" x2="420.55" y2="148.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="454.75" y1="126.00" x2="454.75" y2="148.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="458.55" y1="126.00" x2="458.55" y2="148.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<rect x="127.98" y="108.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="133.65" y="118.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="146.98" y="119.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="152.65" y="129.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#7c3aed">P</text>
+<rect x="146.98" y="97.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="152.65" y="107.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="145.19" y="141.40" width="14.93" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="152.65" y="151.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O⁻</text>
+<rect x="165.98" y="108.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="171.65" y="118.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="219.51" y="141.40" width="18.29" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="228.65" y="151.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">OH</text>
+<rect x="241.98" y="86.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="247.65" y="96.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="257.51" y="119.40" width="18.29" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="266.65" y="129.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">NH</text>
+<rect x="317.98" y="86.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="323.65" y="96.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="333.51" y="119.40" width="18.29" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="342.65" y="129.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">NH</text>
+<rect x="393.98" y="108.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="399.65" y="118.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#b45309">S</text>
+<rect x="412.98" y="141.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="418.65" y="151.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="450.98" y="141.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="456.65" y="151.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="468.19" y="108.40" width="14.93" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="475.65" y="118.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O⁻</text>
+<text x="110.6" y="148.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#312e81">Ser36</text>
+<line x1="14" y1="216.0" x2="524.1" y2="216.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="15" y="229.5" font-size="7.8" fill="#64748b">Full canonical structure:</text>
+<text x="15" y="241.5" font-size="7.8" fill="#64748b">ACP–Ser36–O–PO2⁻–O–CH2–C(Me)2–CH(OH)–C(=O)–NH–CH2CH2–C(=O)–NH–CH2CH2–S–C(=O)–CH2–CO2⁻.</text>
 </svg>

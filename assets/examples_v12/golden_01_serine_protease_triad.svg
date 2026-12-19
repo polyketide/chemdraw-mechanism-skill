@@ -1,41 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 329.6 210.0" width="593" height="378" font-family="Helvetica, Arial, sans-serif">
-<rect x="0.6" y="0.6" width="328.4" height="208.8" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
-<path d="M 10 0.6 H 319.6 Q 329.0 0.6 329.0 10 V 42.0 H 0.6 V 10 Q 0.6 0.6 10 0.6 Z" fill="#f8fafc"/>
-<line x1="0.6" y1="42.0" x2="329.0" y2="42.0" stroke="#e2e8f0" stroke-width="1"/>
-<text x="14" y="18.5" font-size="11.2" font-weight="700" fill="#0f172a">Ser195–His57–Asp102 Catalytic Triad</text>
-<text x="14" y="33.0" font-size="8.7" fill="#64748b">ASR-* validated · pocket arc · X-ray provenance (PDB:1ACB)</text>
-<path d="M 158.8 174.0 A 60.0 20.4 0 0 1 278.8 174.0" fill="none" stroke="#cbd5e1" stroke-width="1.35" stroke-dasharray="4 3"/>
-<line x1="68.80" y1="112.00" x2="82.80" y2="112.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="82.80" y1="112.00" x2="96.80" y2="112.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="137.34" y1="113.22" x2="147.34" y2="125.22" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="140.26" y1="110.78" x2="150.26" y2="122.78" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="148.80" y1="124.00" x2="168.80" y2="118.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="168.80" y1="118.00" x2="168.80" y2="102.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="169.26" y1="100.16" x2="153.26" y2="96.16" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="168.34" y1="103.84" x2="152.34" y2="99.84" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="152.80" y1="98.00" x2="138.80" y2="112.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="168.80" y1="118.00" x2="182.80" y2="124.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="224.80" y1="124.00" x2="238.80" y2="132.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="239.74" y1="133.65" x2="253.74" y2="125.65" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="237.86" y1="130.35" x2="251.86" y2="122.35" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="96.80" y1="112.00" x2="138.80" y2="112.00" stroke="#0284c7" stroke-width="1.25" stroke-dasharray="3 2.5"/>
-<line x1="182.80" y1="124.00" x2="224.80" y2="124.00" stroke="#0284c7" stroke-width="1.25" stroke-dasharray="3 2.5"/>
-<rect x="77.55" y="106.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="82.80" y="115.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#dc2626">O</text>
-<rect x="91.55" y="106.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="96.80" y="115.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#0f172a">H</text>
-<rect x="133.55" y="106.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="138.80" y="115.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#1d4ed8">N</text>
-<rect x="163.55" y="112.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="168.80" y="121.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#1d4ed8">N</text>
-<rect x="177.55" y="118.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="182.80" y="127.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#0f172a">H</text>
-<rect x="219.55" y="118.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="224.80" y="127.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#dc2626">O</text>
-<rect x="247.55" y="118.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
-<text x="252.80" y="127.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#dc2626">O</text>
-<text x="48.80" y="152.00" font-size="9.6" font-weight="700" fill="#1e293b">Ser195</text>
-<text x="138.80" y="152.00" font-size="9.6" font-weight="700" fill="#1e293b">His57</text>
-<text x="224.80" y="152.00" font-size="9.6" font-weight="700" fill="#1e293b">Asp102</text>
-<text x="128.80" y="82.00" font-size="9.6" font-weight="500" fill="#0284c7">2.8 Å</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 509.4 352.0" width="866" height="598" font-family="Helvetica, Arial, sans-serif">
+<rect x="0.6" y="0.6" width="508.2" height="350.8" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<path d="M 10 0.6 H 499.4 Q 508.8 0.6 508.8 10 V 46.0 H 0.6 V 10 Q 0.6 0.6 10 0.6 Z" fill="#f8fafc"/>
+<line x1="0.6" y1="46.0" x2="508.8" y2="46.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="15" y="19.5" font-size="12" font-weight="700" fill="#0f172a">Ser195–His57–Asp102 Catalytic Triad &amp; Oxyanion Hole</text>
+<text x="15" y="36" font-size="9" fill="#64748b">Bovine α-chymotrypsin active site · real crystal H-bond distances</text>
+<rect x="433.4" y="11" width="62.0" height="20" rx="10" fill="#eef2ff" stroke="#c7d2fe" stroke-width="0.9"/>
+<text x="464.4" y="24" text-anchor="middle" font-size="8.6" font-weight="700" fill="#3730a3">PDB:1ACB</text>
+<path d="M 393.5 267.5 L 390.0 268.9 M 390.0 268.9 L 388.8 269.3 M 385.2 270.5 L 381.3 271.5 M 381.3 271.5 L 380.4 271.8 M 376.7 272.7 L 376.1 272.8 M 376.1 272.8 L 371.8 273.7 M 368.1 274.4 L 364.2 275.1 M 364.2 275.1 L 363.1 275.3 M 359.4 275.9 L 357.6 276.1 M 357.6 276.1 L 354.4 276.6 M 350.7 277.1 L 350.5 277.1 M 350.5 277.1 L 345.7 277.7 M 341.9 278.1 L 337.0 278.6 M 333.2 279.0 L 328.2 279.5 M 324.4 279.8 L 319.4 280.1 M 315.6 280.4 L 310.6 280.7 M 306.9 280.9 L 301.9 281.1 M 298.1 281.3 L 293.1 281.5 M 289.3 281.6 L 284.3 281.7 M 280.5 281.8 L 275.5 281.9 M 271.7 282.0 L 266.7 282.0 M 262.9 282.0 L 257.9 282.0 M 254.1 281.9 L 249.1 281.9 M 245.3 281.8 L 245.2 281.8 M 245.2 281.8 L 240.3 281.7 M 236.5 281.6 L 235.9 281.5 M 235.9 281.5 L 231.5 281.4 M 227.7 281.2 L 226.8 281.2 M 226.8 281.2 L 222.7 281.0 M 218.9 280.8 L 217.9 280.7 M 217.9 280.7 L 213.9 280.5 M 210.1 280.3 L 209.2 280.2 M 209.2 280.2 L 205.1 279.9 M 201.3 279.6 L 200.7 279.6 M 200.7 279.6 L 196.4 279.2 M 192.6 278.8 L 192.5 278.8 M 192.5 278.8 L 187.6 278.3 M 183.8 277.9 L 178.9 277.3 M 175.1 276.8 L 170.1 276.2 M 166.4 275.6 L 163.5 275.1 M 163.5 275.1 L 161.4 274.7 M 157.7 274.1 L 157.3 274.0 M 157.3 274.0 L 152.8 273.1 M 149.1 272.2 L 146.4 271.5 M 146.4 271.5 L 144.3 271.0 M 140.6 269.9 L 137.7 268.9 M 137.7 268.9 L 135.9 268.2" fill="none" stroke="#cbd5e1" stroke-width="1.45" stroke-linecap="butt"/>
+<path d="M 217.42 198.00 L 220.02 198.00 M 223.02 198.00 L 225.62 198.00 M 228.62 198.00 L 231.22 198.00 M 234.22 198.00 L 236.82 198.00" fill="none" stroke="#0284c7" stroke-width="1.35" stroke-linecap="butt"/>
+<path d="M 290.71 187.00 L 293.31 187.00 M 296.31 187.00 L 298.91 187.00 M 301.91 187.00 L 304.51 187.00 M 307.51 187.00 L 310.11 187.00 M 313.11 187.00 L 315.71 187.00 M 318.71 187.00 L 321.31 187.00 M 324.31 187.00 L 326.91 187.00" fill="none" stroke="#0284c7" stroke-width="1.35" stroke-linecap="butt"/>
+<path d="M 169.26 117.97 L 171.31 119.58 M 173.67 121.43 L 175.71 123.04 M 178.07 124.89 L 180.11 126.50" fill="none" stroke="#0284c7" stroke-width="1.35" stroke-linecap="butt"/>
+<path d="M 204.97 117.97 L 202.92 119.58 M 200.56 121.43 L 198.52 123.04 M 196.16 124.89 L 194.12 126.50" fill="none" stroke="#0284c7" stroke-width="1.35" stroke-linecap="butt"/>
+<path d="M 187.12 186.60 L 187.12 183.40 M 187.12 180.60 L 187.12 177.40 M 187.12 174.60 L 187.12 171.40 M 187.12 168.60 L 187.12 165.40" fill="none" stroke="#475569" stroke-width="1.25" stroke-linecap="butt"/>
+<polyline points="190.32,165.50 187.12,159.50 183.92,165.50" fill="none" stroke="#475569" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="175.1" y="180.5" font-size="7.1" font-style="italic" fill="#475569" text-anchor="end">Nu: approach</text>
+<line x1="246.65" y1="199.12" x2="259.58" y2="181.32" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="243.58" y1="196.88" x2="256.51" y2="179.08" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="258.05" y1="180.20" x2="278.97" y2="187.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="278.97" y1="187.00" x2="278.97" y2="209.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="278.97" y1="209.00" x2="258.05" y2="215.80" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="275.13" y1="206.88" x2="259.91" y2="211.83" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="258.05" y1="215.80" x2="245.12" y2="198.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="278.97" y1="209.00" x2="288.97" y2="229.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="187.12" y1="198.00" x2="209.12" y2="198.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="187.12" y1="198.00" x2="171.12" y2="213.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="171.12" y1="213.00" x2="149.12" y2="204.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="336.97" y1="187.00" x2="356.97" y2="198.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="355.07" y1="198.00" x2="355.07" y2="220.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="358.87" y1="198.00" x2="358.87" y2="220.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="356.97" y1="198.00" x2="376.97" y2="187.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="189.02" y1="154.00" x2="189.02" y2="132.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="185.22" y1="154.00" x2="185.22" y2="132.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="187.12" y1="154.00" x2="163.12" y2="168.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="187.12" y1="154.00" x2="211.12" y2="168.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<line x1="211.12" y1="168.00" x2="235.12" y2="154.00" stroke="#0f172a" stroke-width="1.40" stroke-linecap="round"/>
+<path d="M 296.75 227.79 L 295.73 227.85 L 294.41 227.31 L 292.95 226.48 L 291.56 225.81 L 290.43 225.64 L 289.65 226.18 L 289.21 227.39 L 288.97 229.00 L 288.73 230.61 L 288.28 231.82 L 287.51 232.36 L 286.37 232.19 L 284.99 231.52 L 283.53 230.69 L 282.21 230.15 L 281.19 230.21" fill="none" stroke="#64748b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 144.05 210.03 L 144.78 209.32 L 146.14 208.86 L 147.77 208.52 L 149.27 208.11 L 150.23 207.49 L 150.46 206.57 L 149.99 205.37 L 149.12 204.00 L 148.24 202.63 L 147.77 201.43 L 148.00 200.51 L 148.96 199.89 L 150.46 199.48 L 152.09 199.14 L 153.45 198.68 L 154.18 197.97" fill="none" stroke="#64748b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 375.46 179.27 L 375.56 180.29 L 375.06 181.63 L 374.30 183.12 L 373.68 184.53 L 373.55 185.67 L 374.12 186.43 L 375.35 186.82 L 376.97 187.00 L 378.59 187.18 L 379.82 187.57 L 380.39 188.33 L 380.26 189.47 L 379.64 190.88 L 378.88 192.37 L 378.38 193.71 L 378.48 194.73" fill="none" stroke="#64748b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="239.44" y="191.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="245.12" y="201.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">N</text>
+<rect x="269.83" y="180.40" width="18.29" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="278.97" y="190.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">NH</text>
+<rect x="181.44" y="191.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="187.12" y="201.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="203.44" y="191.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="209.12" y="201.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f172a">H</text>
+<rect x="329.51" y="180.40" width="14.93" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="336.97" y="190.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O⁻</text>
+<rect x="351.30" y="213.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="356.97" y="223.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="181.44" y="125.40" width="11.34" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="187.12" y="135.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#dc2626">O</text>
+<rect x="155.09" y="161.40" width="16.05" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="163.12" y="171.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f172a">R₁</text>
+<rect x="201.97" y="161.40" width="18.29" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="211.12" y="171.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">NH</text>
+<rect x="227.09" y="147.40" width="16.05" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="235.12" y="157.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f172a">R₂</text>
+<rect x="149.97" y="103.40" width="18.29" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="159.12" y="113.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">HN</text>
+<rect x="205.97" y="103.40" width="18.29" height="13.2" rx="2.5" fill="#ffffff"/>
+<text x="215.12" y="113.40" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d4ed8">HN</text>
+<rect x="208.5" y="181.5" width="37.2" height="12.2" rx="3" fill="#f0f9ff" stroke="#bae6fd" stroke-width="0.6"/>
+<text x="227.1" y="190.7" text-anchor="middle" font-size="7.7" font-weight="700" fill="#0369a1">2.95 Å</text>
+<rect x="289.4" y="170.5" width="37.2" height="12.2" rx="3" fill="#f0f9ff" stroke="#bae6fd" stroke-width="0.6"/>
+<text x="308.0" y="179.7" text-anchor="middle" font-size="7.7" font-weight="700" fill="#0369a1">2.87 Å</text>
+<text x="263.8" y="241.8" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f172a">His57</text>
+<text x="171.1" y="241.0" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f172a">Ser195</text>
+<text x="363.0" y="238.0" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f172a">Asp102</text>
+<text x="139.1" y="100.0" text-anchor="middle" font-size="7.8" font-weight="600" fill="#475569">Gly193 (bb)</text>
+<text x="237.1" y="100.0" text-anchor="middle" font-size="7.8" font-weight="600" fill="#475569">Ser195 (bb)</text>
+<text x="187.1" y="90.0" text-anchor="middle" font-size="8.0" font-weight="700" fill="#0369a1">Oxyanion hole</text>
+<line x1="14" y1="316.0" x2="495.4" y2="316.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="15" y="329.5" font-size="7.8" fill="#64748b">Distances from RCSB PDB:1ACB chain E (2.0 Å): Ser195.Oγ–His57.Nε2 = 2.95 Å; His57.Nδ1–Asp102.Oδ2</text>
+<text x="15" y="341.5" font-size="7.8" fill="#64748b">= 2.87 Å. Substrate carbonyl &amp; oxyanion hole schematic.</text>
 </svg>
