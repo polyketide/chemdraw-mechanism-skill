@@ -1,0 +1,20 @@
+{
+ "name": "plp_lys_schiff_base",
+ "cofactor": "PLP",
+ "residues": [
+  "Lys258",
+  "Asp222"
+ ],
+ "interactions": [
+  {
+   "type": "schiff_base",
+   "a": "PLP.C4A",
+   "b": "Lys258.NZ"
+  },
+  {
+   "type": "salt_bridge",
+   "a": "PLP.N1",
+   "b": "Asp222.OD1"
+  }
+ ]
+}

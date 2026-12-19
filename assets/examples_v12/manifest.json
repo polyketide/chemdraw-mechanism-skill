@@ -1,0 +1,51 @@
+[
+  {
+    "cdxml": "golden_01_serine_protease_triad.cdxml",
+    "svg": "golden_01_serine_protease_triad.svg",
+    "title": "Ser195\u2013His57\u2013Asp102 Catalytic Triad",
+    "subtitle": "ASR-* validated \u00b7 pocket arc \u00b7 X-ray provenance (PDB:1ACB)",
+    "gate_errors": 0
+  },
+  {
+    "cdxml": "golden_02_plp_lys_schiff_base.cdxml",
+    "svg": "golden_02_plp_lys_schiff_base.svg",
+    "title": "PLP\u2013Lys258 Internal Aldimine",
+    "subtitle": "active-end expanded \u00b7 Asp222 salt bridge (GR7-001)",
+    "gate_errors": 0
+  },
+  {
+    "cdxml": "golden_03_cys_acyl_enzyme.cdxml",
+    "svg": "golden_03_cys_acyl_enzyme.svg",
+    "title": "Cys151\u2013His176 Acyl-Enzyme Thioester",
+    "subtitle": "covalent intermediate \u00b7 oxyanion hole NH H-bonds",
+    "gate_errors": 0
+  },
+  {
+    "cdxml": "golden_04_acp_ppant_tether.cdxml",
+    "svg": "golden_04_acp_ppant_tether.svg",
+    "title": "ACP\u2013Ser36 Phosphopantetheine Tether",
+    "subtitle": "wavy_arm mode \u00b7 avoids ACP nickname expansion trap",
+    "gate_errors": 0
+  },
+  {
+    "cdxml": "rsam_4fe4s.cdxml",
+    "svg": "rsam_4fe4s.svg",
+    "title": "[4Fe\u20134S] Radical SAM Cubane",
+    "subtitle": "designed_crossing halo \u00b7 dative N + anionic Cys-S\u207b",
+    "gate_errors": 0
+  },
+  {
+    "cdxml": "p450_cpd_i.cdxml",
+    "svg": "p450_cpd_i.svg",
+    "title": "P450 Compound I (Fe(IV)=O)",
+    "subtitle": "porphyrin core \u00b7 axial Cys thiolate \u00b7 oxidation state tag",
+    "gate_errors": 0
+  },
+  {
+    "cdxml": "facial_triad.cdxml",
+    "svg": "facial_triad.svg",
+    "title": "2-His-1-Carboxylate Facial Triad",
+    "subtitle": "non-heme Fe(IV)=O \u00b7 2\u00d7 dative His-N \u00b7 2-OG / O2 sites",
+    "gate_errors": 0
+  }
+]

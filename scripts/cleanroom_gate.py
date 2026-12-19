@@ -15,7 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 FORBIDDEN_PATTERNS = {
     "textbook_or_publisher": re.compile(
-        r"\bfukuyama\b|演習で学ぶ|化学同人|kagaku-dojin|\bdewick\b|\bmcmurry\b|\bbegley\b|\bwalsh\b|\bfrey\b|\bhegeman\b",
+        r"\bfukuyama\b|演習で学ぶ|化学同人|kagaku-dojin|\bdewick\b|\bmcmurry\b|\bbegley\b|\bwalsh\b|\btang\b|\bgrossman\b|\bclayden\b|\bkurti\b|\banslyn\b|\bdougherty\b|\bsilverman\b|\bfrey\b|\bhegeman\b|wt2e|\bspringer\b|\bbook_problem_id\b",
         re.I,
     ),
     "verbatim_extraction_marker": re.compile(
@@ -32,7 +32,7 @@ FORBIDDEN_PATTERNS = {
     ),
 }
 
-SCAN_EXTS = {".py", ".sh", ".md", ".json", ".jsonl", ".yaml", ".yml", ".toml", ".txt", ".csv", ".cdxml"}
+SCAN_EXTS = {".py", ".sh", ".md", ".json", ".jsonl", ".yaml", ".yml", ".toml", ".txt", ".csv", ".cdxml", ".html", ".svg", ".css"}
 
 def main() -> int:
     violations = []

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd">
+
+<CDXML BondLength="14.40" BondSpacing="18" LineWidth="0.60" BoldWidth="2" HashSpacing="2.50" LabelFont="3" LabelSize="10" CaptionSize="10" BoundingBox="0 0 400 320">
+<fonttable><font id="3" charset="iso-8859-1" name="Arial"/></fonttable>
+<page id="1" BoundingBox="0 0 400 320"><fragment id="2">
+<n id="1001" p="86.00 160.00" Element="1"><t p="83.00 163.50"><s font="3" size="10">H</s></t></n>
+<n id="1002" p="100.00 160.00" Element="8"><t p="97.00 163.50"><s font="3" size="10">O</s></t></n>
+<n id="1003" p="114.00 160.00" Element="1"><t p="111.00 163.50"><s font="3" size="10">H</s></t></n>
+<n id="1004" p="140.00 160.00" Element="8"><t p="137.00 163.50"><s font="3" size="10">O</s></t></n>
+<n id="1005" p="154.00 160.00"/>
+<n id="1006" p="168.00 152.00"/>
+<b id="1007" B="1001" E="1002"/>
+<b id="1008" B="1002" E="1003"/>
+<b id="1009" B="1003" E="1004" Order="hydrogen"/>
+<b id="1010" B="1004" E="1005" Order="2"/>
+<b id="1011" B="1005" E="1006"/>
+</fragment>
+</page></CDXML>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 329.6 210.0" width="593" height="378" font-family="Helvetica, Arial, sans-serif">
+<rect x="0.6" y="0.6" width="328.4" height="208.8" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<path d="M 10 0.6 H 319.6 Q 329.0 0.6 329.0 10 V 42.0 H 0.6 V 10 Q 0.6 0.6 10 0.6 Z" fill="#f8fafc"/>
+<line x1="0.6" y1="42.0" x2="329.0" y2="42.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="14" y="18.5" font-size="11.2" font-weight="700" fill="#0f172a">Ser195–His57–Asp102 Catalytic Triad</text>
+<text x="14" y="33.0" font-size="8.7" fill="#64748b">ASR-* validated · pocket arc · X-ray provenance (PDB:1ACB)</text>
+<path d="M 158.8 174.0 A 60.0 20.4 0 0 1 278.8 174.0" fill="none" stroke="#cbd5e1" stroke-width="1.35" stroke-dasharray="4 3"/>
+<line x1="68.80" y1="112.00" x2="82.80" y2="112.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="82.80" y1="112.00" x2="96.80" y2="112.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="137.34" y1="113.22" x2="147.34" y2="125.22" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="140.26" y1="110.78" x2="150.26" y2="122.78" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="148.80" y1="124.00" x2="168.80" y2="118.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="168.80" y1="118.00" x2="168.80" y2="102.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="169.26" y1="100.16" x2="153.26" y2="96.16" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="168.34" y1="103.84" x2="152.34" y2="99.84" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="152.80" y1="98.00" x2="138.80" y2="112.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="168.80" y1="118.00" x2="182.80" y2="124.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="224.80" y1="124.00" x2="238.80" y2="132.00" stroke="#0f172a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="239.74" y1="133.65" x2="253.74" y2="125.65" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="237.86" y1="130.35" x2="251.86" y2="122.35" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="96.80" y1="112.00" x2="138.80" y2="112.00" stroke="#0284c7" stroke-width="1.25" stroke-dasharray="3 2.5"/>
+<line x1="182.80" y1="124.00" x2="224.80" y2="124.00" stroke="#0284c7" stroke-width="1.25" stroke-dasharray="3 2.5"/>
+<rect x="77.55" y="106.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
+<text x="82.80" y="115.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#dc2626">O</text>
+<rect x="91.55" y="106.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
+<text x="96.80" y="115.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#0f172a">H</text>
+<rect x="133.55" y="106.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
+<text x="138.80" y="115.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#1d4ed8">N</text>
+<rect x="163.55" y="112.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
+<text x="168.80" y="121.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#1d4ed8">N</text>
+<rect x="177.55" y="118.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
+<text x="182.80" y="127.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#0f172a">H</text>
+<rect x="219.55" y="118.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
+<text x="224.80" y="127.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#dc2626">O</text>
+<rect x="247.55" y="118.40" width="10.50" height="11.2" rx="2" fill="#ffffff"/>
+<text x="252.80" y="127.30" text-anchor="middle" font-size="9.4" font-weight="600" fill="#dc2626">O</text>
+<text x="48.80" y="152.00" font-size="9.6" font-weight="700" fill="#1e293b">Ser195</text>
+<text x="138.80" y="152.00" font-size="9.6" font-weight="700" fill="#1e293b">His57</text>
+<text x="224.80" y="152.00" font-size="9.6" font-weight="700" fill="#1e293b">Asp102</text>
+<text x="128.80" y="82.00" font-size="9.6" font-weight="500" fill="#0284c7">2.8 Å</text>
+</svg>

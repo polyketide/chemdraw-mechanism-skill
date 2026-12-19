@@ -1,0 +1,23 @@
+{
+ "name": "cys_acyl_enzyme",
+ "residues": [
+  "Cys151",
+  "His176"
+ ],
+ "interactions": [
+  {
+   "type": "covalent_thioester",
+   "a": "Cys151.SG"
+  },
+  {
+   "type": "hbond",
+   "a": "bb.NH1",
+   "b": "acyl.O"
+  },
+  {
+   "type": "hbond",
+   "a": "bb.NH2",
+   "b": "acyl.O"
+  }
+ ]
+}

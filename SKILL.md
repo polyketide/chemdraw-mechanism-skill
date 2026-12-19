@@ -1,6 +1,6 @@
 ---
 name: chemdraw-mechanism-skill
-version: 1.1.1
+version: 1.2.0
 description: >-
   Local-first organic & bioorganic structure, reaction-scheme, and curved-arrow mechanism
   drawing toolkit for AI agents. Drives RDKit ACS-1996, optional EPAM Indigo, optional PyMOL 3D,
@@ -22,6 +22,8 @@ Local-first chemical structure, reaction-scheme, and curved-arrow mechanism rend
   - Zero-occlusion geometric auditing against bonds, atoms, labels, lone pairs, radicals, brackets, and formal charges.
 - **Placement Explainer (`mechanism_step.py --explain-json`, `examples/explain_arrow_placement.py`)**: records every candidate arc `curly_arrows.place()` scored and why the drawn one won; opt-in, changes nothing in the figure. Gallery of all open examples: `examples/render_gallery.py` → `assets/gallery/`.
 - **Four-Side Margin Gate (`png_margin.py`)**: Automatically measures and pads exported PNGs to >= 28.8 pt on every edge to prevent label clipping.
+- **20 Clean-Room MIT Validators (`scripts/validators/run_all_validators.py`, v1.2.0)**: Zero-dependency suite covering CDXML round-trip (`cdxml_common.py`, `cdxml_roundtrip.py`), pre-render naked `[H+]` interception (`proton_gate.py`), IUPAC 2008 top-level bond/label geometry (`iupac_gr16_checker.py`, `iupac_gr_ext_checker.py`, `iupac_gr212_conflict_checker.py`), cofactor two-tier expansion (`cofactor_twotier.py`), radical/pericyclic/metallocluster checks (`radical_sam_epf_checker.py`, `pericyclase_checker.py`, `biosyn_cofactor_checker.py`, `biosyn_diagram_{core,a,b,c}.py`, `metallocluster_templates.py`), cross-step cascade consistency (`cascade_consistency_checker.py`), caged-bond crossing halos (`cage_perspective_halo.py`), and protein-residue active-site layers + 8 `ASR-*` gates (`residue_layer.py`, `golden_active_site_builder.py`, `asr_checker.py`).
+- **Active-Site & Metalloenzyme Vector Examples (`examples/render_v12_examples.py` → `assets/examples_v12/`)**: 7 standalone SVG + editable CDXML examples (Ser-His-Asp triad, PLP–Lys Schiff base, Cys acyl-enzyme, ACP–Ppant tether, `[4Fe–4S]` Radical SAM cubane, P450 Compound I, 2-His-1-carboxylate facial triad) plus 3 ChemDraw 22 live round-trip probe CDXMLs (`examples/cd22_roundtrip_probes/`).
 
 ## Quick Commands
 ```bash
@@ -35,8 +37,9 @@ python3 scripts/studio.py draw --smiles "CC(=O)Oc1ccccc1C(=O)O" --legend "Aspiri
 python3 scripts/studio.py mechanism --smiles "O=Cc1ccccc1.[C-]#N" \
   --arrow "from=atom:8,to=atom:1" --arrow "from=bond:0-1,to=atom:0" --out step.png
 
-# 4. Run full offline self-test & clean-room gate
+# 4. Run full offline self-test, 20-validator suite & clean-room gate
 CSS_NO_CHEMDRAW=1 bash scripts/selftest.sh
+python3 scripts/validators/run_all_validators.py
 python3 scripts/cleanroom_gate.py
 ```
 

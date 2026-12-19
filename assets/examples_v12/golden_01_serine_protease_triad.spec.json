@@ -1,0 +1,33 @@
+{
+ "name": "serine_protease_triad",
+ "residues": [
+  "Ser195",
+  "His57",
+  "Asp102"
+ ],
+ "interactions": [
+  {
+   "type": "hbond",
+   "a": "Ser195.OG",
+   "b": "His57.NE2",
+   "distance": "2.8 \u00c5"
+  },
+  {
+   "type": "hbond",
+   "a": "His57.ND1",
+   "b": "Asp102.OD1"
+  }
+ ],
+ "proton_relay": [
+  "Ser195",
+  "His57",
+  "Asp102"
+ ],
+ "pocket": {
+  "style": "arc"
+ },
+ "source": {
+  "pdb": "1ACB",
+  "kind": "xray"
+ }
+}

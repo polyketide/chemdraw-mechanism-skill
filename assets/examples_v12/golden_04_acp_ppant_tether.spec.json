@@ -1,0 +1,12 @@
+{
+ "name": "acp_ppant_tether",
+ "ppant": {
+  "mode": "wavy_arm",
+  "anchor": "Ser36"
+ },
+ "acyl": "malonyl",
+ "carrier": "ACP",
+ "notes": [
+  "Ser36 carrier"
+ ]
+}

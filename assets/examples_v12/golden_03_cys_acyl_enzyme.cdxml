@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd">
+
+<CDXML BondLength="14.40" BondSpacing="18" LineWidth="0.60" BoldWidth="2" HashSpacing="2.50" LabelFont="3" LabelSize="10" CaptionSize="10" BoundingBox="0 0 400 320">
+<fonttable><font id="3" charset="iso-8859-1" name="Arial"/></fonttable>
+<page id="1" BoundingBox="0 0 400 320"><fragment id="2">
+<n id="1001" p="90.00 160.00"/>
+<n id="1002" p="104.00 160.00" Element="16"><t p="101.00 163.50"><s font="3" size="10">S</s></t></n>
+<n id="1003" p="118.00 160.00"/>
+<n id="1004" p="118.00 146.00" Element="8"><t p="115.00 149.50"><s font="3" size="10">O</s></t></n>
+<n id="1005" p="132.00 168.00"/>
+<n id="1010" p="100.00 110.00" Element="7"><t p="97.00 113.50"><s font="3" size="10">N</s></t></n>
+<n id="1011" p="108.00 120.00" Element="1"><t p="105.00 123.50"><s font="3" size="10">H</s></t></n>
+<n id="1014" p="140.00 110.00" Element="7"><t p="137.00 113.50"><s font="3" size="10">N</s></t></n>
+<n id="1015" p="132.00 120.00" Element="1"><t p="129.00 123.50"><s font="3" size="10">H</s></t></n>
+<n id="1018" p="200.00 170.00" Element="7"><t p="197.00 173.50"><s font="3" size="10">N</s></t></n>
+<b id="1006" B="1001" E="1002"/>
+<b id="1007" B="1002" E="1003"/>
+<b id="1008" B="1003" E="1004" Order="2"/>
+<b id="1009" B="1003" E="1005"/>
+<b id="1012" B="1010" E="1011"/>
+<b id="1013" B="1011" E="1004" Order="hydrogen"/>
+<b id="1016" B="1014" E="1015"/>
+<b id="1017" B="1015" E="1004" Order="hydrogen"/>
+</fragment>
+<t id="1019" p="70.00 190.00"><s font="3" size="10">Cys151</s></t>
+<t id="1020" p="190.00 195.00"><s font="3" size="10">His176</s></t>
+<t id="1021" p="80.00 80.00"><s font="3" size="10">oxyanion hole (backbone NH)</s></t>
+<t id="1022" p="150.00 250.00"><s font="3" size="10">thioester acyl-enzyme</s></t>
+</page></CDXML>

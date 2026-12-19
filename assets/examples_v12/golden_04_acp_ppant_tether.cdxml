@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd">
+
+<CDXML BondLength="14.40" BondSpacing="18" LineWidth="0.60" BoldWidth="2" HashSpacing="2.50" LabelFont="3" LabelSize="10" CaptionSize="10" BoundingBox="0 0 400 320">
+<fonttable><font id="3" charset="iso-8859-1" name="Arial"/></fonttable>
+<page id="1" BoundingBox="0 0 400 320"><fragment id="2">
+<n id="1001" p="80.00 160.00" Element="8"><t p="77.00 163.50"><s font="3" size="10">O</s></t></n>
+<n id="1002" p="94.00 160.00" Element="15"><t p="91.00 163.50"><s font="3" size="10">P</s></t></n>
+<n id="1004" p="108.00 152.00"/>
+<n id="1006" p="121.00 160.00"/>
+<n id="1008" p="134.00 152.00"/>
+<n id="1010" p="147.00 160.00"/>
+<n id="1012" p="160.00 152.00"/>
+<n id="1014" p="173.00 160.00"/>
+<n id="1016" p="186.00 152.00" Element="16"><t p="183.00 155.50"><s font="3" size="10">S</s></t></n>
+<n id="1018" p="199.00 160.00"/>
+<n id="1019" p="199.00 174.00" Element="8"><t p="196.00 177.50"><s font="3" size="10">O</s></t></n>
+<n id="1020" p="212.00 152.00"/>
+<n id="1021" p="225.00 160.00"/>
+<n id="1022" p="225.00 174.00" Element="8"><t p="222.00 177.50"><s font="3" size="10">O-</s></t></n>
+<b id="1003" B="1001" E="1002"/>
+<b id="1005" B="1002" E="1004"/>
+<b id="1007" B="1004" E="1006"/>
+<b id="1009" B="1006" E="1008"/>
+<b id="1011" B="1008" E="1010"/>
+<b id="1013" B="1010" E="1012"/>
+<b id="1015" B="1012" E="1014"/>
+<b id="1017" B="1014" E="1016"/>
+<b id="1023" B="1016" E="1018"/>
+<b id="1024" B="1018" E="1019" Order="2"/>
+<b id="1025" B="1018" E="1020"/>
+<b id="1026" B="1020" E="1021"/>
+<b id="1027" B="1021" E="1022"/>
+</fragment>
+<t id="1028" p="60.00 190.00"><s font="3" size="10">Ser36 (ACP carrier)</s></t>
+<t id="1029" p="150.00 125.00"><s font="3" size="10">ppant arm</s></t>
+<t id="1030" p="220.00 200.00"><s font="3" size="10">malonyl-S–ACP</s></t>
+</page></CDXML>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd">
+
+<CDXML BondLength="14.40" BondSpacing="18" LineWidth="0.60" BoldWidth="2" HashSpacing="2.50" LabelFont="3" LabelSize="10" CaptionSize="10" BoundingBox="0 0 400 320">
+<fonttable><font id="3" charset="iso-8859-1" name="Arial"/></fonttable>
+<page id="1" BoundingBox="0 0 400 320"><fragment id="2">
+<n id="1001" p="100.00 160.00"/>
+<n id="1002" p="114.00 152.00"/>
+<n id="1003" p="128.00 160.00" NodeType="ExternalConnectionPoint"/>
+<b id="1004" B="1001" E="1002"/>
+<b id="1005" B="1002" E="1003"/>
+</fragment>
+</page></CDXML>

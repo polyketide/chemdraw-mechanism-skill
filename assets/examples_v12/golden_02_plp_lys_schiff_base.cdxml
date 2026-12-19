@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd">
+
+<CDXML BondLength="14.40" BondSpacing="18" LineWidth="0.60" BoldWidth="2" HashSpacing="2.50" LabelFont="3" LabelSize="10" CaptionSize="10" BoundingBox="0 0 400 320">
+<fonttable><font id="3" charset="iso-8859-1" name="Arial"/></fonttable>
+<page id="1" BoundingBox="0 0 400 320"><fragment id="2">
+<n id="1001" p="120.00 140.00" Element="7"><t p="117.00 143.50"><s font="3" size="10">N+</s></t></n>
+<n id="1002" p="132.00 133.00"/>
+<n id="1003" p="145.00 140.00"/>
+<n id="1004" p="145.00 154.00"/>
+<n id="1005" p="132.00 161.00"/>
+<n id="1006" p="120.00 154.00"/>
+<n id="1013" p="158.00 133.00"/>
+<n id="1015" p="172.00 140.00" Element="7"><t p="169.00 143.50"><s font="3" size="10">N+</s></t></n>
+<n id="1017" p="186.00 133.00"/>
+<n id="1019" p="110.00 133.00" Element="1"><t p="107.00 136.50"><s font="3" size="10">H</s></t></n>
+<n id="1021" p="80.00 133.00" Element="8"><t p="77.00 136.50"><s font="3" size="10">O-</s></t></n>
+<b id="1007" B="1001" E="1002" Order="2"/>
+<b id="1008" B="1002" E="1003" Order="1"/>
+<b id="1009" B="1003" E="1004" Order="2"/>
+<b id="1010" B="1004" E="1005" Order="1"/>
+<b id="1011" B="1005" E="1006" Order="2"/>
+<b id="1012" B="1006" E="1001" Order="1"/>
+<b id="1014" B="1003" E="1013"/>
+<b id="1016" B="1013" E="1015" Order="2"/>
+<b id="1018" B="1015" E="1017"/>
+<b id="1020" B="1001" E="1019"/>
+<b id="1022" B="1019" E="1021" Order="hydrogen"/>
+</fragment>
+<t id="1023" p="100.00 190.00"><s font="3" size="10">PLP</s></t>
+<t id="1024" p="176.00 115.00"><s font="3" size="10">Lys258</s></t>
+<t id="1025" p="60.00 110.00"><s font="3" size="10">Asp222</s></t>
+<t id="1026" p="150.00 260.00"><s font="3" size="10">internal aldimine</s></t>
+<graphic id="1027" GraphicType="Arc" ArcType="Plain" BoundingBox="250.00 230.00 140.00 120.00"/>
+</page></CDXML>

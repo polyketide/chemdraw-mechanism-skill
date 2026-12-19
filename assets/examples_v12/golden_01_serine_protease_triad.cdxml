@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd">
+
+<CDXML BondLength="14.40" BondSpacing="18" LineWidth="0.60" BoldWidth="2" HashSpacing="2.50" LabelFont="3" LabelSize="10" CaptionSize="10" BoundingBox="0 0 400 320">
+<fonttable><font id="3" charset="iso-8859-1" name="Arial"/></fonttable>
+<page id="1" BoundingBox="0 0 400 320"><fragment id="2">
+<n id="1001" p="80.00 160.00"/>
+<n id="1002" p="94.00 160.00" Element="8"><t p="91.00 163.50"><s font="3" size="10">O</s></t></n>
+<n id="1003" p="108.00 160.00" Element="1"><t p="105.00 163.50"><s font="3" size="10">H</s></t></n>
+<n id="1006" p="150.00 160.00" Element="7"><t p="147.00 163.50"><s font="3" size="10">N</s></t></n>
+<n id="1007" p="160.00 172.00"/>
+<n id="1008" p="180.00 166.00" Element="7"><t p="177.00 169.50"><s font="3" size="10">N</s></t></n>
+<n id="1009" p="180.00 150.00"/>
+<n id="1010" p="164.00 146.00"/>
+<n id="1016" p="194.00 172.00" Element="1"><t p="191.00 175.50"><s font="3" size="10">H</s></t></n>
+<n id="1018" p="236.00 172.00" Element="8"><t p="233.00 175.50"><s font="3" size="10">O</s></t></n>
+<n id="1019" p="250.00 180.00"/>
+<n id="1020" p="264.00 172.00" Element="8"><t p="261.00 175.50"><s font="3" size="10">O</s></t></n>
+<b id="1004" B="1001" E="1002"/>
+<b id="1005" B="1002" E="1003"/>
+<b id="1011" B="1006" E="1007" Order="2"/>
+<b id="1012" B="1007" E="1008"/>
+<b id="1013" B="1008" E="1009"/>
+<b id="1014" B="1009" E="1010" Order="2"/>
+<b id="1015" B="1010" E="1006"/>
+<b id="1017" B="1008" E="1016"/>
+<b id="1021" B="1018" E="1019"/>
+<b id="1022" B="1019" E="1020" Order="2"/>
+<b id="1023" B="1003" E="1006" Order="hydrogen"/>
+<b id="1024" B="1016" E="1018" Order="hydrogen"/>
+</fragment>
+<t id="1025" p="60.00 200.00"><s font="3" size="10">Ser195</s></t>
+<t id="1026" p="150.00 200.00"><s font="3" size="10">His57</s></t>
+<t id="1027" p="236.00 200.00"><s font="3" size="10">Asp102</s></t>
+<t id="1028" p="140.00 130.00"><s font="3" size="10">2.8 Å</s></t>
+<graphic id="1029" GraphicType="Arc" ArcType="Plain" BoundingBox="290.00 230.00 170.00 110.00"/>
+</page></CDXML>
