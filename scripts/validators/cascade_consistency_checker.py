@@ -50,7 +50,7 @@ def _classify_regex(smi):
                 out.append(("CH3-CAT-METHYL", "methyl cation")); continue
         if nh == 2:
             nb = (before[-1:] if before else "") + (after[:1] if after else "")
-            stabil = re.search(r"(C=C|c|O|N|S)$", before) or re.match(r"^(C=C|c|O|N|S|\(c)", after)
+            stabil = re.search(r"(C=C|c\d*|O|N|S)$", before) or re.match(r"^(C=C|c\d*|O|N|S|\(c)", after)
             if not stabil:
                 out.append(("CH3-CAT-PRIMARY", "unstabilized primary alkyl cation"))
     return out

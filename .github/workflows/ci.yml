@@ -19,9 +19,11 @@ jobs:
         run: pip install rdkit==2026.3.3 pillow numpy networkx matplotlib pymupdf epam.indigo==1.43.0
       - name: Run Clean-Room IP & Privacy Gate
         run: python3 scripts/cleanroom_gate.py
-      - name: Run 22-Module Clean-Room Validator Suite
+      - name: Run 23-Module Clean-Room Validator Suite
         run: python3 scripts/validators/run_all_validators.py
-      - name: Verify v1.3.0 Authentic Active-Site & Metalloenzyme Examples
+      - name: Test Deterministic RDKit BondDir CIP E/Z Solver
+        run: python3 scripts/rdkit_ez_bonddir.py --selftest
+      - name: Verify Authentic Active-Site & Metalloenzyme Examples
         run: python3 examples/build_authentic_v13_examples.py
       - name: Run Offline Self-Test Suite
         env:

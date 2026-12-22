@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run all 22 clean-room MIT validators' self-tests (zero external dependencies required)."""
+"""Run all 23 clean-room MIT validators' self-tests (zero external dependencies required)."""
 from __future__ import annotations
 import os, subprocess, sys
 from pathlib import Path
@@ -28,6 +28,7 @@ VALIDATORS = [
     "asr_checker.py",
     "org_mech_antipatterns.py",
     "sugar_peptide_np_checker.py",
+    "cdxml_layout_gate.py",
 ]
 
 def main() -> int:

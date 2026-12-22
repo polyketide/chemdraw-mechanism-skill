@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>chemdraw-mechanism-skill v1.3.0 — Clean-Room ChemDraw Mechanism Toolkit</title>
-<meta name="description" content="chemdraw-mechanism-skill v1.3.0: MIT-licensed, clean-room ChemDraw CDXML mechanism generation with 22 validators, 590 assertions, and RCSB-PDB-verified active-site and metalloenzyme examples.">
+<title>chemdraw-mechanism-skill v1.4.0 — Clean-Room ChemDraw Mechanism Toolkit</title>
+<meta name="description" content="chemdraw-mechanism-skill v1.4.0: MIT-licensed, clean-room ChemDraw CDXML mechanism generation with 23 validators, 616 assertions, RDKit BondDir CIP E/Z solver, and RCSB-PDB-verified active-site and metalloenzyme examples.">
 <style>
   :root{
     --bg:#ffffff;--bg-alt:#f8fafc;--ink:#0f172a;--ink-2:#334155;--muted:#64748b;
@@ -134,7 +134,7 @@
 
 <nav class="top" aria-label="Primary">
   <div class="wrap">
-    <a class="brand" href="#top">chemdraw-mechanism-skill <span>v1.3.0</span></a>
+    <a class="brand" href="#top">chemdraw-mechanism-skill <span>v1.4.0</span></a>
     <ul>
       <li><a href="#active-site">Active Site</a></li>
       <li><a href="#gallery">Gallery</a></li>
@@ -150,15 +150,15 @@
 <header class="hero" id="top">
   <div class="wrap">
     <div class="eyebrow">Open-source · MIT · Clean-room</div>
-    <h1>chemdraw-mechanism-skill<span class="ver">v1.3.0</span></h1>
+    <h1>chemdraw-mechanism-skill<span class="ver">v1.4.0</span></h1>
     <p class="value">
       Generate publication-grade, ChemDraw&nbsp;22–native <code>.cdxml</code> reaction mechanisms — curved arrows,
       protein-residue active sites, cofactors and metalloclusters — gated by a dependency-free suite of
       clean-room validators grounded in IUPAC&nbsp;2008 graphical-representation standards.
     </p>
     <div class="pills" role="list">
-      <span class="pill ok" role="listitem"><b>22/22</b> Validators</span>
-      <span class="pill ok" role="listitem"><b>590</b> Assertions</span>
+      <span class="pill ok" role="listitem"><b>23/23</b> Validators</span>
+      <span class="pill ok" role="listitem"><b>616</b> Assertions</span>
       <span class="pill" role="listitem"><b>7</b> PDB-Verified SVGs</span>
       <span class="pill" role="listitem"><b>8</b> Open ChemDraw Examples</span>
       <span class="pill ok" role="listitem"><b>0</b> Clean-Room Violations</span>
@@ -189,7 +189,7 @@
 <!-- 3. ACTIVE-SITE & METALLO -->
 <section id="active-site" data-section>
   <div class="wrap">
-    <div class="eyebrow">New in v1.3.0</div>
+    <div class="eyebrow">Active-Site &amp; Metalloenzyme · v1.3.0+</div>
     <h2>Active-Site &amp; Metalloenzyme Gallery</h2>
     <p class="lede">
       Seven chemically complete SVG renders, each backed by an editable ACS-1996 <code>.cdxml</code> source under
@@ -399,17 +399,18 @@
 <section id="validators" class="alt">
   <div class="wrap">
     <div class="eyebrow">scripts/validators/ · zero external deps</div>
-    <h2>22 Clean-Room Validator Suite Architecture</h2>
-    <p class="lede">Twenty independently written MIT validators, organised into four layers. Every assertion is a self-test runnable with the Python standard library alone.</p>
+    <h2>23 Clean-Room Validator Suite Architecture</h2>
+    <p class="lede">Twenty-three independently written MIT validators, organised into four layers. Every self-test runs with the Python standard library alone (<code>iupac_gr16_checker.py</code> adds 2 extra checks with RDKit).</p>
 
     <div class="matrix">
       <div class="vcard">
-        <h3>Core &amp; Round-trip <span class="count">60/60</span></h3>
-        <p class="desc">CDXML parsing, ChemDraw 22 round-trip fidelity, proton hygiene.</p>
+        <h3>Core, Round-trip &amp; Layout <span class="count">86/86</span></h3>
+        <p class="desc">CDXML parsing, ChemDraw 22 round-trip fidelity, proton hygiene, layout &amp; markup gates.</p>
         <ul class="vlist">
           <li><div class="row"><code>cdxml_common.py</code><span class="score">27/27</span></div></li>
           <li><div class="row"><code>cdxml_roundtrip.py</code><span class="score">15/15</span></div></li>
           <li><div class="row"><code>proton_gate.py</code><span class="score">18/18</span></div><span class="note">Zero bare <code>[H+]</code>; carriers: <code>B:/BH+</code>, <code>H2O/H3O+</code>, His/Asp/Glu/Lys.</span></li>
+          <li><div class="row"><code>cdxml_layout_gate.py</code><span class="score">26/26</span></div><span class="note"><strong>v1.4.0:</strong> <code>face &amp; 96</code> Formula bitmask, markup hygiene, <code>row_gaps_bl</code> override, <code>LabelDisplay</code> flip, anti-stale guard.</span></li>
         </ul>
       </div>
 
@@ -424,8 +425,8 @@
       </div>
 
       <div class="vcard">
-        <h3>Enzyme / Cofactor / Cascade <span class="count">277/277</span></h3>
-        <p class="desc">Radical SAM, pericyclases, cofactors, metalloclusters, multi-step logic.</p>
+        <h3>Enzyme / Cofactor / Cascade <span class="count">404/404</span></h3>
+        <p class="desc">Radical SAM, pericyclases, cofactors, metalloclusters, multi-step logic, anti-patterns.</p>
         <ul class="vlist">
           <li><div class="row"><code>radical_sam_epf_checker.py</code><span class="score">38/38</span></div></li>
           <li><div class="row"><code>pericyclase_checker.py</code><span class="score">24/24</span></div></li>
@@ -433,15 +434,17 @@
           <li><div class="row"><code>biosyn_diagram_core.py</code><span class="score">28/28</span></div></li>
           <li><div class="row"><code>biosyn_diagram_a.py</code><span class="score">25/25</span></div></li>
           <li><div class="row"><code>biosyn_diagram_b.py</code><span class="score">25/25</span></div></li>
-          <li><div class="row"><code>biosyn_diagram_c.py</code><span class="score">22/22</span></div></li>
+          <li><div class="row"><code>biosyn_diagram_c.py</code><span class="score">21/21</span></div></li>
           <li><div class="row"><code>cofactor_twotier.py</code><span class="score">39/39</span></div><span class="note">Side-arc abbreviated vs. panel active-end expanded, 10 cofactors.</span></li>
-          <li><div class="row"><code>metallocluster_templates.py</code><span class="score">22/22</span></div></li>
-          <li><div class="row"><code>cascade_consistency_checker.py</code><span class="score">22/22</span></div><span class="note">Cross-step acid/base, carbocation guard, pericyclic CW/CCW chirality.</span></li>
+          <li><div class="row"><code>metallocluster_templates.py</code><span class="score">20/20</span></div></li>
+          <li><div class="row"><code>cascade_consistency_checker.py</code><span class="score">20/20</span></div><span class="note">Cross-step acid/base, carbocation guard, pericyclic CW/CCW chirality.</span></li>
+          <li><div class="row"><code>org_mech_antipatterns.py</code><span class="score">60/60</span></div><span class="note">Organic mechanism anti-patterns (<code>MECH-AP-*</code>).</span></li>
+          <li><div class="row"><code>sugar_peptide_np_checker.py</code><span class="score">67/67</span></div><span class="note">Amino acids, peptides, carbohydrates, terpenes, steroids, polyketides.</span></li>
         </ul>
       </div>
 
       <div class="vcard">
-        <h3>Caged &amp; Protein-Residue <span class="count">71/71</span></h3>
+        <h3>Caged &amp; Protein-Residue <span class="count">73/73</span></h3>
         <p class="desc">Polycyclic cage perspective and <code>ASR-*</code> active-site gates.</p>
         <ul class="vlist">
           <li><div class="row"><code>cage_perspective_halo.py</code><span class="score">17/17</span></div><span class="note">z-depth back-bond halos + <code>GR6-CURVE-*</code> arc hygiene.</span></li>
@@ -453,7 +456,7 @@
     </div>
 
     <div class="total">
-      <strong>22/22 PASS · 590/590 assertions</strong>
+      <strong>23/23 PASS · 616/616 assertions</strong>
       <code>python3 scripts/validators/run_all_validators.py</code>
       <span>Enforced in CI via <code>.github/workflows/ci.yml</code></span>
     </div>
@@ -493,11 +496,15 @@
 <span class="p">$ </span>git clone https://github.com/polyketide/chemdraw-mechanism-skill.git
 <span class="p">$ </span>cd chemdraw-mechanism-skill
 
-<span class="c"># 2. Run all 22 clean-room validators</span>
+<span class="c"># 2. Run all 23 clean-room validators</span>
 <span class="p">$ </span>python3 scripts/validators/run_all_validators.py
-<span class="o">22/22 PASS, 590/590 assertions</span>
+<span class="o">23/23 PASS, 616/616 assertions</span>
 
-<span class="c"># 3. Open a v1.3.0 example in ChemDraw 22</span>
+<span class="c"># 3. Test deterministic RDKit BondDir CIP E/Z solver</span>
+<span class="p">$ </span>python3 scripts/rdkit_ez_bonddir.py --selftest
+<span class="o">rdkit_ez_bonddir SELFTEST PASS: 4/4 checks</span>
+
+<span class="c"># 4. Open an active-site example in ChemDraw 22</span>
 <span class="p">$ </span>open assets/examples_v12/golden_01_serine_protease_triad.cdxml</pre>
     </div>
 
@@ -516,7 +523,7 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h4>chemdraw-mechanism-skill v1.3.0</h4>
+        <h4>chemdraw-mechanism-skill v1.4.0</h4>
         <p>Released under the <a href="https://github.com/polyketide/chemdraw-mechanism-skill/blob/main/LICENSE">MIT License</a>.</p>
         <p><a href="https://github.com/polyketide/chemdraw-mechanism-skill">Repository</a> · <a href="https://polyketide.github.io/chemdraw-mechanism-skill/">Pages</a></p>
       </div>

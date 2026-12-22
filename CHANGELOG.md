@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.4.0 (2026-12-22)
+- **Added `scripts/validators/cdxml_layout_gate.py` (validator #23, 26/26 checks, stdlib-only):** Distills five clean-room CDXML layout and markup safeguards verified across large-scale ChemDraw 22 batch rendering:
+  - `CDXML-FORMULA-FACE96`: treats CDXML `face & 96 == 96` (Formula) as normal size and only `(face & 96) in (32, 64)` as sub/superscripts, avoiding underestimated bounding boxes.
+  - `CDXML-MARKUP-HYGIENE`: flags bare caret superscripts (`^3-`, `^-1`), bare ion strings (`Fe2+`, `Mg2+`, `BF4-`), Unicode sub/superscripts, and unbalanced `_{...}`/`^{...}` braces in display fields (`above`, `below`, `left`, `right`, `caption`, `label`, `title`, `heading`).
+  - `CDXML-ROW-GAPS-OVERRIDE`: detects per-row `row_gaps_bl` overrides below `1.5 bl` that silently defeat top-level `row_gap_bl` spacing.
+  - `CDXML-LABEL-DISPLAY-FLIP`: collision-aware `Left ↔ Right` terminal heteroatom label flipper (moves zero atom coordinates) emitting explicit `LabelDisplay` together with `LabelJustification`/`LabelAlignment`/`Justification` so ChemDraw preserves the chosen side on open.
+  - `CDXML-ANTI-STALE`: mtime guard rejecting pre-rendered CDXML older than its source spec (default tolerance `0.5 s`).
+- **Added `scripts/rdkit_ez_bonddir.py` (optional RDKit, 4/4 checks):** Deterministic `BondDir` (`ENDUPRIGHT`/`ENDDOWNRIGHT`) CIP `E/Z` basis solver for acyclic and `>=8`-membered ring alkenes (`STEREONONE` targets only), enforcing identical `InChIKey[:14]`, unchanged tetrahedral stereocenter count, untouched pre-existing `E/Z` bonds, and SMILES round-trip CIP verification.
+- **Fixed stdlib-only benzyl cation regex in `scripts/validators/cascade_consistency_checker.py`:** Matches aromatic ring-closure digits (`c\d*`) so all `23/23` validators pass both with and without RDKit installed.
+- **Docs, CI & exact assertion reconciliation:** Validator suite rises from **22/22 (590)** to **23/23 (616 assertions with RDKit)**. Updated `SKILL.md`, `README.md` (reconciled individual module counts), `docs/index.html`, and `.github/workflows/ci.yml` (runs `rdkit_ez_bonddir.py --selftest`).
+
 ## v1.3.0 (2026-12-20)
 - **Authentic RCSB-PDB-verified active-site & metalloenzyme redraw (`examples/build_authentic_v13_examples.py`):** Replaced all 7 schematic v1.2.x placeholders in `assets/examples_v12/` with chemically complete standalone SVGs + editable ACS-1996 CDXMLs grounded in live public RCSB PDB coordinates (`1ACB` chain E 2.0 Å, `1AJS` chain B 1.60 Å, `1PPN` chain A 1.60 Å, `1R30` chain A 3.40 Å, `1DZ8` 1.90 Å Fe–O2 scaffold, `1OS7` chain D 2.50 Å). Verified 0 errors / 0 warnings / 0 clashes across all 6 CDXML gates (`asr_checker`, `iupac_gr16_checker`, `iupac_gr212_conflict_checker`, `proton_gate`, `cage_perspective_halo`, `wedge_clash`), margins >= 38.6 pt, and Vision QA checks.
   - `01` Ser195–His57–Asp102 triad: full His57 imidazole, Asp102 carboxylate, oxyanion hole (Gly193/Ser195 backbone NH), dashed nucleophilic approach trajectory arrow (`2.95 Å` / `2.87 Å`).

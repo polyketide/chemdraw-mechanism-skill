@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/polyketide/chemdraw-mechanism-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/polyketide/chemdraw-mechanism-skill/actions/workflows/ci.yml)
 [![Pages](https://img.shields.io/badge/GitHub_Pages-Live_Showcase-0969da?logo=github)](https://polyketide.github.io/chemdraw-mechanism-skill/)
-[![Release](https://img.shields.io/github/v/release/polyketide/chemdraw-mechanism-skill?display_name=tag)](https://github.com/polyketide/chemdraw-mechanism-skill/releases/tag/v1.3.0)
+[![Release](https://img.shields.io/github/v/release/polyketide/chemdraw-mechanism-skill?display_name=tag)](https://github.com/polyketide/chemdraw-mechanism-skill/releases/tag/v1.4.0)
 [![Companion DB](https://img.shields.io/badge/Companion_Corpus-mechstage--db_(1,378_stages)-0a6a44)](https://polyketide.github.io/mechstage-db/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -12,18 +12,20 @@
 
 ---
 
-## What's New in v1.3.0: Authentic PDB-Verified Active-Site & Metalloenzyme Gallery
+## What's New in v1.4.0: CDXML Layout/Markup Gate (#23) & Deterministic RDKit `E/Z` Solver
 
-[![Validators](https://img.shields.io/badge/Validators-22%2F22_PASS-2ea44f)](scripts/validators/run_all_validators.py)
-[![Assertions](https://img.shields.io/badge/Assertions-590%2F590-2ea44f)](scripts/validators/)
+[![Validators](https://img.shields.io/badge/Validators-23%2F23_PASS-2ea44f)](scripts/validators/run_all_validators.py)
+[![Assertions](https://img.shields.io/badge/Assertions-616%2F616-2ea44f)](scripts/validators/)
 [![Examples](https://img.shields.io/badge/Active--Site_Examples-7_SVG%2BCDXML-8250df)](assets/examples_v12/)
 [![CDXML Gates](https://img.shields.io/badge/CDXML_Gates-0_errors_across_6-2ea44f)](examples/README.md)
 [![Dependencies](https://img.shields.io/badge/Validator_Deps-zero-lightgrey)](scripts/validators/)
 [![Proton Gate](https://img.shields.io/badge/bare_%5BH%2B%5D-0-critical)](scripts/validators/proton_gate.py)
 
-v1.3.0 replaces all 7 schematic v1.2.x placeholders with **chemically complete, RCSB-PDB-verified SVG + editable ACS-1996 CDXML figures** (`1ACB`, `1AJS`, `1PPN`, `1R30`, `1DZ8`, `1OS7`), adds the **`ASR-DATIVE-DIR`** hard gate (`donor B → metal E`), fixes legacy reversed dative arrows in `metallocluster_templates.py`, and expands the **22-module, zero-dependency, MIT clean-room validator suite** to **590/590 assertions**. Full notes are in [`examples/README.md`](examples/README.md).
+v1.4.0 adds the 23rd zero-dependency validator **`scripts/validators/cdxml_layout_gate.py`** (26/26 checks: `face & 96` Formula bitmask, native `_{...}`/`^{...}` markup hygiene, `row_gaps_bl` override detection, collision-aware `LabelDisplay` `Left ↔ Right` flipper, and anti-stale mtime guard), adds the deterministic **`scripts/rdkit_ez_bonddir.py`** CIP `E/Z` `BondDir` solver (acyclic & `>=8`-membered rings, optional RDKit), fixes the stdlib-only benzyl cation regex in `cascade_consistency_checker.py`, and expands the **23-module clean-room validator suite** to **616/616 assertions**.
 
 ### v1.3.0 Example Gallery (SVG + editable CDXML)
+
+Built from **RCSB-PDB-verified coordinates** (`1ACB`, `1AJS`, `1PPN`, `1R30`, `1DZ8`, `1OS7`) with `ASR-DATIVE-DIR` checking (`donor B → metal E`); full notes are in [`examples/README.md`](examples/README.md).
 
 <table>
 <tr>
@@ -93,20 +95,21 @@ python3 examples/build_authentic_v13_examples.py
 
 ---
 
-## 22-Module Zero-Dependency Validator Suite
+## 23-Module Zero-Dependency Validator Suite
 
-All validators are clean-room, MIT-licensed modules in [`scripts/validators/`](scripts/validators/). They need **no external dependencies**.
+All validators are clean-room, MIT-licensed modules in [`scripts/validators/`](scripts/validators/). They need **no external dependencies** (measured below with RDKit enabled; `iupac_gr16_checker.py` skips 2 RDKit checks in pure stdlib mode).
 
 ```bash
 python3 scripts/validators/run_all_validators.py
-# -> 22/22 PASS, 588/588 assertions
+# -> 23/23 PASS, 616/616 assertions (with RDKit)
 ```
 
 | Category | Module | Assertions | Focus |
 | :--- | :--- | :---: | :--- |
-| **Core & Round-trip** | `cdxml_common.py` | 27/27 | Shared CDXML parsing and geometry primitives |
+| **Core, Round-trip & Layout** | `cdxml_common.py` | 27/27 | Shared CDXML parsing and geometry primitives |
 | | `cdxml_roundtrip.py` | 15/15 | Lossless write → read → write round-trip |
 | | `proton_gate.py` | 18/18 | Zero bare `[H+]`. Three compliant carrier rewrites: `B:/BH+`, solvent `H2O/H3O+`, enzyme `His/Asp/Glu/Lys` |
+| | `cdxml_layout_gate.py` | 26/26 | `face & 96` Formula bitmask, native `_{...}`/`^{...}` markup hygiene, `row_gaps_bl` overrides, `LabelDisplay` `Left ↔ Right` flipper, anti-stale mtime guard |
 | **IUPAC 2008 Geometry & Labels** | `iupac_gr16_checker.py` | 10/10 | Measures actual top-level bond coordinates; skips nested Nickname superatom trees |
 | | `iupac_gr_ext_checker.py` | 19/19 | Extended graphical-representation rules |
 | | `iupac_gr212_conflict_checker.py` | 24/24 | Me/CH3 consistency, bare-C terminal check, collinear/offset labels, stretched-bond check that is aware of crossings and metal bonds |
@@ -116,15 +119,17 @@ python3 scripts/validators/run_all_validators.py
 | | `biosyn_diagram_core.py` | 28/28 | Biosynthetic diagram core |
 | | `biosyn_diagram_a.py` | 25/25 | Biosynthetic diagram set A |
 | | `biosyn_diagram_b.py` | 25/25 | Biosynthetic diagram set B |
-| | `biosyn_diagram_c.py` | 22/22 | Biosynthetic diagram set C |
+| | `biosyn_diagram_c.py` | 21/21 | Biosynthetic diagram set C |
 | | `cofactor_twotier.py` | 39/39 | Abbreviated side-arc form vs. expanded active-end mechanism panel, for 10 cofactors |
-| | `metallocluster_templates.py` | 22/22 | Metallocluster templates |
-| | `cascade_consistency_checker.py`, `org_mech_antipatterns.py`, `sugar_peptide_np_checker.py` | 22/22 | Cross-step acid/base consistency, carbocation-stability guard, CW/CCW chirality of pericyclic arrows |
+| | `metallocluster_templates.py` | 20/20 | Metallocluster templates |
+| | `cascade_consistency_checker.py` | 20/20 | Cross-step acid/base consistency, carbocation-stability guard, CW/CCW chirality of pericyclic arrows |
+| | `org_mech_antipatterns.py` | 60/60 | Organic mechanism anti-patterns (`MECH-AP-*`) |
+| | `sugar_peptide_np_checker.py` | 67/67 | Amino acid, peptide, carbohydrate, terpene, steroid, and polyketide checks |
 | **Caged Polycycles & Protein-Residue Active Sites** | `cage_perspective_halo.py` | 17/17 | Halos where z-depth back bonds cross, plus `GR6-CURVE-*` delocalization-arc hygiene |
 | | `residue_layer.py` | 14/14 | `ExternalConnectionPoint` + wavy `<curve>` truncation, pocket arcs, H-bond / salt-bridge / π–π centroid graphics, 3-tier Ppant |
 | | `golden_active_site_builder.py` | 13/13 | Builder for the golden active-site examples |
-| | `asr_checker.py` | 27/27 | 8 `ASR-*` gates + `GR12.3-POCKET-ARROW` |
-| **Total** | **20 modules** | **588/588** | **22/22 PASS** |
+| | `asr_checker.py` | 29/29 | 9 `ASR-*` gates (incl. `ASR-DATIVE-DIR`) + `GR12.3-POCKET-ARROW` |
+| **Total** | **23 modules** | **616/616** | **23/23 PASS** |
 
 ### Key Design Rules
 
@@ -146,16 +151,18 @@ cd chemdraw-mechanism-skill
 # 1. Offline self-test (no ChemDraw required)
 CSS_NO_CHEMDRAW=1 python3 scripts/studio.py selftest
 
-# 2. Full 20-module validator suite  -> 22/22 PASS, 588/588 assertions
+# 2. Full 23-module validator suite  -> 23/23 PASS, 616/616 assertions (with RDKit)
 python3 scripts/validators/run_all_validators.py
 
-# 3. Reproduce the 7 v1.2.2 active-site / metalloenzyme SVGs
-python3 examples/render_v12_examples.py
+# 3. Reproduce the 7 authentic active-site / metalloenzyme SVGs + CDXMLs
+python3 examples/build_authentic_v13_examples.py
 
-# 4. Individual gates
-python3 scripts/validators/proton_gate.py      # zero bare [H+]
-python3 scripts/validators/asr_checker.py      # 8 ASR-* active-site gates
-python3 scripts/cleanroom_gate.py              # clean-room provenance gate
+# 4. Individual gates & deterministic E/Z BondDir solver
+python3 scripts/validators/proton_gate.py --selftest       # zero bare [H+]
+python3 scripts/validators/cdxml_layout_gate.py --selftest # layout, markup, face=96, label flip
+python3 scripts/validators/asr_checker.py --selftest       # 9 ASR-* active-site gates
+python3 scripts/rdkit_ez_bonddir.py --selftest             # RDKit BondDir CIP E/Z solver
+python3 scripts/cleanroom_gate.py                          # clean-room provenance gate
 ```
 
 > The self-test subcommand and the location of `cleanroom_gate.py` above may not match your checkout. If either command fails, run `python3 scripts/studio.py --help` and check the repository tree.
